@@ -1,0 +1,738 @@
+MODEL 1
+REMARK VINA RESULT:    -8.470      0.000      0.000
+REMARK INTER + INTRA:         -13.539
+REMARK INTER:                 -12.679
+REMARK INTRA:                  -0.860
+REMARK UNBOUND:                -0.860
+REMARK  Name = natives/JAK1_native_ADP.pdb
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: PB_1  and  O1B_2
+REMARK    2  A    between atoms: PB_1  and  O2B_3
+REMARK    3  A    between atoms: PB_1  and  O3A_8
+REMARK    4  A    between atoms: PA_5  and  O1A_6
+REMARK    5  A    between atoms: PA_5  and  O3A_8
+REMARK    6  A    between atoms: PA_5  and  O5'_9
+REMARK    7  A    between atoms: O5'_9  and  C5'_10
+REMARK    8  A    between atoms: C5'_10  and  C4'_11
+REMARK    9  A    between atoms: C3'_13  and  O3'_14
+REMARK   10  A    between atoms: C2'_15  and  O2'_16
+REMARK   11  A    between atoms: C1'_17  and  N9_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4' ADP A1201      45.726 -17.379   4.024  0.00  0.00    +0.180 C 
+ATOM      2  O4' ADP A1201      45.757 -16.314   3.091  0.00  0.00    -0.331 OA
+ATOM      3  C3' ADP A1201      46.659 -16.981   5.194  0.00  0.00    +0.216 C 
+ATOM      4  C2' ADP A1201      47.728 -16.155   4.437  0.00  0.00    +0.234 C 
+ATOM      5  C1' ADP A1201      46.878 -15.497   3.298  0.00  0.00    +0.241 C 
+ENDROOT
+BRANCH   5   6
+ATOM      6  N9  ADP A1201      46.408 -14.168   3.722  0.00  0.00    -0.269 N 
+ATOM      7  C8  ADP A1201      45.231 -13.828   4.439  0.00  0.00    +0.182 A 
+ATOM      8  N7  ADP A1201      45.103 -12.508   4.643  0.00  0.00    -0.219 NA
+ATOM      9  C5  ADP A1201      46.239 -11.950   4.030  0.00  0.00    +0.152 A 
+ATOM     10  C6  ADP A1201      46.679 -10.610   3.911  0.00  0.00    +0.192 A 
+ATOM     11  N6  ADP A1201      45.959  -9.594   4.457  0.00  0.00    -0.105 N 
+ATOM     12  N1  ADP A1201      47.845 -10.337   3.229  0.00  0.00    -0.204 NA
+ATOM     13  C2  ADP A1201      48.512 -11.411   2.708  0.00  0.00    +0.202 A 
+ATOM     14  N3  ADP A1201      48.221 -12.735   2.768  0.00  0.00    -0.205 NA
+ATOM     15  C4  ADP A1201      47.052 -12.961   3.448  0.00  0.00    +0.169 A 
+ATOM     16  H   ADP A1201      46.274  -8.665   4.369  0.00  0.00    +0.000 HD
+ATOM     17  H   ADP A1201      45.123  -9.786   4.940  0.00  0.00    +0.000 HD
+ENDBRANCH   5   6
+BRANCH   3  18
+ATOM     18  O3' ADP A1201      47.148 -18.149   5.762  0.00  0.00    -0.218 OA
+ATOM     19  H   ADP A1201      46.413 -18.759   5.929  0.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+BRANCH   4  20
+ATOM     20  O2' ADP A1201      48.604 -17.086   3.890  0.00  0.00    -0.216 OA
+ATOM     21  H   ADP A1201      48.185 -17.960   3.885  0.00  0.00    +0.000 HD
+ENDBRANCH   4  20
+BRANCH   1  22
+ATOM     22  C5' ADP A1201      44.265 -17.670   4.405  0.00  0.00    +0.186 C 
+BRANCH  22  23
+ATOM     23  O5' ADP A1201      43.597 -16.533   4.853  0.00  0.00    -0.269 OA
+BRANCH  23  24
+ATOM     24  PA  ADP A1201      42.907 -16.231   6.271  0.00  0.00    +0.514 P 
+ATOM     25  O2A ADP A1201      42.142 -14.921   5.904  0.00  0.00    -0.224 OA
+BRANCH  24  26
+ATOM     26  O1A ADP A1201      43.856 -16.222   7.395  0.00  0.00    -0.116 OA
+ATOM     27  H   ADP A1201      44.741 -15.997   7.068  0.00  0.00    +0.000 HD
+ENDBRANCH  24  26
+BRANCH  24  28
+ATOM     28  O3A ADP A1201      41.788 -17.337   6.367  0.00  0.00    -0.181 OA
+BRANCH  28  29
+ATOM     29  PB  ADP A1201      40.795 -18.543   6.119  0.00  0.00    +0.540 P 
+ATOM     30  O3B ADP A1201      41.410 -19.683   7.022  0.00  0.00    -0.222 OA
+BRANCH  29  31
+ATOM     31  O1B ADP A1201      40.594 -18.923   4.711  0.00  0.00    -0.114 OA
+ATOM     32  H   ADP A1201      40.271 -18.157   4.211  0.00  0.00    +0.000 HD
+ENDBRANCH  29  31
+BRANCH  29  33
+ATOM     33  O2B ADP A1201      39.582 -18.132   7.021  0.00  0.00    -0.114 OA
+ATOM     34  H   ADP A1201      38.755 -18.419   6.601  0.00  0.00    +0.000 HD
+ENDBRANCH  29  33
+ENDBRANCH  28  29
+ENDBRANCH  24  28
+ENDBRANCH  23  24
+ENDBRANCH  22  23
+ENDBRANCH   1  22
+TORSDOF 11
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -8.403      1.385      2.042
+REMARK INTER + INTRA:         -13.439
+REMARK INTER:                 -12.654
+REMARK INTRA:                  -0.785
+REMARK UNBOUND:                -0.860
+REMARK  Name = natives/JAK1_native_ADP.pdb
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: PB_1  and  O1B_2
+REMARK    2  A    between atoms: PB_1  and  O2B_3
+REMARK    3  A    between atoms: PB_1  and  O3A_8
+REMARK    4  A    between atoms: PA_5  and  O1A_6
+REMARK    5  A    between atoms: PA_5  and  O3A_8
+REMARK    6  A    between atoms: PA_5  and  O5'_9
+REMARK    7  A    between atoms: O5'_9  and  C5'_10
+REMARK    8  A    between atoms: C5'_10  and  C4'_11
+REMARK    9  A    between atoms: C3'_13  and  O3'_14
+REMARK   10  A    between atoms: C2'_15  and  O2'_16
+REMARK   11  A    between atoms: C1'_17  and  N9_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4' ADP A1201      45.848 -17.587   4.615  0.00  0.00    +0.180 C 
+ATOM      2  O4' ADP A1201      45.458 -16.657   3.622  0.00  0.00    -0.331 OA
+ATOM      3  C3' ADP A1201      47.164 -17.058   5.237  0.00  0.00    +0.216 C 
+ATOM      4  C2' ADP A1201      47.800 -16.365   4.007  0.00  0.00    +0.234 C 
+ATOM      5  C1' ADP A1201      46.538 -15.845   3.242  0.00  0.00    +0.241 C 
+ENDROOT
+BRANCH   5   6
+ATOM      6  N9  ADP A1201      46.237 -14.461   3.645  0.00  0.00    -0.269 N 
+ATOM      7  C8  ADP A1201      45.122 -13.969   4.371  0.00  0.00    +0.182 A 
+ATOM      8  N7  ADP A1201      45.156 -12.639   4.549  0.00  0.00    -0.219 NA
+ATOM      9  C5  ADP A1201      46.340 -12.234   3.909  0.00  0.00    +0.152 A 
+ATOM     10  C6  ADP A1201      46.936 -10.959   3.755  0.00  0.00    +0.192 A 
+ATOM     11  N6  ADP A1201      46.352  -9.853   4.290  0.00  0.00    -0.105 N 
+ATOM     12  N1  ADP A1201      48.115 -10.840   3.051  0.00  0.00    -0.204 NA
+ATOM     13  C2  ADP A1201      48.639 -11.997   2.542  0.00  0.00    +0.202 A 
+ATOM     14  N3  ADP A1201      48.192 -13.275   2.635  0.00  0.00    -0.205 NA
+ATOM     15  C4  ADP A1201      47.016 -13.346   3.336  0.00  0.00    +0.169 A 
+ATOM     16  H   ADP A1201      46.774  -8.971   4.178  0.00  0.00    +0.000 HD
+ATOM     17  H   ADP A1201      45.508  -9.934   4.789  0.00  0.00    +0.000 HD
+ENDBRANCH   5   6
+BRANCH   3  18
+ATOM     18  O3' ADP A1201      47.882 -18.151   5.701  0.00  0.00    -0.218 OA
+ATOM     19  H   ADP A1201      47.806 -18.201   6.667  0.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+BRANCH   4  20
+ATOM     20  O2' ADP A1201      48.407 -17.380   3.276  0.00  0.00    -0.216 OA
+ATOM     21  H   ADP A1201      47.931 -17.506   2.440  0.00  0.00    +0.000 HD
+ENDBRANCH   4  20
+BRANCH   1  22
+ATOM     22  C5' ADP A1201      44.681 -17.792   5.597  0.00  0.00    +0.186 C 
+BRANCH  22  23
+ATOM     23  O5' ADP A1201      43.496 -18.128   4.949  0.00  0.00    -0.269 OA
+BRANCH  23  24
+ATOM     24  PA  ADP A1201      41.972 -17.889   5.393  0.00  0.00    +0.514 P 
+ATOM     25  O2A ADP A1201      41.932 -16.330   5.322  0.00  0.00    -0.224 OA
+BRANCH  24  26
+ATOM     26  O1A ADP A1201      41.614 -18.563   6.649  0.00  0.00    -0.116 OA
+ATOM     27  H   ADP A1201      42.395 -18.613   7.223  0.00  0.00    +0.000 HD
+ENDBRANCH  24  26
+BRANCH  24  28
+ATOM     28  O3A ADP A1201      41.153 -18.370   4.134  0.00  0.00    -0.181 OA
+BRANCH  28  29
+ATOM     29  PB  ADP A1201      40.678 -18.893   2.719  0.00  0.00    +0.540 P 
+ATOM     30  O3B ADP A1201      39.630 -17.794   2.283  0.00  0.00    -0.222 OA
+BRANCH  29  31
+ATOM     31  O1B ADP A1201      40.163 -20.271   2.690  0.00  0.00    -0.114 OA
+ATOM     32  H   ADP A1201      40.577 -20.787   3.400  0.00  0.00    +0.000 HD
+ENDBRANCH  29  31
+BRANCH  29  33
+ATOM     33  O2B ADP A1201      41.883 -18.467   1.814  0.00  0.00    -0.114 OA
+ATOM     34  H   ADP A1201      42.248 -19.249   1.371  0.00  0.00    +0.000 HD
+ENDBRANCH  29  33
+ENDBRANCH  28  29
+ENDBRANCH  24  28
+ENDBRANCH  23  24
+ENDBRANCH  22  23
+ENDBRANCH   1  22
+TORSDOF 11
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -8.249      2.236      2.906
+REMARK INTER + INTRA:         -13.209
+REMARK INTER:                 -11.934
+REMARK INTRA:                  -1.275
+REMARK UNBOUND:                -0.860
+REMARK  Name = natives/JAK1_native_ADP.pdb
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: PB_1  and  O1B_2
+REMARK    2  A    between atoms: PB_1  and  O2B_3
+REMARK    3  A    between atoms: PB_1  and  O3A_8
+REMARK    4  A    between atoms: PA_5  and  O1A_6
+REMARK    5  A    between atoms: PA_5  and  O3A_8
+REMARK    6  A    between atoms: PA_5  and  O5'_9
+REMARK    7  A    between atoms: O5'_9  and  C5'_10
+REMARK    8  A    between atoms: C5'_10  and  C4'_11
+REMARK    9  A    between atoms: C3'_13  and  O3'_14
+REMARK   10  A    between atoms: C2'_15  and  O2'_16
+REMARK   11  A    between atoms: C1'_17  and  N9_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4' ADP A1201      45.913 -17.497   4.503  0.00  0.00    +0.180 C 
+ATOM      2  O4' ADP A1201      45.583 -16.535   3.520  0.00  0.00    -0.331 OA
+ATOM      3  C3' ADP A1201      47.185 -16.988   5.225  0.00  0.00    +0.216 C 
+ATOM      4  C2' ADP A1201      47.895 -16.252   4.062  0.00  0.00    +0.234 C 
+ATOM      5  C1' ADP A1201      46.681 -15.708   3.237  0.00  0.00    +0.241 C 
+ENDROOT
+BRANCH   5   6
+ATOM      6  N9  ADP A1201      46.350 -14.340   3.666  0.00  0.00    -0.269 N 
+ATOM      7  C8  ADP A1201      45.249 -13.893   4.441  0.00  0.00    +0.182 A 
+ATOM      8  N7  ADP A1201      45.245 -12.564   4.632  0.00  0.00    -0.219 NA
+ATOM      9  C5  ADP A1201      46.389 -12.113   3.950  0.00  0.00    +0.152 A 
+ATOM     10  C6  ADP A1201      46.935 -10.817   3.788  0.00  0.00    +0.192 A 
+ATOM     11  N6  ADP A1201      46.336  -9.737   4.357  0.00  0.00    -0.105 N 
+ATOM     12  N1  ADP A1201      48.081 -10.652   3.039  0.00  0.00    -0.204 NA
+ATOM     13  C2  ADP A1201      48.623 -11.784   2.498  0.00  0.00    +0.202 A 
+ATOM     14  N3  ADP A1201      48.224 -13.078   2.594  0.00  0.00    -0.205 NA
+ATOM     15  C4  ADP A1201      47.079 -13.196   3.340  0.00  0.00    +0.169 A 
+ATOM     16  H   ADP A1201      46.724  -8.840   4.239  0.00  0.00    +0.000 HD
+ATOM     17  H   ADP A1201      45.515  -9.852   4.888  0.00  0.00    +0.000 HD
+ENDBRANCH   5   6
+BRANCH   3  18
+ATOM     18  O3' ADP A1201      47.876 -18.095   5.697  0.00  0.00    -0.218 OA
+ATOM     19  H   ADP A1201      47.244 -18.770   5.991  0.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+BRANCH   4  20
+ATOM     20  O2' ADP A1201      48.551 -17.240   3.337  0.00  0.00    -0.216 OA
+ATOM     21  H   ADP A1201      47.986 -18.026   3.277  0.00  0.00    +0.000 HD
+ENDBRANCH   4  20
+BRANCH   1  22
+ATOM     22  C5' ADP A1201      44.688 -17.737   5.402  0.00  0.00    +0.186 C 
+BRANCH  22  23
+ATOM     23  O5' ADP A1201      44.940 -18.669   6.406  0.00  0.00    -0.269 OA
+BRANCH  23  24
+ATOM     24  PA  ADP A1201      45.012 -20.271   6.335  0.00  0.00    +0.514 P 
+ATOM     25  O2A ADP A1201      44.036 -20.617   7.503  0.00  0.00    -0.224 OA
+BRANCH  24  26
+ATOM     26  O1A ADP A1201      46.384 -20.798   6.361  0.00  0.00    -0.116 OA
+ATOM     27  H   ADP A1201      46.810 -20.549   7.196  0.00  0.00    +0.000 HD
+ENDBRANCH  24  26
+BRANCH  24  28
+ATOM     28  O3A ADP A1201      44.204 -20.607   5.023  0.00  0.00    -0.181 OA
+BRANCH  28  29
+ATOM     29  PB  ADP A1201      43.740 -21.026   3.570  0.00  0.00    +0.540 P 
+ATOM     30  O3B ADP A1201      45.111 -21.164   2.800  0.00  0.00    -0.222 OA
+BRANCH  29  31
+ATOM     31  O1B ADP A1201      42.769 -20.124   2.928  0.00  0.00    -0.114 OA
+ATOM     32  H   ADP A1201      42.852 -20.193   1.964  0.00  0.00    +0.000 HD
+ENDBRANCH  29  31
+BRANCH  29  33
+ATOM     33  O2B ADP A1201      43.412 -22.543   3.778  0.00  0.00    -0.114 OA
+ATOM     34  H   ADP A1201      42.853 -22.648   4.565  0.00  0.00    +0.000 HD
+ENDBRANCH  29  33
+ENDBRANCH  28  29
+ENDBRANCH  24  28
+ENDBRANCH  23  24
+ENDBRANCH  22  23
+ENDBRANCH   1  22
+TORSDOF 11
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -7.967      1.150      1.874
+REMARK INTER + INTRA:         -12.786
+REMARK INTER:                 -11.903
+REMARK INTRA:                  -0.883
+REMARK UNBOUND:                -0.860
+REMARK  Name = natives/JAK1_native_ADP.pdb
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: PB_1  and  O1B_2
+REMARK    2  A    between atoms: PB_1  and  O2B_3
+REMARK    3  A    between atoms: PB_1  and  O3A_8
+REMARK    4  A    between atoms: PA_5  and  O1A_6
+REMARK    5  A    between atoms: PA_5  and  O3A_8
+REMARK    6  A    between atoms: PA_5  and  O5'_9
+REMARK    7  A    between atoms: O5'_9  and  C5'_10
+REMARK    8  A    between atoms: C5'_10  and  C4'_11
+REMARK    9  A    between atoms: C3'_13  and  O3'_14
+REMARK   10  A    between atoms: C2'_15  and  O2'_16
+REMARK   11  A    between atoms: C1'_17  and  N9_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4' ADP A1201      46.025 -17.597   4.341  0.00  0.00    +0.180 C 
+ATOM      2  O4' ADP A1201      45.718 -16.623   3.361  0.00  0.00    -0.331 OA
+ATOM      3  C3' ADP A1201      47.225 -17.054   5.156  0.00  0.00    +0.216 C 
+ATOM      4  C2' ADP A1201      47.976 -16.258   4.060  0.00  0.00    +0.234 C 
+ATOM      5  C1' ADP A1201      46.795 -15.744   3.170  0.00  0.00    +0.241 C 
+ENDROOT
+BRANCH   5   6
+ATOM      6  N9  ADP A1201      46.378 -14.403   3.608  0.00  0.00    -0.269 N 
+ATOM      7  C8  ADP A1201      45.232 -14.027   4.355  0.00  0.00    +0.182 A 
+ATOM      8  N7  ADP A1201      45.151 -12.704   4.565  0.00  0.00    -0.219 NA
+ATOM      9  C5  ADP A1201      46.289 -12.182   3.926  0.00  0.00    +0.152 A 
+ATOM     10  C6  ADP A1201      46.770 -10.856   3.800  0.00  0.00    +0.192 A 
+ATOM     11  N6  ADP A1201      46.097  -9.818   4.366  0.00  0.00    -0.105 N 
+ATOM     12  N1  ADP A1201      47.927 -10.618   3.090  0.00  0.00    -0.204 NA
+ATOM     13  C2  ADP A1201      48.545 -11.711   2.550  0.00  0.00    +0.202 A 
+ATOM     14  N3  ADP A1201      48.213 -13.026   2.614  0.00  0.00    -0.205 NA
+ATOM     15  C4  ADP A1201      47.054 -13.216   3.322  0.00  0.00    +0.169 A 
+ATOM     16  H   ADP A1201      46.439  -8.900   4.273  0.00  0.00    +0.000 HD
+ATOM     17  H   ADP A1201      45.267  -9.986   4.869  0.00  0.00    +0.000 HD
+ENDBRANCH   5   6
+BRANCH   3  18
+ATOM     18  O3' ADP A1201      47.931 -18.143   5.646  0.00  0.00    -0.218 OA
+ATOM     19  H   ADP A1201      48.865 -18.061   5.398  0.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+BRANCH   4  20
+ATOM     20  O2' ADP A1201      48.719 -17.199   3.356  0.00  0.00    -0.216 OA
+ATOM     21  H   ADP A1201      48.481 -17.162   2.416  0.00  0.00    +0.000 HD
+ENDBRANCH   4  20
+BRANCH   1  22
+ATOM     22  C5' ADP A1201      44.756 -17.911   5.151  0.00  0.00    +0.186 C 
+BRANCH  22  23
+ATOM     23  O5' ADP A1201      43.594 -17.750   4.401  0.00  0.00    -0.269 OA
+BRANCH  23  24
+ATOM     24  PA  ADP A1201      42.548 -18.844   3.867  0.00  0.00    +0.514 P 
+ATOM     25  O2A ADP A1201      43.387 -20.136   4.119  0.00  0.00    -0.224 OA
+BRANCH  24  26
+ATOM     26  O1A ADP A1201      42.045 -18.564   2.514  0.00  0.00    -0.116 OA
+ATOM     27  H   ADP A1201      41.868 -17.614   2.426  0.00  0.00    +0.000 HD
+ENDBRANCH  24  26
+BRANCH  24  28
+ATOM     28  O3A ADP A1201      41.441 -18.858   4.989  0.00  0.00    -0.181 OA
+BRANCH  28  29
+ATOM     29  PB  ADP A1201      40.573 -18.641   6.294  0.00  0.00    +0.540 P 
+ATOM     30  O3B ADP A1201      41.088 -19.794   7.242  0.00  0.00    -0.222 OA
+BRANCH  29  31
+ATOM     31  O1B ADP A1201      39.115 -18.623   6.093  0.00  0.00    -0.114 OA
+ATOM     32  H   ADP A1201      38.899 -18.055   5.337  0.00  0.00    +0.000 HD
+ENDBRANCH  29  31
+BRANCH  29  33
+ATOM     33  O2B ADP A1201      41.308 -17.425   6.952  0.00  0.00    -0.114 OA
+ATOM     34  H   ADP A1201      42.268 -17.557   6.896  0.00  0.00    +0.000 HD
+ENDBRANCH  29  33
+ENDBRANCH  28  29
+ENDBRANCH  24  28
+ENDBRANCH  23  24
+ENDBRANCH  22  23
+ENDBRANCH   1  22
+TORSDOF 11
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -7.780      7.470      9.849
+REMARK INTER + INTRA:         -12.506
+REMARK INTER:                 -11.153
+REMARK INTRA:                  -1.353
+REMARK UNBOUND:                -0.860
+REMARK  Name = natives/JAK1_native_ADP.pdb
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: PB_1  and  O1B_2
+REMARK    2  A    between atoms: PB_1  and  O2B_3
+REMARK    3  A    between atoms: PB_1  and  O3A_8
+REMARK    4  A    between atoms: PA_5  and  O1A_6
+REMARK    5  A    between atoms: PA_5  and  O3A_8
+REMARK    6  A    between atoms: PA_5  and  O5'_9
+REMARK    7  A    between atoms: O5'_9  and  C5'_10
+REMARK    8  A    between atoms: C5'_10  and  C4'_11
+REMARK    9  A    between atoms: C3'_13  and  O3'_14
+REMARK   10  A    between atoms: C2'_15  and  O2'_16
+REMARK   11  A    between atoms: C1'_17  and  N9_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4' ADP A1201      40.002 -20.730   4.529  0.00  0.00    +0.180 C 
+ATOM      2  O4' ADP A1201      38.957 -21.004   5.444  0.00  0.00    -0.331 OA
+ATOM      3  C3' ADP A1201      39.405 -19.831   3.418  0.00  0.00    +0.216 C 
+ATOM      4  C2' ADP A1201      37.954 -20.369   3.368  0.00  0.00    +0.234 C 
+ATOM      5  C1' ADP A1201      37.704 -20.759   4.863  0.00  0.00    +0.241 C 
+ENDROOT
+BRANCH   5   6
+ATOM      6  N9  ADP A1201      37.076 -19.637   5.580  0.00  0.00    -0.269 N 
+ATOM      7  C8  ADP A1201      37.679 -18.677   6.434  0.00  0.00    +0.182 A 
+ATOM      8  N7  ADP A1201      36.801 -17.797   6.939  0.00  0.00    -0.219 NA
+ATOM      9  C5  ADP A1201      35.564 -18.194   6.402  0.00  0.00    +0.152 A 
+ATOM     10  C6  ADP A1201      34.261 -17.661   6.550  0.00  0.00    +0.192 A 
+ATOM     11  N6  ADP A1201      34.047 -16.561   7.322  0.00  0.00    -0.105 N 
+ATOM     12  N1  ADP A1201      33.202 -18.269   5.912  0.00  0.00    -0.204 NA
+ATOM     13  C2  ADP A1201      33.497 -19.370   5.156  0.00  0.00    +0.202 A 
+ATOM     14  N3  ADP A1201      34.690 -19.966   4.907  0.00  0.00    -0.205 NA
+ATOM     15  C4  ADP A1201      35.714 -19.335   5.566  0.00  0.00    +0.169 A 
+ATOM     16  H   ADP A1201      33.137 -16.198   7.419  0.00  0.00    +0.000 HD
+ATOM     17  H   ADP A1201      34.801 -16.129   7.783  0.00  0.00    +0.000 HD
+ENDBRANCH   5   6
+BRANCH   3  18
+ATOM     18  O3' ADP A1201      40.130 -20.058   2.256  0.00  0.00    -0.218 OA
+ATOM     19  H   ADP A1201      41.017 -19.677   2.349  0.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+BRANCH   4  20
+ATOM     20  O2' ADP A1201      38.005 -21.517   2.586  0.00  0.00    -0.216 OA
+ATOM     21  H   ADP A1201      38.878 -21.930   2.674  0.00  0.00    +0.000 HD
+ENDBRANCH   4  20
+BRANCH   1  22
+ATOM     22  C5' ADP A1201      41.198 -20.137   5.295  0.00  0.00    +0.186 C 
+BRANCH  22  23
+ATOM     23  O5' ADP A1201      42.344 -20.056   4.509  0.00  0.00    -0.269 OA
+BRANCH  23  24
+ATOM     24  PA  ADP A1201      43.214 -18.778   4.079  0.00  0.00    +0.514 P 
+ATOM     25  O2A ADP A1201      42.491 -18.420   2.743  0.00  0.00    -0.224 OA
+BRANCH  24  26
+ATOM     26  O1A ADP A1201      44.663 -19.031   4.070  0.00  0.00    -0.116 OA
+ATOM     27  H   ADP A1201      45.071 -18.597   4.836  0.00  0.00    +0.000 HD
+ENDBRANCH  24  26
+BRANCH  24  28
+ATOM     28  O3A ADP A1201      42.748 -17.669   5.099  0.00  0.00    -0.181 OA
+BRANCH  28  29
+ATOM     29  PB  ADP A1201      42.620 -16.624   6.279  0.00  0.00    +0.540 P 
+ATOM     30  O3B ADP A1201      42.119 -15.326   5.532  0.00  0.00    -0.222 OA
+BRANCH  29  31
+ATOM     31  O1B ADP A1201      43.832 -16.430   7.092  0.00  0.00    -0.114 OA
+ATOM     32  H   ADP A1201      43.658 -16.707   8.005  0.00  0.00    +0.000 HD
+ENDBRANCH  29  31
+BRANCH  29  33
+ATOM     33  O2B ADP A1201      41.273 -17.071   6.941  0.00  0.00    -0.114 OA
+ATOM     34  H   ADP A1201      41.393 -17.935   7.367  0.00  0.00    +0.000 HD
+ENDBRANCH  29  33
+ENDBRANCH  28  29
+ENDBRANCH  24  28
+ENDBRANCH  23  24
+ENDBRANCH  22  23
+ENDBRANCH   1  22
+TORSDOF 11
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.724     10.282     12.585
+REMARK INTER + INTRA:         -12.421
+REMARK INTER:                 -11.418
+REMARK INTRA:                  -1.003
+REMARK UNBOUND:                -0.860
+REMARK  Name = natives/JAK1_native_ADP.pdb
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: PB_1  and  O1B_2
+REMARK    2  A    between atoms: PB_1  and  O2B_3
+REMARK    3  A    between atoms: PB_1  and  O3A_8
+REMARK    4  A    between atoms: PA_5  and  O1A_6
+REMARK    5  A    between atoms: PA_5  and  O3A_8
+REMARK    6  A    between atoms: PA_5  and  O5'_9
+REMARK    7  A    between atoms: O5'_9  and  C5'_10
+REMARK    8  A    between atoms: C5'_10  and  C4'_11
+REMARK    9  A    between atoms: C3'_13  and  O3'_14
+REMARK   10  A    between atoms: C2'_15  and  O2'_16
+REMARK   11  A    between atoms: C1'_17  and  N9_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4' ADP A1201      34.959 -19.142   4.239  0.00  0.00    +0.180 C 
+ATOM      2  O4' ADP A1201      34.135 -20.078   4.911  0.00  0.00    -0.331 OA
+ATOM      3  C3' ADP A1201      35.175 -17.954   5.208  0.00  0.00    +0.216 C 
+ATOM      4  C2' ADP A1201      33.822 -17.952   5.961  0.00  0.00    +0.234 C 
+ATOM      5  C1' ADP A1201      33.467 -19.476   5.988  0.00  0.00    +0.241 C 
+ENDROOT
+BRANCH   5   6
+ATOM      6  N9  ADP A1201      33.957 -20.088   7.233  0.00  0.00    -0.269 N 
+ATOM      7  C8  ADP A1201      34.449 -19.453   8.403  0.00  0.00    +0.182 A 
+ATOM      8  N7  ADP A1201      34.833 -20.321   9.352  0.00  0.00    -0.219 NA
+ATOM      9  C5  ADP A1201      34.589 -21.584   8.784  0.00  0.00    +0.152 A 
+ATOM     10  C6  ADP A1201      34.777 -22.893   9.290  0.00  0.00    +0.192 A 
+ATOM     11  N6  ADP A1201      35.269 -23.087  10.543  0.00  0.00    -0.105 N 
+ATOM     12  N1  ADP A1201      34.466 -23.978   8.498  0.00  0.00    -0.204 NA
+ATOM     13  C2  ADP A1201      33.979 -23.701   7.251  0.00  0.00    +0.202 A 
+ATOM     14  N3  ADP A1201      33.726 -22.509   6.654  0.00  0.00    -0.205 NA
+ATOM     15  C4  ADP A1201      34.056 -21.459   7.472  0.00  0.00    +0.169 A 
+ATOM     16  H   ADP A1201      35.397 -24.001  10.885  0.00  0.00    +0.000 HD
+ATOM     17  H   ADP A1201      35.497 -22.313  11.107  0.00  0.00    +0.000 HD
+ENDBRANCH   5   6
+BRANCH   3  18
+ATOM     18  O3' ADP A1201      35.395 -16.818   4.442  0.00  0.00    -0.218 OA
+ATOM     19  H   ADP A1201      35.570 -16.063   5.025  0.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+BRANCH   4  20
+ATOM     20  O2' ADP A1201      32.932 -17.277   5.132  0.00  0.00    -0.216 OA
+ATOM     21  H   ADP A1201      33.417 -16.884   4.390  0.00  0.00    +0.000 HD
+ENDBRANCH   4  20
+BRANCH   1  22
+ATOM     22  C5' ADP A1201      36.237 -19.852   3.760  0.00  0.00    +0.186 C 
+BRANCH  22  23
+ATOM     23  O5' ADP A1201      37.236 -18.955   3.393  0.00  0.00    -0.269 OA
+BRANCH  23  24
+ATOM     24  PA  ADP A1201      38.824 -19.165   3.285  0.00  0.00    +0.514 P 
+ATOM     25  O2A ADP A1201      39.191 -17.885   2.469  0.00  0.00    -0.224 OA
+BRANCH  24  26
+ATOM     26  O1A ADP A1201      39.207 -20.486   2.765  0.00  0.00    -0.116 OA
+ATOM     27  H   ADP A1201      39.549 -20.391   1.862  0.00  0.00    +0.000 HD
+ENDBRANCH  24  26
+BRANCH  24  28
+ATOM     28  O3A ADP A1201      39.325 -18.866   4.750  0.00  0.00    -0.181 OA
+BRANCH  28  29
+ATOM     29  PB  ADP A1201      39.728 -18.929   6.278  0.00  0.00    +0.540 P 
+ATOM     30  O3B ADP A1201      40.839 -17.812   6.384  0.00  0.00    -0.222 OA
+BRANCH  29  31
+ATOM     31  O1B ADP A1201      40.144 -20.251   6.772  0.00  0.00    -0.114 OA
+ATOM     32  H   ADP A1201      39.521 -20.926   6.458  0.00  0.00    +0.000 HD
+ENDBRANCH  29  31
+BRANCH  29  33
+ATOM     33  O2B ADP A1201      38.534 -18.162   6.942  0.00  0.00    -0.114 OA
+ATOM     34  H   ADP A1201      38.117 -17.582   6.285  0.00  0.00    +0.000 HD
+ENDBRANCH  29  33
+ENDBRANCH  28  29
+ENDBRANCH  24  28
+ENDBRANCH  23  24
+ENDBRANCH  22  23
+ENDBRANCH   1  22
+TORSDOF 11
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.667      7.618      9.879
+REMARK INTER + INTRA:         -12.337
+REMARK INTER:                 -11.240
+REMARK INTRA:                  -1.097
+REMARK UNBOUND:                -0.860
+REMARK  Name = natives/JAK1_native_ADP.pdb
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: PB_1  and  O1B_2
+REMARK    2  A    between atoms: PB_1  and  O2B_3
+REMARK    3  A    between atoms: PB_1  and  O3A_8
+REMARK    4  A    between atoms: PA_5  and  O1A_6
+REMARK    5  A    between atoms: PA_5  and  O3A_8
+REMARK    6  A    between atoms: PA_5  and  O5'_9
+REMARK    7  A    between atoms: O5'_9  and  C5'_10
+REMARK    8  A    between atoms: C5'_10  and  C4'_11
+REMARK    9  A    between atoms: C3'_13  and  O3'_14
+REMARK   10  A    between atoms: C2'_15  and  O2'_16
+REMARK   11  A    between atoms: C1'_17  and  N9_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4' ADP A1201      40.191 -20.494   4.603  0.00  0.00    +0.180 C 
+ATOM      2  O4' ADP A1201      39.203 -20.817   5.565  0.00  0.00    -0.331 OA
+ATOM      3  C3' ADP A1201      39.490 -19.668   3.496  0.00  0.00    +0.216 C 
+ATOM      4  C2' ADP A1201      38.079 -20.307   3.516  0.00  0.00    +0.234 C 
+ATOM      5  C1' ADP A1201      37.914 -20.675   5.028  0.00  0.00    +0.241 C 
+ENDROOT
+BRANCH   5   6
+ATOM      6  N9  ADP A1201      37.237 -19.581   5.744  0.00  0.00    -0.269 N 
+ATOM      7  C8  ADP A1201      37.789 -18.621   6.630  0.00  0.00    +0.182 A 
+ATOM      8  N7  ADP A1201      36.874 -17.772   7.123  0.00  0.00    -0.219 NA
+ATOM      9  C5  ADP A1201      35.664 -18.191   6.542  0.00  0.00    +0.152 A 
+ATOM     10  C6  ADP A1201      34.343 -17.695   6.661  0.00  0.00    +0.192 A 
+ATOM     11  N6  ADP A1201      34.078 -16.614   7.443  0.00  0.00    -0.105 N 
+ATOM     12  N1  ADP A1201      33.320 -18.319   5.982  0.00  0.00    -0.204 NA
+ATOM     13  C2  ADP A1201      33.666 -19.399   5.218  0.00  0.00    +0.202 A 
+ATOM     14  N3  ADP A1201      34.881 -19.961   4.995  0.00  0.00    -0.205 NA
+ATOM     15  C4  ADP A1201      35.868 -19.314   5.694  0.00  0.00    +0.169 A 
+ATOM     16  H   ADP A1201      33.157 -16.276   7.519  0.00  0.00    +0.000 HD
+ATOM     17  H   ADP A1201      34.807 -16.170   7.933  0.00  0.00    +0.000 HD
+ENDBRANCH   5   6
+BRANCH   3  18
+ATOM     18  O3' ADP A1201      40.185 -19.873   2.312  0.00  0.00    -0.218 OA
+ATOM     19  H   ADP A1201      40.893 -20.520   2.460  0.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+BRANCH   4  20
+ATOM     20  O2' ADP A1201      38.182 -21.468   2.759  0.00  0.00    -0.216 OA
+ATOM     21  H   ADP A1201      37.438 -22.056   2.965  0.00  0.00    +0.000 HD
+ENDBRANCH   4  20
+BRANCH   1  22
+ATOM     22  C5' ADP A1201      41.370 -19.801   5.308  0.00  0.00    +0.186 C 
+BRANCH  22  23
+ATOM     23  O5' ADP A1201      42.551 -20.532   5.209  0.00  0.00    -0.269 OA
+BRANCH  23  24
+ATOM     24  PA  ADP A1201      43.630 -20.909   6.336  0.00  0.00    +0.514 P 
+ATOM     25  O2A ADP A1201      44.460 -19.587   6.340  0.00  0.00    -0.224 OA
+BRANCH  24  26
+ATOM     26  O1A ADP A1201      44.312 -22.188   6.090  0.00  0.00    -0.116 OA
+ATOM     27  H   ADP A1201      45.122 -22.030   5.580  0.00  0.00    +0.000 HD
+ENDBRANCH  24  26
+BRANCH  24  28
+ATOM     28  O3A ADP A1201      42.788 -20.859   7.668  0.00  0.00    -0.181 OA
+BRANCH  28  29
+ATOM     29  PB  ADP A1201      41.783 -21.123   8.861  0.00  0.00    +0.540 P 
+ATOM     30  O3B ADP A1201      42.282 -22.510   9.427  0.00  0.00    -0.222 OA
+BRANCH  29  31
+ATOM     31  O1B ADP A1201      40.354 -21.087   8.509  0.00  0.00    -0.114 OA
+ATOM     32  H   ADP A1201      40.068 -20.166   8.408  0.00  0.00    +0.000 HD
+ENDBRANCH  29  31
+BRANCH  29  33
+ATOM     33  O2B ADP A1201      42.362 -20.175   9.965  0.00  0.00    -0.114 OA
+ATOM     34  H   ADP A1201      43.180 -19.765   9.642  0.00  0.00    +0.000 HD
+ENDBRANCH  29  33
+ENDBRANCH  28  29
+ENDBRANCH  24  28
+ENDBRANCH  23  24
+ENDBRANCH  22  23
+ENDBRANCH   1  22
+TORSDOF 11
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -7.620      1.922      2.854
+REMARK INTER + INTRA:         -12.266
+REMARK INTER:                 -11.704
+REMARK INTRA:                  -0.563
+REMARK UNBOUND:                -0.860
+REMARK  Name = natives/JAK1_native_ADP.pdb
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: PB_1  and  O1B_2
+REMARK    2  A    between atoms: PB_1  and  O2B_3
+REMARK    3  A    between atoms: PB_1  and  O3A_8
+REMARK    4  A    between atoms: PA_5  and  O1A_6
+REMARK    5  A    between atoms: PA_5  and  O3A_8
+REMARK    6  A    between atoms: PA_5  and  O5'_9
+REMARK    7  A    between atoms: O5'_9  and  C5'_10
+REMARK    8  A    between atoms: C5'_10  and  C4'_11
+REMARK    9  A    between atoms: C3'_13  and  O3'_14
+REMARK   10  A    between atoms: C2'_15  and  O2'_16
+REMARK   11  A    between atoms: C1'_17  and  N9_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4' ADP A1201      44.360 -17.429   4.754  0.00  0.00    +0.180 C 
+ATOM      2  O4' ADP A1201      44.907 -16.573   3.768  0.00  0.00    -0.331 OA
+ATOM      3  C3' ADP A1201      44.973 -17.004   6.111  0.00  0.00    +0.216 C 
+ATOM      4  C2' ADP A1201      46.377 -16.537   5.654  0.00  0.00    +0.234 C 
+ATOM      5  C1' ADP A1201      46.075 -15.950   4.235  0.00  0.00    +0.241 C 
+ENDROOT
+BRANCH   5   6
+ATOM      6  N9  ADP A1201      45.819 -14.504   4.329  0.00  0.00    -0.269 N 
+ATOM      7  C8  ADP A1201      44.666 -13.834   4.815  0.00  0.00    +0.182 A 
+ATOM      8  N7  ADP A1201      44.763 -12.498   4.740  0.00  0.00    -0.219 NA
+ATOM      9  C5  ADP A1201      46.031 -12.274   4.176  0.00  0.00    +0.152 A 
+ATOM     10  C6  ADP A1201      46.718 -11.078   3.853  0.00  0.00    +0.192 A 
+ATOM     11  N6  ADP A1201      46.149  -9.866   4.097  0.00  0.00    -0.105 N 
+ATOM     12  N1  ADP A1201      47.969 -11.147   3.280  0.00  0.00    -0.204 NA
+ATOM     13  C2  ADP A1201      48.472 -12.400   3.065  0.00  0.00    +0.202 A 
+ATOM     14  N3  ADP A1201      47.940 -13.617   3.347  0.00  0.00    -0.205 NA
+ATOM     15  C4  ADP A1201      46.694 -13.502   3.907  0.00  0.00    +0.169 A 
+ATOM     16  H   ADP A1201      46.634  -9.041   3.869  0.00  0.00    +0.000 HD
+ATOM     17  H   ADP A1201      45.253  -9.815   4.501  0.00  0.00    +0.000 HD
+ENDBRANCH   5   6
+BRANCH   3  18
+ATOM     18  O3' ADP A1201      44.992 -18.120   6.935  0.00  0.00    -0.218 OA
+ATOM     19  H   ADP A1201      44.388 -18.793   6.582  0.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+BRANCH   4  20
+ATOM     20  O2' ADP A1201      47.137 -17.695   5.531  0.00  0.00    -0.216 OA
+ATOM     21  H   ADP A1201      47.832 -17.557   4.868  0.00  0.00    +0.000 HD
+ENDBRANCH   4  20
+BRANCH   1  22
+ATOM     22  C5' ADP A1201      42.825 -17.375   4.670  0.00  0.00    +0.186 C 
+BRANCH  22  23
+ATOM     23  O5' ADP A1201      42.266 -18.615   4.371  0.00  0.00    -0.269 OA
+BRANCH  23  24
+ATOM     24  PA  ADP A1201      41.614 -19.152   3.006  0.00  0.00    +0.514 P 
+ATOM     25  O2A ADP A1201      42.014 -20.657   3.113  0.00  0.00    -0.224 OA
+BRANCH  24  26
+ATOM     26  O1A ADP A1201      42.017 -18.382   1.820  0.00  0.00    -0.116 OA
+ATOM     27  H   ADP A1201      42.504 -18.958   1.210  0.00  0.00    +0.000 HD
+ENDBRANCH  24  26
+BRANCH  24  28
+ATOM     28  O3A ADP A1201      40.068 -19.124   3.313  0.00  0.00    -0.181 OA
+BRANCH  28  29
+ATOM     29  PB  ADP A1201      38.497 -19.310   3.309  0.00  0.00    +0.540 P 
+ATOM     30  O3B ADP A1201      38.099 -18.885   4.776  0.00  0.00    -0.222 OA
+BRANCH  29  31
+ATOM     31  O1B ADP A1201      38.016 -20.643   2.909  0.00  0.00    -0.114 OA
+ATOM     32  H   ADP A1201      37.137 -20.562   2.505  0.00  0.00    +0.000 HD
+ENDBRANCH  29  31
+BRANCH  29  33
+ATOM     33  O2B ADP A1201      38.038 -18.026   2.539  0.00  0.00    -0.114 OA
+ATOM     34  H   ADP A1201      37.217 -18.214   2.057  0.00  0.00    +0.000 HD
+ENDBRANCH  29  33
+ENDBRANCH  28  29
+ENDBRANCH  24  28
+ENDBRANCH  23  24
+ENDBRANCH  22  23
+ENDBRANCH   1  22
+TORSDOF 11
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -7.611      9.594     12.206
+REMARK INTER + INTRA:         -12.252
+REMARK INTER:                 -10.629
+REMARK INTRA:                  -1.623
+REMARK UNBOUND:                -0.860
+REMARK  Name = natives/JAK1_native_ADP.pdb
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: PB_1  and  O1B_2
+REMARK    2  A    between atoms: PB_1  and  O2B_3
+REMARK    3  A    between atoms: PB_1  and  O3A_8
+REMARK    4  A    between atoms: PA_5  and  O1A_6
+REMARK    5  A    between atoms: PA_5  and  O3A_8
+REMARK    6  A    between atoms: PA_5  and  O5'_9
+REMARK    7  A    between atoms: O5'_9  and  C5'_10
+REMARK    8  A    between atoms: C5'_10  and  C4'_11
+REMARK    9  A    between atoms: C3'_13  and  O3'_14
+REMARK   10  A    between atoms: C2'_15  and  O2'_16
+REMARK   11  A    between atoms: C1'_17  and  N9_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4' ADP A1201      35.681 -17.908   6.357  0.00  0.00    +0.180 C 
+ATOM      2  O4' ADP A1201      35.660 -19.095   5.586  0.00  0.00    -0.331 OA
+ATOM      3  C3' ADP A1201      34.424 -17.935   7.262  0.00  0.00    +0.216 C 
+ATOM      4  C2' ADP A1201      33.429 -18.683   6.341  0.00  0.00    +0.234 C 
+ATOM      5  C1' ADP A1201      34.376 -19.661   5.569  0.00  0.00    +0.241 C 
+ENDROOT
+BRANCH   5   6
+ATOM      6  N9  ADP A1201      34.437 -20.958   6.262  0.00  0.00    -0.269 N 
+ATOM      7  C8  ADP A1201      33.516 -21.518   7.184  0.00  0.00    +0.182 A 
+ATOM      8  N7  ADP A1201      33.894 -22.723   7.640  0.00  0.00    -0.219 NA
+ATOM      9  C5  ADP A1201      35.119 -22.968   6.996  0.00  0.00    +0.152 A 
+ATOM     10  C6  ADP A1201      36.007 -24.069   7.054  0.00  0.00    +0.192 A 
+ATOM     11  N6  ADP A1201      35.723 -25.147   7.834  0.00  0.00    -0.105 N 
+ATOM     12  N1  ADP A1201      37.173 -24.041   6.319  0.00  0.00    -0.204 NA
+ATOM     13  C2  ADP A1201      37.388 -22.923   5.562  0.00  0.00    +0.202 A 
+ATOM     14  N3  ADP A1201      36.618 -21.818   5.393  0.00  0.00    -0.205 NA
+ATOM     15  C4  ADP A1201      35.475 -21.884   6.147  0.00  0.00    +0.169 A 
+ATOM     16  H   ADP A1201      36.347 -25.907   7.868  0.00  0.00    +0.000 HD
+ATOM     17  H   ADP A1201      34.894 -25.166   8.364  0.00  0.00    +0.000 HD
+ENDBRANCH   5   6
+BRANCH   3  18
+ATOM     18  O3' ADP A1201      34.067 -16.621   7.529  0.00  0.00    -0.218 OA
+ATOM     19  H   ADP A1201      33.952 -16.141   6.694  0.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+BRANCH   4  20
+ATOM     20  O2' ADP A1201      32.932 -17.723   5.466  0.00  0.00    -0.216 OA
+ATOM     21  H   ADP A1201      32.199 -18.100   4.954  0.00  0.00    +0.000 HD
+ENDBRANCH   4  20
+BRANCH   1  22
+ATOM     22  C5' ADP A1201      37.029 -17.810   7.091  0.00  0.00    +0.186 C 
+BRANCH  22  23
+ATOM     23  O5' ADP A1201      37.826 -18.934   6.889  0.00  0.00    -0.269 OA
+BRANCH  23  24
+ATOM     24  PA  ADP A1201      39.358 -19.045   6.424  0.00  0.00    +0.514 P 
+ATOM     25  O2A ADP A1201      39.618 -20.545   6.768  0.00  0.00    -0.224 OA
+BRANCH  24  26
+ATOM     26  O1A ADP A1201      40.225 -18.010   7.008  0.00  0.00    -0.116 OA
+ATOM     27  H   ADP A1201      39.678 -17.286   7.351  0.00  0.00    +0.000 HD
+ENDBRANCH  24  26
+BRANCH  24  28
+ATOM     28  O3A ADP A1201      39.258 -19.004   4.851  0.00  0.00    -0.181 OA
+BRANCH  28  29
+ATOM     29  PB  ADP A1201      38.855 -19.187   3.332  0.00  0.00    +0.540 P 
+ATOM     30  O3B ADP A1201      39.577 -20.538   2.948  0.00  0.00    -0.222 OA
+BRANCH  29  31
+ATOM     31  O1B ADP A1201      39.173 -18.054   2.448  0.00  0.00    -0.114 OA
+ATOM     32  H   ADP A1201      38.497 -17.365   2.549  0.00  0.00    +0.000 HD
+ENDBRANCH  29  31
+BRANCH  29  33
+ATOM     33  O2B ADP A1201      37.386 -19.714   3.466  0.00  0.00    -0.114 OA
+ATOM     34  H   ADP A1201      36.839 -19.329   2.763  0.00  0.00    +0.000 HD
+ENDBRANCH  29  33
+ENDBRANCH  28  29
+ENDBRANCH  24  28
+ENDBRANCH  23  24
+ENDBRANCH  22  23
+ENDBRANCH   1  22
+TORSDOF 11
+ENDMDL

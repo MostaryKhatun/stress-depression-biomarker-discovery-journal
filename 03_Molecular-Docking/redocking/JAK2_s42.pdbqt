@@ -1,0 +1,632 @@
+MODEL 1
+REMARK VINA RESULT:    -8.762      0.000      0.000
+REMARK INTER + INTRA:         -13.248
+REMARK INTER:                 -12.603
+REMARK INTRA:                  -0.645
+REMARK UNBOUND:                -0.645
+REMARK  Name = natives/JAK2_native_36H.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N12_1  and  C13_2
+REMARK    2  A    between atoms: C20_4  and  N23_26
+REMARK    3  A    between atoms: C24_7  and  N23_26
+REMARK    4  A    between atoms: C26_8  and  C25_27
+REMARK    5  A    between atoms: C26_8  and  O27_28
+REMARK    6  A    between atoms: C1_10  and  C2_11
+REMARK    7  A    between atoms: C2_11  and  C3_12
+REMARK    8  A    between atoms: C2_11  and  N4_13
+REMARK    9  A    between atoms: C6_15  and  C9_18
+REMARK   10  A    between atoms: C16_22  and  N17_23
+REMARK   11  A    between atoms: N23_26  and  C25_27
+REMARK   12  A    between atoms: C33_33  and  C34_34
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 36H A1000      23.369 -14.808   2.555  0.00  0.00    +0.084 A 
+ATOM      2  C15 36H A1000      23.440 -14.007   0.244  0.00  0.00    +0.018 A 
+ATOM      3  C28 36H A1000      24.367 -12.664   1.914  0.00  0.00    +0.155 A 
+ATOM      4  C14 36H A1000      23.105 -14.953   1.193  0.00  0.00    +0.019 A 
+ATOM      5  C16 36H A1000      24.090 -12.802   0.532  0.00  0.00    +0.076 A 
+ATOM      6  F29 36H A1000      24.970 -11.559   2.378  0.00  0.00    -0.203 F 
+ATOM      7  C30 36H A1000      24.014 -13.613   2.882  0.00  0.00    +0.048 A 
+ENDROOT
+BRANCH   1   8
+ATOM      8  N12 36H A1000      23.034 -15.750   3.531  0.00  0.00    -0.146 N 
+ATOM      9  C9  36H A1000      24.125 -15.022   6.903  0.00  0.00    +0.160 C 
+ATOM     10  N10 36H A1000      23.956 -14.916   5.559  0.00  0.00    -0.200 NA
+ATOM     11  C11 36H A1000      23.198 -15.848   4.886  0.00  0.00    +0.112 C 
+ATOM     12  N31 36H A1000      22.617 -16.902   5.510  0.00  0.00    -0.179 NA
+ATOM     13  C32 36H A1000      22.793 -16.981   6.835  0.00  0.00    +0.104 C 
+ATOM     14  C33 36H A1000      23.520 -16.102   7.622  0.00  0.00    +0.003 C 
+ATOM     15  C34 36H A1000      23.586 -16.396   9.084  0.00  0.00    +0.030 C 
+ATOM     16  H   36H A1000      22.567 -16.530   3.153  0.00  0.00    +0.000 HD
+BRANCH   9  19
+ATOM     17  N4  36H A1000      25.892 -12.044   8.207  0.00  0.00    -0.252 N 
+ATOM     18  C5  36H A1000      24.891 -12.589   7.420  0.00  0.00    +0.094 A 
+ATOM     19  C6  36H A1000      24.943 -13.981   7.546  0.00  0.00    +0.044 A 
+ATOM     20  C7  36H A1000      26.049 -14.187   8.443  0.00  0.00    +0.120 A 
+ATOM     21  N8  36H A1000      26.599 -13.032   8.831  0.00  0.00    -0.168 NA
+BRANCH  17  23
+ATOM     22  C1  36H A1000      27.740 -10.435   8.452  0.00  0.00    +0.026 C 
+ATOM     23  C2  36H A1000      26.214 -10.635   8.391  0.00  0.00    +0.105 C 
+ATOM     24  C3  36H A1000      25.607  -9.731   7.297  0.00  0.00    +0.026 C 
+ENDBRANCH  17  23
+ENDBRANCH   9  19
+ENDBRANCH   1   8
+BRANCH   5  28
+ATOM     25  C20 36H A1000      25.015  -9.974  -2.665  0.00  0.00    +0.061 C 
+ATOM     26  C21 36H A1000      24.583  -9.480  -1.270  0.00  0.00    +0.037 C 
+ATOM     27  C22 36H A1000      23.860 -10.521  -0.411  0.00  0.00    +0.092 C 
+ATOM     28  N17 36H A1000      24.406 -11.879  -0.438  0.00  0.00    -0.306 N 
+ATOM     29  C18 36H A1000      25.049 -12.282  -1.687  0.00  0.00    +0.092 C 
+ATOM     30  C19 36H A1000      25.857 -11.214  -2.376  0.00  0.00    +0.037 C 
+BRANCH  25  32
+ATOM     31  C24 36H A1000      26.780  -9.413  -4.467  0.00  0.00    +0.090 C 
+ATOM     32  N23 36H A1000      25.754  -8.880  -3.498  0.00  0.00    -0.270 NA
+BRANCH  32  33
+ATOM     33  C25 36H A1000      26.438  -7.779  -2.711  0.00  0.00    +0.108 C 
+BRANCH  33  34
+ATOM     34  C26 36H A1000      27.928  -8.141  -2.412  0.00  0.00    +0.199 C 
+BRANCH  34  35
+ATOM     35  O27 36H A1000      28.064  -8.703  -1.143  0.00  0.00    -0.219 OA
+ATOM     36  H   36H A1000      28.828  -9.300  -1.133  0.00  0.00    +0.000 HD
+ENDBRANCH  34  35
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  25  32
+ENDBRANCH   5  28
+TORSDOF 8
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -8.463      2.218      2.824
+REMARK INTER + INTRA:         -12.818
+REMARK INTER:                 -12.110
+REMARK INTRA:                  -0.708
+REMARK UNBOUND:                -0.645
+REMARK  Name = natives/JAK2_native_36H.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N12_1  and  C13_2
+REMARK    2  A    between atoms: C20_4  and  N23_26
+REMARK    3  A    between atoms: C24_7  and  N23_26
+REMARK    4  A    between atoms: C26_8  and  C25_27
+REMARK    5  A    between atoms: C26_8  and  O27_28
+REMARK    6  A    between atoms: C1_10  and  C2_11
+REMARK    7  A    between atoms: C2_11  and  C3_12
+REMARK    8  A    between atoms: C2_11  and  N4_13
+REMARK    9  A    between atoms: C6_15  and  C9_18
+REMARK   10  A    between atoms: C16_22  and  N17_23
+REMARK   11  A    between atoms: N23_26  and  C25_27
+REMARK   12  A    between atoms: C33_33  and  C34_34
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 36H A1000      23.190 -15.062   2.512  0.00  0.00    +0.084 A 
+ATOM      2  C15 36H A1000      24.009 -12.972   1.539  0.00  0.00    +0.018 A 
+ATOM      3  C28 36H A1000      22.848 -14.459   0.163  0.00  0.00    +0.155 A 
+ATOM      4  C14 36H A1000      23.848 -13.835   2.605  0.00  0.00    +0.019 A 
+ATOM      5  C16 36H A1000      23.525 -13.218   0.249  0.00  0.00    +0.076 A 
+ATOM      6  F29 36H A1000      22.334 -14.870  -1.006  0.00  0.00    -0.203 F 
+ATOM      7  C30 36H A1000      22.697 -15.345   1.237  0.00  0.00    +0.048 A 
+ENDROOT
+BRANCH   1   8
+ATOM      8  N12 36H A1000      23.022 -15.952   3.576  0.00  0.00    -0.146 N 
+ATOM      9  C9  36H A1000      24.035 -14.761   6.839  0.00  0.00    +0.160 C 
+ATOM     10  N10 36H A1000      23.832 -14.804   5.496  0.00  0.00    -0.200 NA
+ATOM     11  C11 36H A1000      23.220 -15.900   4.929  0.00  0.00    +0.112 C 
+ATOM     12  N31 36H A1000      22.820 -16.970   5.660  0.00  0.00    -0.179 NA
+ATOM     13  C32 36H A1000      23.026 -16.900   6.981  0.00  0.00    +0.104 C 
+ATOM     14  C33 36H A1000      23.617 -15.852   7.666  0.00  0.00    +0.003 C 
+ATOM     15  C34 36H A1000      23.750 -15.998   9.147  0.00  0.00    +0.030 C 
+ATOM     16  H   36H A1000      22.677 -16.826   3.282  0.00  0.00    +0.000 HD
+BRANCH   9  19
+ATOM     17  N4  36H A1000      26.159 -11.982   8.047  0.00  0.00    -0.252 N 
+ATOM     18  C5  36H A1000      26.046 -13.222   7.440  0.00  0.00    +0.094 A 
+ATOM     19  C6  36H A1000      24.689 -13.551   7.365  0.00  0.00    +0.044 A 
+ATOM     20  C7  36H A1000      24.044 -12.425   7.985  0.00  0.00    +0.120 A 
+ATOM     21  N8  36H A1000      24.925 -11.500   8.379  0.00  0.00    -0.168 NA
+BRANCH  17  23
+ATOM     22  C1  36H A1000      27.925 -10.587   7.046  0.00  0.00    +0.026 C 
+ATOM     23  C2  36H A1000      27.378 -11.237   8.332  0.00  0.00    +0.105 C 
+ATOM     24  C3  36H A1000      27.186 -10.164   9.425  0.00  0.00    +0.026 C 
+ENDBRANCH  17  23
+ENDBRANCH   9  19
+ENDBRANCH   1   8
+BRANCH   5  28
+ATOM     25  C20 36H A1000      24.162 -10.305  -2.941  0.00  0.00    +0.061 C 
+ATOM     26  C21 36H A1000      24.464 -11.800  -3.162  0.00  0.00    +0.037 C 
+ATOM     27  C22 36H A1000      24.643 -12.619  -1.881  0.00  0.00    +0.092 C 
+ATOM     28  N17 36H A1000      23.706 -12.337  -0.792  0.00  0.00    -0.306 N 
+ATOM     29  C18 36H A1000      23.211 -10.964  -0.718  0.00  0.00    +0.092 C 
+ATOM     30  C19 36H A1000      22.930 -10.302  -2.041  0.00  0.00    +0.037 C 
+BRANCH  25  32
+ATOM     31  C24 36H A1000      24.835  -8.278  -4.397  0.00  0.00    +0.090 C 
+ATOM     32  N23 36H A1000      23.980  -9.515  -4.276  0.00  0.00    -0.270 NA
+BRANCH  32  33
+ATOM     33  C25 36H A1000      22.566  -9.096  -4.625  0.00  0.00    +0.108 C 
+BRANCH  33  34
+ATOM     34  C26 36H A1000      21.985  -9.973  -5.780  0.00  0.00    +0.199 C 
+BRANCH  34  35
+ATOM     35  O27 36H A1000      20.591  -9.961  -5.768  0.00  0.00    -0.219 OA
+ATOM     36  H   36H A1000      20.269  -9.218  -6.302  0.00  0.00    +0.000 HD
+ENDBRANCH  34  35
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  25  32
+ENDBRANCH   5  28
+TORSDOF 8
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -8.368      3.405      9.469
+REMARK INTER + INTRA:         -12.681
+REMARK INTER:                 -12.087
+REMARK INTRA:                  -0.595
+REMARK UNBOUND:                -0.645
+REMARK  Name = natives/JAK2_native_36H.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N12_1  and  C13_2
+REMARK    2  A    between atoms: C20_4  and  N23_26
+REMARK    3  A    between atoms: C24_7  and  N23_26
+REMARK    4  A    between atoms: C26_8  and  C25_27
+REMARK    5  A    between atoms: C26_8  and  O27_28
+REMARK    6  A    between atoms: C1_10  and  C2_11
+REMARK    7  A    between atoms: C2_11  and  C3_12
+REMARK    8  A    between atoms: C2_11  and  N4_13
+REMARK    9  A    between atoms: C6_15  and  C9_18
+REMARK   10  A    between atoms: C16_22  and  N17_23
+REMARK   11  A    between atoms: N23_26  and  C25_27
+REMARK   12  A    between atoms: C33_33  and  C34_34
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 36H A1000      23.978 -13.862   4.781  0.00  0.00    +0.084 A 
+ATOM      2  C15 36H A1000      24.668 -11.735   5.773  0.00  0.00    +0.018 A 
+ATOM      3  C28 36H A1000      25.194 -13.710   6.902  0.00  0.00    +0.155 A 
+ATOM      4  C14 36H A1000      24.064 -12.470   4.772  0.00  0.00    +0.019 A 
+ATOM      5  C16 36H A1000      25.273 -12.295   6.903  0.00  0.00    +0.076 A 
+ATOM      6  F29 36H A1000      25.704 -14.417   7.921  0.00  0.00    -0.203 F 
+ATOM      7  C30 36H A1000      24.567 -14.458   5.898  0.00  0.00    +0.048 A 
+ENDROOT
+BRANCH   1   8
+ATOM      8  N12 36H A1000      23.366 -14.624   3.782  0.00  0.00    -0.146 N 
+ATOM      9  C9  36H A1000      23.723 -13.407   0.393  0.00  0.00    +0.160 C 
+ATOM     10  N10 36H A1000      23.807 -13.471   1.748  0.00  0.00    -0.200 NA
+ATOM     11  C11 36H A1000      23.292 -14.559   2.417  0.00  0.00    +0.112 C 
+ATOM     12  N31 36H A1000      22.673 -15.582   1.777  0.00  0.00    -0.179 NA
+ATOM     13  C32 36H A1000      22.609 -15.498   0.442  0.00  0.00    +0.104 C 
+ATOM     14  C33 36H A1000      23.098 -14.465  -0.341  0.00  0.00    +0.003 C 
+ATOM     15  C34 36H A1000      22.904 -14.582  -1.817  0.00  0.00    +0.030 C 
+ATOM     16  H   36H A1000      22.870 -15.391   4.148  0.00  0.00    +0.000 HD
+BRANCH   9  19
+ATOM     17  N4  36H A1000      24.801 -10.121  -0.923  0.00  0.00    -0.252 N 
+ATOM     18  C5  36H A1000      23.997 -10.861  -0.072  0.00  0.00    +0.094 A 
+ATOM     19  C6  36H A1000      24.304 -12.214  -0.244  0.00  0.00    +0.044 A 
+ATOM     20  C7  36H A1000      25.322 -12.192  -1.260  0.00  0.00    +0.120 A 
+ATOM     21  N8  36H A1000      25.612 -10.946  -1.650  0.00  0.00    -0.168 NA
+BRANCH  17  23
+ATOM     22  C1  36H A1000      26.289  -8.167  -1.099  0.00  0.00    +0.026 C 
+ATOM     23  C2  36H A1000      24.834  -8.673  -1.084  0.00  0.00    +0.105 C 
+ATOM     24  C3  36H A1000      24.095  -8.192  -2.351  0.00  0.00    +0.026 C 
+ENDBRANCH  17  23
+ENDBRANCH   9  19
+ENDBRANCH   1   8
+BRANCH   5  28
+ATOM     25  C20 36H A1000      27.152  -9.740   9.906  0.00  0.00    +0.061 C 
+ATOM     26  C21 36H A1000      26.042 -10.737  10.296  0.00  0.00    +0.037 C 
+ATOM     27  C22 36H A1000      25.169 -11.219   9.133  0.00  0.00    +0.092 C 
+ATOM     28  N17 36H A1000      25.864 -11.533   7.884  0.00  0.00    -0.306 N 
+ATOM     29  C18 36H A1000      27.073 -10.758   7.616  0.00  0.00    +0.092 C 
+ATOM     30  C19 36H A1000      27.936 -10.464   8.815  0.00  0.00    +0.037 C 
+BRANCH  25  32
+ATOM     31  C24 36H A1000      27.484  -9.709  12.468  0.00  0.00    +0.090 C 
+ATOM     32  N23 36H A1000      28.019  -9.286  11.122  0.00  0.00    -0.270 NA
+BRANCH  32  33
+ATOM     33  C25 36H A1000      28.314  -7.803  11.225  0.00  0.00    +0.108 C 
+BRANCH  33  34
+ATOM     34  C26 36H A1000      29.269  -7.499  12.424  0.00  0.00    +0.199 C 
+BRANCH  34  35
+ATOM     35  O27 36H A1000      28.620  -6.751  13.406  0.00  0.00    -0.219 OA
+ATOM     36  H   36H A1000      29.204  -6.039  13.709  0.00  0.00    +0.000 HD
+ENDBRANCH  34  35
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  25  32
+ENDBRANCH   5  28
+TORSDOF 8
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -8.296      3.483      9.563
+REMARK INTER + INTRA:         -12.578
+REMARK INTER:                 -12.099
+REMARK INTRA:                  -0.478
+REMARK UNBOUND:                -0.645
+REMARK  Name = natives/JAK2_native_36H.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N12_1  and  C13_2
+REMARK    2  A    between atoms: C20_4  and  N23_26
+REMARK    3  A    between atoms: C24_7  and  N23_26
+REMARK    4  A    between atoms: C26_8  and  C25_27
+REMARK    5  A    between atoms: C26_8  and  O27_28
+REMARK    6  A    between atoms: C1_10  and  C2_11
+REMARK    7  A    between atoms: C2_11  and  C3_12
+REMARK    8  A    between atoms: C2_11  and  N4_13
+REMARK    9  A    between atoms: C6_15  and  C9_18
+REMARK   10  A    between atoms: C16_22  and  N17_23
+REMARK   11  A    between atoms: N23_26  and  C25_27
+REMARK   12  A    between atoms: C33_33  and  C34_34
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 36H A1000      23.283 -15.178   1.627  0.00  0.00    +0.084 A 
+ATOM      2  C15 36H A1000      24.355 -13.433   2.965  0.00  0.00    +0.018 A 
+ATOM      3  C28 36H A1000      23.475 -15.293   4.067  0.00  0.00    +0.155 A 
+ATOM      4  C14 36H A1000      23.955 -13.962   1.754  0.00  0.00    +0.019 A 
+ATOM      5  C16 36H A1000      24.146 -14.053   4.201  0.00  0.00    +0.076 A 
+ATOM      6  F29 36H A1000      23.171 -16.020   5.152  0.00  0.00    -0.203 F 
+ATOM      7  C30 36H A1000      23.052 -15.826   2.843  0.00  0.00    +0.048 A 
+ENDROOT
+BRANCH   1   8
+ATOM      8  N12 36H A1000      22.865 -15.729   0.413  0.00  0.00    -0.146 N 
+ATOM      9  C9  36H A1000      21.584 -13.404  -2.046  0.00  0.00    +0.160 C 
+ATOM     10  N10 36H A1000      22.076 -13.892  -0.876  0.00  0.00    -0.200 NA
+ATOM     11  C11 36H A1000      22.378 -15.231  -0.765  0.00  0.00    +0.112 C 
+ATOM     12  N31 36H A1000      22.185 -16.108  -1.781  0.00  0.00    -0.179 NA
+ATOM     13  C32 36H A1000      21.705 -15.601  -2.923  0.00  0.00    +0.104 C 
+ATOM     14  C33 36H A1000      21.376 -14.277  -3.161  0.00  0.00    +0.003 C 
+ATOM     15  C34 36H A1000      20.848 -13.941  -4.516  0.00  0.00    +0.030 C 
+ATOM     16  H   36H A1000      22.937 -16.710   0.403  0.00  0.00    +0.000 HD
+BRANCH   9  19
+ATOM     17  N4  36H A1000      20.356  -9.926  -2.343  0.00  0.00    -0.252 N 
+ATOM     18  C5  36H A1000      20.121 -11.287  -2.438  0.00  0.00    +0.094 A 
+ATOM     19  C6  36H A1000      21.293 -11.961  -2.083  0.00  0.00    +0.044 A 
+ATOM     20  C7  36H A1000      22.212 -10.891  -1.797  0.00  0.00    +0.120 A 
+ATOM     21  N8  36H A1000      21.643  -9.691  -1.949  0.00  0.00    -0.168 NA
+BRANCH  17  23
+ATOM     22  C1  36H A1000      20.023  -7.856  -3.636  0.00  0.00    +0.026 C 
+ATOM     23  C2  36H A1000      19.424  -8.838  -2.611  0.00  0.00    +0.105 C 
+ATOM     24  C3  36H A1000      18.046  -9.334  -3.098  0.00  0.00    +0.026 C 
+ENDBRANCH  17  23
+ENDBRANCH   9  19
+ENDBRANCH   1   8
+BRANCH   5  28
+ATOM     25  C20 36H A1000      25.286 -12.219   7.997  0.00  0.00    +0.061 C 
+ATOM     26  C21 36H A1000      25.787 -13.627   7.615  0.00  0.00    +0.037 C 
+ATOM     27  C22 36H A1000      24.975 -14.326   6.521  0.00  0.00    +0.092 C 
+ATOM     28  N17 36H A1000      24.556 -13.496   5.390  0.00  0.00    -0.306 N 
+ATOM     29  C18 36H A1000      24.314 -12.087   5.690  0.00  0.00    +0.092 C 
+ATOM     30  C19 36H A1000      25.266 -11.459   6.674  0.00  0.00    +0.037 C 
+BRANCH  25  32
+ATOM     31  C24 36H A1000      25.387 -11.154  10.349  0.00  0.00    +0.090 C 
+ATOM     32  N23 36H A1000      26.151 -11.545   9.109  0.00  0.00    -0.270 NA
+BRANCH  32  33
+ATOM     33  C25 36H A1000      26.952 -10.327   8.695  0.00  0.00    +0.108 C 
+BRANCH  33  34
+ATOM     34  C26 36H A1000      28.412 -10.718   8.298  0.00  0.00    +0.199 C 
+BRANCH  34  35
+ATOM     35  O27 36H A1000      28.603 -10.615   6.921  0.00  0.00    -0.219 OA
+ATOM     36  H   36H A1000      27.741 -10.582   6.476  0.00  0.00    +0.000 HD
+ENDBRANCH  34  35
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  25  32
+ENDBRANCH   5  28
+TORSDOF 8
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -8.035      4.576     11.226
+REMARK INTER + INTRA:         -12.203
+REMARK INTER:                 -11.675
+REMARK INTRA:                  -0.528
+REMARK UNBOUND:                -0.645
+REMARK  Name = natives/JAK2_native_36H.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N12_1  and  C13_2
+REMARK    2  A    between atoms: C20_4  and  N23_26
+REMARK    3  A    between atoms: C24_7  and  N23_26
+REMARK    4  A    between atoms: C26_8  and  C25_27
+REMARK    5  A    between atoms: C26_8  and  O27_28
+REMARK    6  A    between atoms: C1_10  and  C2_11
+REMARK    7  A    between atoms: C2_11  and  C3_12
+REMARK    8  A    between atoms: C2_11  and  N4_13
+REMARK    9  A    between atoms: C6_15  and  C9_18
+REMARK   10  A    between atoms: C16_22  and  N17_23
+REMARK   11  A    between atoms: N23_26  and  C25_27
+REMARK   12  A    between atoms: C33_33  and  C34_34
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 36H A1000      24.190 -10.119   0.013  0.00  0.00    +0.084 A 
+ATOM      2  C15 36H A1000      23.541 -12.290   0.936  0.00  0.00    +0.018 A 
+ATOM      3  C28 36H A1000      24.490 -10.711   2.371  0.00  0.00    +0.155 A 
+ATOM      4  C14 36H A1000      23.648 -11.398  -0.113  0.00  0.00    +0.019 A 
+ATOM      5  C16 36H A1000      23.951 -12.015   2.245  0.00  0.00    +0.076 A 
+ATOM      6  F29 36H A1000      24.954 -10.281   3.554  0.00  0.00    -0.203 F 
+ATOM      7  C30 36H A1000      24.616  -9.810   1.307  0.00  0.00    +0.048 A 
+ENDROOT
+BRANCH   1   8
+ATOM      8  N12 36H A1000      24.313  -9.204  -1.036  0.00  0.00    -0.146 N 
+ATOM      9  C9  36H A1000      21.411  -8.802  -3.160  0.00  0.00    +0.160 C 
+ATOM     10  N10 36H A1000      22.230  -9.274  -2.183  0.00  0.00    -0.200 NA
+ATOM     11  C11 36H A1000      23.481  -8.726  -2.012  0.00  0.00    +0.112 C 
+ATOM     12  N31 36H A1000      23.954  -7.730  -2.802  0.00  0.00    -0.179 NA
+ATOM     13  C32 36H A1000      23.126  -7.279  -3.752  0.00  0.00    +0.104 C 
+ATOM     14  C33 36H A1000      21.846  -7.739  -4.013  0.00  0.00    +0.003 C 
+ATOM     15  C34 36H A1000      21.106  -7.087  -5.134  0.00  0.00    +0.030 C 
+ATOM     16  H   36H A1000      25.213  -8.809  -1.085  0.00  0.00    +0.000 HD
+BRANCH   9  19
+ATOM     17  N4  36H A1000      18.342 -10.783  -3.752  0.00  0.00    -0.252 N 
+ATOM     18  C5  36H A1000      19.711 -10.631  -3.895  0.00  0.00    +0.094 A 
+ATOM     19  C6  36H A1000      20.087  -9.438  -3.270  0.00  0.00    +0.044 A 
+ATOM     20  C7  36H A1000      18.839  -8.918  -2.779  0.00  0.00    +0.120 A 
+ATOM     21  N8  36H A1000      17.814  -9.727  -3.065  0.00  0.00    -0.168 NA
+BRANCH  17  23
+ATOM     22  C1  36H A1000      17.730 -13.140  -3.383  0.00  0.00    +0.026 C 
+ATOM     23  C2  36H A1000      17.511 -11.878  -4.237  0.00  0.00    +0.105 C 
+ATOM     24  C3  36H A1000      16.010 -11.521  -4.277  0.00  0.00    +0.026 C 
+ENDBRANCH  17  23
+ENDBRANCH   9  19
+ENDBRANCH   1   8
+BRANCH   5  28
+ATOM     25  C20 36H A1000      23.442 -14.821   5.553  0.00  0.00    +0.061 C 
+ATOM     26  C21 36H A1000      23.760 -15.322   4.130  0.00  0.00    +0.037 C 
+ATOM     27  C22 36H A1000      23.461 -14.321   3.011  0.00  0.00    +0.092 C 
+ATOM     28  N17 36H A1000      23.833 -12.928   3.267  0.00  0.00    -0.306 N 
+ATOM     29  C18 36H A1000      23.776 -12.501   4.663  0.00  0.00    +0.092 C 
+ATOM     30  C19 36H A1000      24.232 -13.520   5.674  0.00  0.00    +0.037 C 
+BRANCH  25  32
+ATOM     31  C24 36H A1000      22.700 -16.913   6.876  0.00  0.00    +0.090 C 
+ATOM     32  N23 36H A1000      23.772 -15.873   6.659  0.00  0.00    -0.270 NA
+BRANCH  32  33
+ATOM     33  C25 36H A1000      24.124 -15.327   8.028  0.00  0.00    +0.108 C 
+BRANCH  33  34
+ATOM     34  C26 36H A1000      23.786 -16.359   9.152  0.00  0.00    +0.199 C 
+BRANCH  34  35
+ATOM     35  O27 36H A1000      23.764 -15.748  10.405  0.00  0.00    -0.219 OA
+ATOM     36  H   36H A1000      23.971 -16.404  11.089  0.00  0.00    +0.000 HD
+ENDBRANCH  34  35
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  25  32
+ENDBRANCH   5  28
+TORSDOF 8
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.927      3.566      6.133
+REMARK INTER + INTRA:         -12.047
+REMARK INTER:                 -11.860
+REMARK INTRA:                  -0.187
+REMARK UNBOUND:                -0.645
+REMARK  Name = natives/JAK2_native_36H.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N12_1  and  C13_2
+REMARK    2  A    between atoms: C20_4  and  N23_26
+REMARK    3  A    between atoms: C24_7  and  N23_26
+REMARK    4  A    between atoms: C26_8  and  C25_27
+REMARK    5  A    between atoms: C26_8  and  O27_28
+REMARK    6  A    between atoms: C1_10  and  C2_11
+REMARK    7  A    between atoms: C2_11  and  C3_12
+REMARK    8  A    between atoms: C2_11  and  N4_13
+REMARK    9  A    between atoms: C6_15  and  C9_18
+REMARK   10  A    between atoms: C16_22  and  N17_23
+REMARK   11  A    between atoms: N23_26  and  C25_27
+REMARK   12  A    between atoms: C33_33  and  C34_34
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 36H A1000      24.467 -11.013   2.429  0.00  0.00    +0.084 A 
+ATOM      2  C15 36H A1000      24.303 -13.223   1.393  0.00  0.00    +0.018 A 
+ATOM      3  C28 36H A1000      23.240 -11.426   0.350  0.00  0.00    +0.155 A 
+ATOM      4  C14 36H A1000      24.754 -12.378   2.387  0.00  0.00    +0.019 A 
+ATOM      5  C16 36H A1000      23.518 -12.814   0.310  0.00  0.00    +0.076 A 
+ATOM      6  F29 36H A1000      22.481 -10.860  -0.601  0.00  0.00    -0.203 F 
+ATOM      7  C30 36H A1000      23.680 -10.568   1.364  0.00  0.00    +0.048 A 
+ENDROOT
+BRANCH   1   8
+ATOM      8  N12 36H A1000      24.909 -10.141   3.428  0.00  0.00    -0.146 N 
+ATOM      9  C9  36H A1000      25.213 -11.535   6.753  0.00  0.00    +0.160 C 
+ATOM     10  N10 36H A1000      24.931 -11.429   5.428  0.00  0.00    -0.200 NA
+ATOM     11  C11 36H A1000      25.199 -10.255   4.760  0.00  0.00    +0.112 C 
+ATOM     12  N31 36H A1000      25.723  -9.169   5.380  0.00  0.00    -0.179 NA
+ATOM     13  C32 36H A1000      25.997  -9.300   6.683  0.00  0.00    +0.104 C 
+ATOM     14  C33 36H A1000      25.785 -10.428   7.458  0.00  0.00    +0.003 C 
+ATOM     15  C34 36H A1000      26.161 -10.342   8.901  0.00  0.00    +0.030 C 
+ATOM     16  H   36H A1000      25.043  -9.226   3.093  0.00  0.00    +0.000 HD
+BRANCH   9  19
+ATOM     17  N4  36H A1000      24.303 -14.953   7.838  0.00  0.00    -0.252 N 
+ATOM     18  C5  36H A1000      24.507 -14.039   6.818  0.00  0.00    +0.094 A 
+ATOM     19  C6  36H A1000      24.902 -12.826   7.389  0.00  0.00    +0.044 A 
+ATOM     20  C7  36H A1000      24.891 -13.109   8.800  0.00  0.00    +0.120 A 
+ATOM     21  N8  36H A1000      24.541 -14.374   9.052  0.00  0.00    -0.168 NA
+BRANCH  17  23
+ATOM     22  C1  36H A1000      23.466 -16.901   9.091  0.00  0.00    +0.026 C 
+ATOM     23  C2  36H A1000      23.889 -16.346   7.718  0.00  0.00    +0.105 C 
+ATOM     24  C3  36H A1000      22.754 -16.550   6.692  0.00  0.00    +0.026 C 
+ENDBRANCH  17  23
+ENDBRANCH   9  19
+ENDBRANCH   1   8
+BRANCH   5  28
+ATOM     25  C20 36H A1000      21.980 -15.578  -2.701  0.00  0.00    +0.061 C 
+ATOM     26  C21 36H A1000      22.931 -14.429  -3.092  0.00  0.00    +0.037 C 
+ATOM     27  C22 36H A1000      23.023 -13.292  -2.071  0.00  0.00    +0.092 C 
+ATOM     28  N17 36H A1000      23.083 -13.685  -0.662  0.00  0.00    -0.306 N 
+ATOM     29  C18 36H A1000      22.386 -14.921  -0.316  0.00  0.00    +0.092 C 
+ATOM     30  C19 36H A1000      22.483 -16.029  -1.333  0.00  0.00    +0.037 C 
+BRANCH  25  32
+ATOM     31  C24 36H A1000      21.953 -16.238  -5.199  0.00  0.00    +0.090 C 
+ATOM     32  N23 36H A1000      21.927 -16.717  -3.769  0.00  0.00    -0.270 NA
+BRANCH  32  33
+ATOM     33  C25 36H A1000      20.769 -17.689  -3.662  0.00  0.00    +0.108 C 
+BRANCH  33  34
+ATOM     34  C26 36H A1000      21.256 -19.098  -3.193  0.00  0.00    +0.199 C 
+BRANCH  34  35
+ATOM     35  O27 36H A1000      22.629 -19.100  -2.949  0.00  0.00    -0.219 OA
+ATOM     36  H   36H A1000      22.953 -20.014  -2.925  0.00  0.00    +0.000 HD
+ENDBRANCH  34  35
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  25  32
+ENDBRANCH   5  28
+TORSDOF 8
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.341      6.273      8.687
+REMARK INTER + INTRA:         -11.205
+REMARK INTER:                 -10.496
+REMARK INTRA:                  -0.708
+REMARK UNBOUND:                -0.645
+REMARK  Name = natives/JAK2_native_36H.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N12_1  and  C13_2
+REMARK    2  A    between atoms: C20_4  and  N23_26
+REMARK    3  A    between atoms: C24_7  and  N23_26
+REMARK    4  A    between atoms: C26_8  and  C25_27
+REMARK    5  A    between atoms: C26_8  and  O27_28
+REMARK    6  A    between atoms: C1_10  and  C2_11
+REMARK    7  A    between atoms: C2_11  and  C3_12
+REMARK    8  A    between atoms: C2_11  and  N4_13
+REMARK    9  A    between atoms: C6_15  and  C9_18
+REMARK   10  A    between atoms: C16_22  and  N17_23
+REMARK   11  A    between atoms: N23_26  and  C25_27
+REMARK   12  A    between atoms: C33_33  and  C34_34
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 36H A1000      21.680 -10.809  -1.567  0.00  0.00    +0.084 A 
+ATOM      2  C15 36H A1000      21.153 -12.882  -2.754  0.00  0.00    +0.018 A 
+ATOM      3  C28 36H A1000      19.475 -11.274  -2.528  0.00  0.00    +0.155 A 
+ATOM      4  C14 36H A1000      22.029 -12.062  -2.071  0.00  0.00    +0.019 A 
+ATOM      5  C16 36H A1000      19.822 -12.552  -3.031  0.00  0.00    +0.076 A 
+ATOM      6  F29 36H A1000      18.230 -10.800  -2.683  0.00  0.00    -0.203 F 
+ATOM      7  C30 36H A1000      20.355 -10.446  -1.820  0.00  0.00    +0.048 A 
+ENDROOT
+BRANCH   1   8
+ATOM      8  N12 36H A1000      22.549  -9.967  -0.868  0.00  0.00    -0.146 N 
+ATOM      9  C9  36H A1000      23.984 -11.307   2.171  0.00  0.00    +0.160 C 
+ATOM     10  N10 36H A1000      23.224 -11.203   1.049  0.00  0.00    -0.200 NA
+ATOM     11  C11 36H A1000      23.319 -10.080   0.257  0.00  0.00    +0.112 C 
+ATOM     12  N31 36H A1000      24.136  -9.042   0.561  0.00  0.00    -0.179 NA
+ATOM     13  C32 36H A1000      24.879  -9.171   1.668  0.00  0.00    +0.104 C 
+ATOM     14  C33 36H A1000      24.881 -10.252   2.534  0.00  0.00    +0.003 C 
+ATOM     15  C34 36H A1000      25.790 -10.173   3.716  0.00  0.00    +0.030 C 
+ATOM     16  H   36H A1000      22.626  -9.079  -1.286  0.00  0.00    +0.000 HD
+BRANCH   9  19
+ATOM     17  N4  36H A1000      23.540 -14.073   4.588  0.00  0.00    -0.252 N 
+ATOM     18  C5  36H A1000      23.564 -12.715   4.319  0.00  0.00    +0.094 A 
+ATOM     19  C6  36H A1000      23.827 -12.542   2.957  0.00  0.00    +0.044 A 
+ATOM     20  C7  36H A1000      23.967 -13.890   2.477  0.00  0.00    +0.120 A 
+ATOM     21  N8  36H A1000      23.789 -14.789   3.451  0.00  0.00    -0.168 NA
+BRANCH  17  23
+ATOM     22  C1  36H A1000      22.977 -16.217   5.661  0.00  0.00    +0.026 C 
+ATOM     23  C2  36H A1000      23.298 -14.725   5.869  0.00  0.00    +0.105 C 
+ATOM     24  C3  36H A1000      24.476 -14.570   6.855  0.00  0.00    +0.026 C 
+ENDBRANCH  17  23
+ENDBRANCH   9  19
+ENDBRANCH   1   8
+BRANCH   5  28
+ATOM     25  C20 36H A1000      17.199 -15.168  -5.344  0.00  0.00    +0.061 C 
+ATOM     26  C21 36H A1000      17.858 -15.659  -4.039  0.00  0.00    +0.037 C 
+ATOM     27  C22 36H A1000      19.076 -14.850  -3.587  0.00  0.00    +0.092 C 
+ATOM     28  N17 36H A1000      18.974 -13.395  -3.712  0.00  0.00    -0.306 N 
+ATOM     29  C18 36H A1000      18.141 -12.907  -4.809  0.00  0.00    +0.092 C 
+ATOM     30  C19 36H A1000      16.887 -13.699  -5.074  0.00  0.00    +0.037 C 
+BRANCH  25  32
+ATOM     31  C24 36H A1000      16.178 -17.512  -5.723  0.00  0.00    +0.090 C 
+ATOM     32  N23 36H A1000      15.958 -16.020  -5.759  0.00  0.00    -0.270 NA
+BRANCH  32  33
+ATOM     33  C25 36H A1000      15.346 -15.708  -7.110  0.00  0.00    +0.108 C 
+BRANCH  33  34
+ATOM     34  C26 36H A1000      13.837 -16.111  -7.153  0.00  0.00    +0.199 C 
+BRANCH  34  35
+ATOM     35  O27 36H A1000      13.113 -15.458  -6.157  0.00  0.00    -0.219 OA
+ATOM     36  H   36H A1000      13.244 -15.913  -5.310  0.00  0.00    +0.000 HD
+ENDBRANCH  34  35
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  25  32
+ENDBRANCH   5  28
+TORSDOF 8
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -7.311      3.587      5.972
+REMARK INTER + INTRA:         -11.161
+REMARK INTER:                 -11.023
+REMARK INTRA:                  -0.138
+REMARK UNBOUND:                -0.645
+REMARK  Name = natives/JAK2_native_36H.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N12_1  and  C13_2
+REMARK    2  A    between atoms: C20_4  and  N23_26
+REMARK    3  A    between atoms: C24_7  and  N23_26
+REMARK    4  A    between atoms: C26_8  and  C25_27
+REMARK    5  A    between atoms: C26_8  and  O27_28
+REMARK    6  A    between atoms: C1_10  and  C2_11
+REMARK    7  A    between atoms: C2_11  and  C3_12
+REMARK    8  A    between atoms: C2_11  and  N4_13
+REMARK    9  A    between atoms: C6_15  and  C9_18
+REMARK   10  A    between atoms: C16_22  and  N17_23
+REMARK   11  A    between atoms: N23_26  and  C25_27
+REMARK   12  A    between atoms: C33_33  and  C34_34
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C13 36H A1000      24.413 -10.657   2.305  0.00  0.00    +0.084 A 
+ATOM      2  C15 36H A1000      23.829 -12.775   1.229  0.00  0.00    +0.018 A 
+ATOM      3  C28 36H A1000      23.096 -10.789   0.243  0.00  0.00    +0.155 A 
+ATOM      4  C14 36H A1000      24.444 -12.050   2.230  0.00  0.00    +0.019 A 
+ATOM      5  C16 36H A1000      23.114 -12.204   0.170  0.00  0.00    +0.076 A 
+ATOM      6  F29 36H A1000      22.439 -10.071  -0.680  0.00  0.00    -0.203 F 
+ATOM      7  C30 36H A1000      23.704 -10.050   1.265  0.00  0.00    +0.048 A 
+ENDROOT
+BRANCH   1   8
+ATOM      8  N12 36H A1000      25.024  -9.904   3.311  0.00  0.00    -0.146 N 
+ATOM      9  C9  36H A1000      25.316 -11.494   6.548  0.00  0.00    +0.160 C 
+ATOM     10  N10 36H A1000      24.979 -11.284   5.248  0.00  0.00    -0.200 NA
+ATOM     11  C11 36H A1000      25.369 -10.124   4.617  0.00  0.00    +0.112 C 
+ATOM     12  N31 36H A1000      26.069  -9.151   5.249  0.00  0.00    -0.179 NA
+ATOM     13  C32 36H A1000      26.394  -9.384   6.527  0.00  0.00    +0.104 C 
+ATOM     14  C33 36H A1000      26.072 -10.512   7.264  0.00  0.00    +0.003 C 
+ATOM     15  C34 36H A1000      26.535 -10.550   8.683  0.00  0.00    +0.030 C 
+ATOM     16  H   36H A1000      25.264  -8.999   3.008  0.00  0.00    +0.000 HD
+BRANCH   9  19
+ATOM     17  N4  36H A1000      24.165 -14.872   7.526  0.00  0.00    -0.252 N 
+ATOM     18  C5  36H A1000      24.584 -13.992   6.543  0.00  0.00    +0.094 A 
+ATOM     19  C6  36H A1000      24.867 -12.762   7.146  0.00  0.00    +0.044 A 
+ATOM     20  C7  36H A1000      24.563 -13.000   8.532  0.00  0.00    +0.120 A 
+ATOM     21  N8  36H A1000      24.154 -14.255   8.745  0.00  0.00    -0.168 NA
+BRANCH  17  23
+ATOM     22  C1  36H A1000      23.279 -16.843   8.708  0.00  0.00    +0.026 C 
+ATOM     23  C2  36H A1000      23.769 -16.265   7.366  0.00  0.00    +0.105 C 
+ATOM     24  C3  36H A1000      22.690 -16.464   6.281  0.00  0.00    +0.026 C 
+ENDBRANCH  17  23
+ENDBRANCH   9  19
+ENDBRANCH   1   8
+BRANCH   5  28
+ATOM     25  C20 36H A1000      21.190 -14.452  -3.042  0.00  0.00    +0.061 C 
+ATOM     26  C21 36H A1000      22.337 -15.072  -2.217  0.00  0.00    +0.037 C 
+ATOM     27  C22 36H A1000      23.210 -14.063  -1.466  0.00  0.00    +0.092 C 
+ATOM     28  N17 36H A1000      22.511 -12.957  -0.810  0.00  0.00    -0.306 N 
+ATOM     29  C18 36H A1000      21.274 -12.516  -1.451  0.00  0.00    +0.092 C 
+ATOM     30  C19 36H A1000      20.416 -13.611  -2.031  0.00  0.00    +0.037 C 
+BRANCH  25  32
+ATOM     31  C24 36H A1000      21.081 -16.749  -4.220  0.00  0.00    +0.090 C 
+ATOM     32  N23 36H A1000      20.324 -15.521  -3.780  0.00  0.00    -0.270 NA
+BRANCH  32  33
+ATOM     33  C25 36H A1000      19.545 -15.041  -4.989  0.00  0.00    +0.108 C 
+BRANCH  33  34
+ATOM     34  C26 36H A1000      20.202 -13.768  -5.615  0.00  0.00    +0.199 C 
+BRANCH  34  35
+ATOM     35  O27 36H A1000      19.234 -12.898  -6.115  0.00  0.00    -0.219 OA
+ATOM     36  H   36H A1000      18.481 -13.409  -6.449  0.00  0.00    +0.000 HD
+ENDBRANCH  34  35
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  25  32
+ENDBRANCH   5  28
+TORSDOF 8
+ENDMDL

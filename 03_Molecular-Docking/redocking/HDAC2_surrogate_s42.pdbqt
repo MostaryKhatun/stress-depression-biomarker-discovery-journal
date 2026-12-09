@@ -1,0 +1,576 @@
+MODEL 1
+REMARK VINA RESULT:    -7.053      0.000      0.000
+REMARK INTER + INTRA:         -10.849
+REMARK INTER:                 -10.558
+REMARK INTRA:                  -0.291
+REMARK UNBOUND:                -0.291
+REMARK  Name = natives/HDAC2_surrogate_native_SHH.pdb
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_1  and  N1_3
+REMARK    2  A    between atoms: C1_4  and  C2_5
+REMARK    3  A    between atoms: C2_5  and  C3_6
+REMARK    4  A    between atoms: C3_6  and  C4_7
+REMARK    5  A    between atoms: C4_7  and  C5_8
+REMARK    6  A    between atoms: C5_8  and  C6_9
+REMARK    7  A    between atoms: C6_9  and  C7_10
+REMARK    8  A    between atoms: C7_10  and  C8_11
+REMARK    9  A    between atoms: N2_13  and  C9_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  SHH A 407      26.394 -17.109  -0.703  0.00  0.00    +0.010 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C5  SHH A 407      25.216 -17.826  -0.016  0.00  0.00    +0.001 C 
+BRANCH   2   3
+ATOM      3  C4  SHH A 407      24.037 -17.864  -1.008  0.00  0.00    +0.001 C 
+BRANCH   3   4
+ATOM      4  C3  SHH A 407      22.694 -17.898  -0.258  0.00  0.00    +0.010 C 
+BRANCH   4   5
+ATOM      5  C2  SHH A 407      21.762 -18.864  -1.036  0.00  0.00    +0.089 C 
+BRANCH   5   8
+ATOM      6  O2  SHH A 407      20.553 -19.296   0.990  0.00  0.00    -0.271 OA
+ATOM      7  N1  SHH A 407      19.548 -19.926  -0.883  0.00  0.00    -0.028 N 
+ATOM      8  C1  SHH A 407      20.588 -19.367  -0.233  0.00  0.00    +0.270 C 
+ATOM      9  H   SHH A 407      19.560 -19.991  -1.865  0.00  0.00    +0.000 HD
+BRANCH   7  10
+ATOM     10  O1  SHH A 407      18.447 -20.417  -0.162  0.00  0.00    -0.071 OA
+ATOM     11  H   SHH A 407      18.555 -21.370  -0.015  0.00  0.00    +0.000 HD
+ENDBRANCH   7  10
+ENDBRANCH   5   8
+ENDBRANCH   4   5
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  12
+ATOM     12  C7  SHH A 407      26.185 -15.584  -0.745  0.00  0.00    +0.087 C 
+BRANCH  12  13
+ATOM     13  C8  SHH A 407      26.280 -15.029  -2.146  0.00  0.00    +0.246 C 
+ATOM     14  O3  SHH A 407      25.244 -14.693  -2.688  0.00  0.00    -0.273 OA
+ATOM     15  N2  SHH A 407      27.509 -14.938  -2.747  0.00  0.00    -0.179 N 
+ATOM     16  H   SHH A 407      28.272 -15.201  -2.184  0.00  0.00    +0.000 HD
+BRANCH  15  17
+ATOM     17  C9  SHH A 407      27.843 -14.519  -4.062  0.00  0.00    +0.073 A 
+ATOM     18  C10 SHH A 407      28.692 -15.241  -4.914  0.00  0.00    +0.017 A 
+ATOM     19  C11 SHH A 407      29.046 -14.726  -6.161  0.00  0.00    +0.001 A 
+ATOM     20  C12 SHH A 407      28.565 -13.483  -6.571  0.00  0.00    +0.000 A 
+ATOM     21  C13 SHH A 407      27.740 -12.747  -5.725  0.00  0.00    +0.001 A 
+ATOM     22  C14 SHH A 407      27.407 -13.250  -4.472  0.00  0.00    +0.017 A 
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 9
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -7.047      1.264      1.704
+REMARK INTER + INTRA:         -10.839
+REMARK INTER:                 -10.411
+REMARK INTRA:                  -0.428
+REMARK UNBOUND:                -0.291
+REMARK  Name = natives/HDAC2_surrogate_native_SHH.pdb
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_1  and  N1_3
+REMARK    2  A    between atoms: C1_4  and  C2_5
+REMARK    3  A    between atoms: C2_5  and  C3_6
+REMARK    4  A    between atoms: C3_6  and  C4_7
+REMARK    5  A    between atoms: C4_7  and  C5_8
+REMARK    6  A    between atoms: C5_8  and  C6_9
+REMARK    7  A    between atoms: C6_9  and  C7_10
+REMARK    8  A    between atoms: C7_10  and  C8_11
+REMARK    9  A    between atoms: N2_13  and  C9_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  SHH A 407      26.487 -17.344  -0.161  0.00  0.00    +0.010 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C5  SHH A 407      25.111 -18.029  -0.066  0.00  0.00    +0.001 C 
+BRANCH   2   3
+ATOM      3  C4  SHH A 407      24.134 -17.267  -0.981  0.00  0.00    +0.001 C 
+BRANCH   3   4
+ATOM      4  C3  SHH A 407      22.691 -17.389  -0.461  0.00  0.00    +0.010 C 
+BRANCH   4   5
+ATOM      5  C2  SHH A 407      22.253 -18.862  -0.674  0.00  0.00    +0.089 C 
+BRANCH   5   8
+ATOM      6  O2  SHH A 407      19.919 -19.207  -1.108  0.00  0.00    -0.271 OA
+ATOM      7  N1  SHH A 407      20.528 -19.315   1.021  0.00  0.00    -0.028 N 
+ATOM      8  C1  SHH A 407      20.823 -19.142  -0.282  0.00  0.00    +0.270 C 
+ATOM      9  H   SHH A 407      21.242 -19.266   1.696  0.00  0.00    +0.000 HD
+BRANCH   7  10
+ATOM     10  O1  SHH A 407      19.204 -19.563   1.418  0.00  0.00    -0.071 OA
+ATOM     11  H   SHH A 407      18.885 -20.375   0.993  0.00  0.00    +0.000 HD
+ENDBRANCH   7  10
+ENDBRANCH   5   8
+ENDBRANCH   4   5
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  12
+ATOM     12  C7  SHH A 407      26.353 -15.830  -0.401  0.00  0.00    +0.087 C 
+BRANCH  12  13
+ATOM     13  C8  SHH A 407      27.201 -15.353  -1.556  0.00  0.00    +0.246 C 
+ATOM     14  O3  SHH A 407      28.408 -15.458  -1.447  0.00  0.00    -0.273 OA
+ATOM     15  N2  SHH A 407      26.588 -14.820  -2.661  0.00  0.00    -0.179 N 
+ATOM     16  H   SHH A 407      25.604 -14.833  -2.642  0.00  0.00    +0.000 HD
+BRANCH  15  17
+ATOM     17  C9  SHH A 407      27.163 -14.251  -3.827  0.00  0.00    +0.073 A 
+ATOM     18  C10 SHH A 407      26.980 -12.913  -4.209  0.00  0.00    +0.017 A 
+ATOM     19  C11 SHH A 407      27.504 -12.444  -5.414  0.00  0.00    +0.001 A 
+ATOM     20  C12 SHH A 407      28.210 -13.304  -6.255  0.00  0.00    +0.000 A 
+ATOM     21  C13 SHH A 407      28.378 -14.639  -5.898  0.00  0.00    +0.001 A 
+ATOM     22  C14 SHH A 407      27.835 -15.111  -4.708  0.00  0.00    +0.017 A 
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 9
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -6.738      3.295      5.058
+REMARK INTER + INTRA:         -10.377
+REMARK INTER:                  -9.863
+REMARK INTRA:                  -0.514
+REMARK UNBOUND:                -0.291
+REMARK  Name = natives/HDAC2_surrogate_native_SHH.pdb
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_1  and  N1_3
+REMARK    2  A    between atoms: C1_4  and  C2_5
+REMARK    3  A    between atoms: C2_5  and  C3_6
+REMARK    4  A    between atoms: C3_6  and  C4_7
+REMARK    5  A    between atoms: C4_7  and  C5_8
+REMARK    6  A    between atoms: C5_8  and  C6_9
+REMARK    7  A    between atoms: C6_9  and  C7_10
+REMARK    8  A    between atoms: C7_10  and  C8_11
+REMARK    9  A    between atoms: N2_13  and  C9_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  SHH A 407      27.222 -17.005  -0.601  0.00  0.00    +0.010 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C5  SHH A 407      26.050 -17.798   0.008  0.00  0.00    +0.001 C 
+BRANCH   2   3
+ATOM      3  C4  SHH A 407      24.814 -17.587  -0.887  0.00  0.00    +0.001 C 
+BRANCH   3   4
+ATOM      4  C3  SHH A 407      23.519 -17.862  -0.103  0.00  0.00    +0.010 C 
+BRANCH   4   5
+ATOM      5  C2  SHH A 407      22.674 -18.848  -0.952  0.00  0.00    +0.089 C 
+BRANCH   5   8
+ATOM      6  O2  SHH A 407      20.391 -18.121  -0.839  0.00  0.00    -0.271 OA
+ATOM      7  N1  SHH A 407      20.859 -19.991   0.254  0.00  0.00    -0.028 N 
+ATOM      8  C1  SHH A 407      21.232 -18.953  -0.520  0.00  0.00    +0.270 C 
+ATOM      9  H   SHH A 407      21.522 -20.668   0.520  0.00  0.00    +0.000 HD
+BRANCH   7  10
+ATOM     10  O1  SHH A 407      19.527 -20.109   0.684  0.00  0.00    -0.071 OA
+ATOM     11  H   SHH A 407      19.358 -21.021   0.968  0.00  0.00    +0.000 HD
+ENDBRANCH   7  10
+ENDBRANCH   5   8
+ENDBRANCH   4   5
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  12
+ATOM     12  C7  SHH A 407      26.759 -15.650  -1.166  0.00  0.00    +0.087 C 
+BRANCH  12  13
+ATOM     13  C8  SHH A 407      27.305 -14.483  -0.378  0.00  0.00    +0.246 C 
+ATOM     14  O3  SHH A 407      28.267 -13.897  -0.838  0.00  0.00    -0.273 OA
+ATOM     15  N2  SHH A 407      26.712 -14.142   0.810  0.00  0.00    -0.179 N 
+ATOM     16  H   SHH A 407      25.915 -14.667   1.048  0.00  0.00    +0.000 HD
+BRANCH  15  17
+ATOM     17  C9  SHH A 407      27.080 -13.142   1.748  0.00  0.00    +0.073 A 
+ATOM     18  C10 SHH A 407      26.809 -11.776   1.572  0.00  0.00    +0.017 A 
+ATOM     19  C11 SHH A 407      27.277 -10.839   2.494  0.00  0.00    +0.001 A 
+ATOM     20  C12 SHH A 407      28.024 -11.249   3.597  0.00  0.00    +0.000 A 
+ATOM     21  C13 SHH A 407      28.319 -12.599   3.770  0.00  0.00    +0.001 A 
+ATOM     22  C14 SHH A 407      27.873 -13.530   2.838  0.00  0.00    +0.017 A 
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 9
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -6.688      4.793      6.802
+REMARK INTER + INTRA:         -10.302
+REMARK INTER:                  -9.749
+REMARK INTRA:                  -0.553
+REMARK UNBOUND:                -0.291
+REMARK  Name = natives/HDAC2_surrogate_native_SHH.pdb
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_1  and  N1_3
+REMARK    2  A    between atoms: C1_4  and  C2_5
+REMARK    3  A    between atoms: C2_5  and  C3_6
+REMARK    4  A    between atoms: C3_6  and  C4_7
+REMARK    5  A    between atoms: C4_7  and  C5_8
+REMARK    6  A    between atoms: C5_8  and  C6_9
+REMARK    7  A    between atoms: C6_9  and  C7_10
+REMARK    8  A    between atoms: C7_10  and  C8_11
+REMARK    9  A    between atoms: N2_13  and  C9_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  SHH A 407      27.564 -15.341   0.555  0.00  0.00    +0.010 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C5  SHH A 407      27.024 -16.171  -0.625  0.00  0.00    +0.001 C 
+BRANCH   2   3
+ATOM      3  C4  SHH A 407      26.978 -17.648  -0.188  0.00  0.00    +0.001 C 
+BRANCH   3   4
+ATOM      4  C3  SHH A 407      25.563 -18.036   0.277  0.00  0.00    +0.010 C 
+BRANCH   4   5
+ATOM      5  C2  SHH A 407      24.589 -17.664  -0.872  0.00  0.00    +0.089 C 
+BRANCH   5   8
+ATOM      6  O2  SHH A 407      22.361 -16.977  -0.310  0.00  0.00    -0.271 OA
+ATOM      7  N1  SHH A 407      22.673 -19.163  -0.501  0.00  0.00    -0.028 N 
+ATOM      8  C1  SHH A 407      23.134 -17.898  -0.546  0.00  0.00    +0.270 C 
+ATOM      9  H   SHH A 407      23.281 -19.914  -0.689  0.00  0.00    +0.000 HD
+BRANCH   7  10
+ATOM     10  O1  SHH A 407      21.327 -19.413  -0.187  0.00  0.00    -0.071 OA
+ATOM     11  H   SHH A 407      20.832 -19.588  -1.002  0.00  0.00    +0.000 HD
+ENDBRANCH   7  10
+ENDBRANCH   5   8
+ENDBRANCH   4   5
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  12
+ATOM     12  C7  SHH A 407      26.923 -13.942   0.606  0.00  0.00    +0.087 C 
+BRANCH  12  13
+ATOM     13  C8  SHH A 407      27.291 -13.187   1.860  0.00  0.00    +0.246 C 
+ATOM     14  O3  SHH A 407      26.925 -12.029   1.946  0.00  0.00    -0.273 OA
+ATOM     15  N2  SHH A 407      28.021 -13.820   2.833  0.00  0.00    -0.179 N 
+ATOM     16  H   SHH A 407      28.216 -14.769   2.661  0.00  0.00    +0.000 HD
+BRANCH  15  17
+ATOM     17  C9  SHH A 407      28.538 -13.308   4.052  0.00  0.00    +0.073 A 
+ATOM     18  C10 SHH A 407      27.852 -13.375   5.274  0.00  0.00    +0.017 A 
+ATOM     19  C11 SHH A 407      28.382 -12.772   6.415  0.00  0.00    +0.001 A 
+ATOM     20  C12 SHH A 407      29.598 -12.092   6.351  0.00  0.00    +0.000 A 
+ATOM     21  C13 SHH A 407      30.276 -11.999   5.139  0.00  0.00    +0.001 A 
+ATOM     22  C14 SHH A 407      29.736 -12.579   3.997  0.00  0.00    +0.017 A 
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 9
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -6.635      1.819      2.648
+REMARK INTER + INTRA:         -10.223
+REMARK INTER:                  -9.709
+REMARK INTRA:                  -0.514
+REMARK UNBOUND:                -0.291
+REMARK  Name = natives/HDAC2_surrogate_native_SHH.pdb
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_1  and  N1_3
+REMARK    2  A    between atoms: C1_4  and  C2_5
+REMARK    3  A    between atoms: C2_5  and  C3_6
+REMARK    4  A    between atoms: C3_6  and  C4_7
+REMARK    5  A    between atoms: C4_7  and  C5_8
+REMARK    6  A    between atoms: C5_8  and  C6_9
+REMARK    7  A    between atoms: C6_9  and  C7_10
+REMARK    8  A    between atoms: C7_10  and  C8_11
+REMARK    9  A    between atoms: N2_13  and  C9_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  SHH A 407      27.214 -16.136  -1.147  0.00  0.00    +0.010 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C5  SHH A 407      27.568 -17.151  -0.044  0.00  0.00    +0.001 C 
+BRANCH   2   3
+ATOM      3  C4  SHH A 407      26.314 -17.999   0.245  0.00  0.00    +0.001 C 
+BRANCH   3   4
+ATOM      4  C3  SHH A 407      25.050 -17.304  -0.292  0.00  0.00    +0.010 C 
+BRANCH   4   5
+ATOM      5  C2  SHH A 407      23.986 -18.409  -0.521  0.00  0.00    +0.089 C 
+BRANCH   5   8
+ATOM      6  O2  SHH A 407      22.303 -16.701  -0.552  0.00  0.00    -0.271 OA
+ATOM      7  N1  SHH A 407      21.558 -18.786  -0.649  0.00  0.00    -0.028 N 
+ATOM      8  C1  SHH A 407      22.568 -17.897  -0.579  0.00  0.00    +0.270 C 
+ATOM      9  H   SHH A 407      21.753 -19.750  -0.672  0.00  0.00    +0.000 HD
+BRANCH   7  10
+ATOM     10  O1  SHH A 407      20.226 -18.340  -0.689  0.00  0.00    -0.071 OA
+ATOM     11  H   SHH A 407      20.114 -17.724  -1.430  0.00  0.00    +0.000 HD
+ENDBRANCH   7  10
+ENDBRANCH   5   8
+ENDBRANCH   4   5
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  12
+ATOM     12  C7  SHH A 407      28.191 -16.222  -2.333  0.00  0.00    +0.087 C 
+BRANCH  12  13
+ATOM     13  C8  SHH A 407      28.336 -14.904  -3.055  0.00  0.00    +0.246 C 
+ATOM     14  O3  SHH A 407      29.198 -14.141  -2.662  0.00  0.00    -0.273 OA
+ATOM     15  N2  SHH A 407      27.496 -14.617  -4.101  0.00  0.00    -0.179 N 
+ATOM     16  H   SHH A 407      26.872 -15.337  -4.347  0.00  0.00    +0.000 HD
+BRANCH  15  17
+ATOM     17  C9  SHH A 407      27.394 -13.436  -4.880  0.00  0.00    +0.073 A 
+ATOM     18  C10 SHH A 407      26.411 -12.455  -4.678  0.00  0.00    +0.017 A 
+ATOM     19  C11 SHH A 407      26.316 -11.361  -5.539  0.00  0.00    +0.001 A 
+ATOM     20  C12 SHH A 407      27.196 -11.234  -6.613  0.00  0.00    +0.000 A 
+ATOM     21  C13 SHH A 407      28.161 -12.212  -6.837  0.00  0.00    +0.001 A 
+ATOM     22  C14 SHH A 407      28.239 -13.314  -5.994  0.00  0.00    +0.017 A 
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 9
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -6.376      3.865      7.423
+REMARK INTER + INTRA:          -9.835
+REMARK INTER:                  -8.473
+REMARK INTRA:                  -1.362
+REMARK UNBOUND:                -0.291
+REMARK  Name = natives/HDAC2_surrogate_native_SHH.pdb
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_1  and  N1_3
+REMARK    2  A    between atoms: C1_4  and  C2_5
+REMARK    3  A    between atoms: C2_5  and  C3_6
+REMARK    4  A    between atoms: C3_6  and  C4_7
+REMARK    5  A    between atoms: C4_7  and  C5_8
+REMARK    6  A    between atoms: C5_8  and  C6_9
+REMARK    7  A    between atoms: C6_9  and  C7_10
+REMARK    8  A    between atoms: C7_10  and  C8_11
+REMARK    9  A    between atoms: N2_13  and  C9_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  SHH A 407      26.707 -13.269  -4.884  0.00  0.00    +0.010 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C5  SHH A 407      27.491 -14.537  -5.270  0.00  0.00    +0.001 C 
+BRANCH   2   3
+ATOM      3  C4  SHH A 407      28.841 -14.508  -4.528  0.00  0.00    +0.001 C 
+BRANCH   3   4
+ATOM      4  C3  SHH A 407      28.986 -15.736  -3.611  0.00  0.00    +0.010 C 
+BRANCH   4   5
+ATOM      5  C2  SHH A 407      30.163 -15.444  -2.643  0.00  0.00    +0.089 C 
+BRANCH   5   8
+ATOM      6  O2  SHH A 407      30.167 -15.608  -0.250  0.00  0.00    -0.271 OA
+ATOM      7  N1  SHH A 407      28.831 -14.060  -1.106  0.00  0.00    -0.028 N 
+ATOM      8  C1  SHH A 407      29.733 -15.050  -1.251  0.00  0.00    +0.270 C 
+ATOM      9  H   SHH A 407      28.473 -13.601  -1.900  0.00  0.00    +0.000 HD
+BRANCH   7  10
+ATOM     10  O1  SHH A 407      28.401 -13.680   0.176  0.00  0.00    -0.071 OA
+ATOM     11  H   SHH A 407      29.009 -13.017   0.539  0.00  0.00    +0.000 HD
+ENDBRANCH   7  10
+ENDBRANCH   5   8
+ENDBRANCH   4   5
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  12
+ATOM     12  C7  SHH A 407      25.389 -13.612  -4.166  0.00  0.00    +0.087 C 
+BRANCH  12  13
+ATOM     13  C8  SHH A 407      25.618 -14.314  -2.849  0.00  0.00    +0.246 C 
+ATOM     14  O3  SHH A 407      26.181 -13.689  -1.970  0.00  0.00    -0.273 OA
+ATOM     15  N2  SHH A 407      25.200 -15.612  -2.701  0.00  0.00    -0.179 N 
+ATOM     16  H   SHH A 407      24.718 -15.988  -3.472  0.00  0.00    +0.000 HD
+BRANCH  15  17
+ATOM     17  C9  SHH A 407      25.359 -16.492  -1.599  0.00  0.00    +0.073 A 
+ATOM     18  C10 SHH A 407      26.603 -16.809  -1.033  0.00  0.00    +0.017 A 
+ATOM     19  C11 SHH A 407      26.694 -17.751  -0.008  0.00  0.00    +0.001 A 
+ATOM     20  C12 SHH A 407      25.547 -18.390   0.463  0.00  0.00    +0.000 A 
+ATOM     21  C13 SHH A 407      24.310 -18.100  -0.106  0.00  0.00    +0.001 A 
+ATOM     22  C14 SHH A 407      24.224 -17.180  -1.145  0.00  0.00    +0.017 A 
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 9
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -6.367      3.915      8.606
+REMARK INTER + INTRA:          -9.821
+REMARK INTER:                  -9.495
+REMARK INTRA:                  -0.326
+REMARK UNBOUND:                -0.291
+REMARK  Name = natives/HDAC2_surrogate_native_SHH.pdb
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_1  and  N1_3
+REMARK    2  A    between atoms: C1_4  and  C2_5
+REMARK    3  A    between atoms: C2_5  and  C3_6
+REMARK    4  A    between atoms: C3_6  and  C4_7
+REMARK    5  A    between atoms: C4_7  and  C5_8
+REMARK    6  A    between atoms: C5_8  and  C6_9
+REMARK    7  A    between atoms: C6_9  and  C7_10
+REMARK    8  A    between atoms: C7_10  and  C8_11
+REMARK    9  A    between atoms: N2_13  and  C9_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  SHH A 407      26.689 -12.670  -4.546  0.00  0.00    +0.010 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C5  SHH A 407      27.890 -13.633  -4.512  0.00  0.00    +0.001 C 
+BRANCH   2   3
+ATOM      3  C4  SHH A 407      27.701 -14.672  -5.634  0.00  0.00    +0.001 C 
+BRANCH   3   4
+ATOM      4  C3  SHH A 407      28.915 -14.681  -6.580  0.00  0.00    +0.010 C 
+BRANCH   4   5
+ATOM      5  C2  SHH A 407      30.065 -15.411  -5.838  0.00  0.00    +0.089 C 
+BRANCH   5   8
+ATOM      6  O2  SHH A 407      30.562 -17.643  -6.564  0.00  0.00    -0.271 OA
+ATOM      7  N1  SHH A 407      31.705 -16.029  -7.565  0.00  0.00    -0.028 N 
+ATOM      8  C1  SHH A 407      30.782 -16.442  -6.675  0.00  0.00    +0.270 C 
+ATOM      9  H   SHH A 407      31.893 -15.068  -7.667  0.00  0.00    +0.000 HD
+BRANCH   7  10
+ATOM     10  O1  SHH A 407      32.399 -16.966  -8.349  0.00  0.00    -0.071 OA
+ATOM     11  H   SHH A 407      32.161 -16.848  -9.281  0.00  0.00    +0.000 HD
+ENDBRANCH   7  10
+ENDBRANCH   5   8
+ENDBRANCH   4   5
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  12
+ATOM     12  C7  SHH A 407      25.406 -13.343  -4.026  0.00  0.00    +0.087 C 
+BRANCH  12  13
+ATOM     13  C8  SHH A 407      25.645 -14.142  -2.768  0.00  0.00    +0.246 C 
+ATOM     14  O3  SHH A 407      26.100 -13.552  -1.806  0.00  0.00    -0.273 OA
+ATOM     15  N2  SHH A 407      25.356 -15.483  -2.761  0.00  0.00    -0.179 N 
+ATOM     16  H   SHH A 407      24.951 -15.829  -3.589  0.00  0.00    +0.000 HD
+BRANCH  15  17
+ATOM     17  C9  SHH A 407      25.554 -16.444  -1.736  0.00  0.00    +0.073 A 
+ATOM     18  C10 SHH A 407      24.509 -17.152  -1.124  0.00  0.00    +0.017 A 
+ATOM     19  C11 SHH A 407      24.769 -18.018  -0.061  0.00  0.00    +0.001 A 
+ATOM     20  C12 SHH A 407      26.072 -18.186   0.406  0.00  0.00    +0.000 A 
+ATOM     21  C13 SHH A 407      27.114 -17.472  -0.178  0.00  0.00    +0.001 A 
+ATOM     22  C14 SHH A 407      26.851 -16.590  -1.221  0.00  0.00    +0.017 A 
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 9
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -6.255      2.189      2.802
+REMARK INTER + INTRA:          -9.654
+REMARK INTER:                  -9.312
+REMARK INTRA:                  -0.342
+REMARK UNBOUND:                -0.291
+REMARK  Name = natives/HDAC2_surrogate_native_SHH.pdb
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_1  and  N1_3
+REMARK    2  A    between atoms: C1_4  and  C2_5
+REMARK    3  A    between atoms: C2_5  and  C3_6
+REMARK    4  A    between atoms: C3_6  and  C4_7
+REMARK    5  A    between atoms: C4_7  and  C5_8
+REMARK    6  A    between atoms: C5_8  and  C6_9
+REMARK    7  A    between atoms: C6_9  and  C7_10
+REMARK    8  A    between atoms: C7_10  and  C8_11
+REMARK    9  A    between atoms: N2_13  and  C9_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  SHH A 407      25.329 -15.599  -2.253  0.00  0.00    +0.010 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C5  SHH A 407      25.109 -16.892  -1.446  0.00  0.00    +0.001 C 
+BRANCH   2   3
+ATOM      3  C4  SHH A 407      23.755 -16.777  -0.719  0.00  0.00    +0.001 C 
+BRANCH   3   4
+ATOM      4  C3  SHH A 407      23.359 -18.123  -0.087  0.00  0.00    +0.010 C 
+BRANCH   4   5
+ATOM      5  C2  SHH A 407      22.387 -18.821  -1.075  0.00  0.00    +0.089 C 
+BRANCH   5   8
+ATOM      6  O2  SHH A 407      20.058 -19.384  -1.174  0.00  0.00    -0.271 OA
+ATOM      7  N1  SHH A 407      20.918 -19.206   0.861  0.00  0.00    -0.028 N 
+ATOM      8  C1  SHH A 407      21.042 -19.160  -0.480  0.00  0.00    +0.270 C 
+ATOM      9  H   SHH A 407      21.699 -19.030   1.433  0.00  0.00    +0.000 HD
+BRANCH   7  10
+ATOM     10  O1  SHH A 407      19.676 -19.506   1.445  0.00  0.00    -0.071 OA
+ATOM     11  H   SHH A 407      19.617 -20.460   1.609  0.00  0.00    +0.000 HD
+ENDBRANCH   7  10
+ENDBRANCH   5   8
+ENDBRANCH   4   5
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  12
+ATOM     12  C7  SHH A 407      26.555 -14.816  -1.749  0.00  0.00    +0.087 C 
+BRANCH  12  13
+ATOM     13  C8  SHH A 407      26.962 -13.712  -2.695  0.00  0.00    +0.246 C 
+ATOM     14  O3  SHH A 407      28.128 -13.668  -3.039  0.00  0.00    -0.273 OA
+ATOM     15  N2  SHH A 407      26.018 -12.810  -3.115  0.00  0.00    -0.179 N 
+ATOM     16  H   SHH A 407      25.102 -12.983  -2.799  0.00  0.00    +0.000 HD
+BRANCH  15  17
+ATOM     17  C9  SHH A 407      26.168 -11.663  -3.938  0.00  0.00    +0.073 A 
+ATOM     18  C10 SHH A 407      26.562 -11.720  -5.284  0.00  0.00    +0.017 A 
+ATOM     19  C11 SHH A 407      26.775 -10.547  -6.008  0.00  0.00    +0.001 A 
+ATOM     20  C12 SHH A 407      26.603  -9.304  -5.399  0.00  0.00    +0.000 A 
+ATOM     21  C13 SHH A 407      26.235  -9.235  -4.058  0.00  0.00    +0.001 A 
+ATOM     22  C14 SHH A 407      26.047 -10.404  -3.330  0.00  0.00    +0.017 A 
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 9
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -6.235      4.570      9.088
+REMARK INTER + INTRA:          -9.625
+REMARK INTER:                  -9.267
+REMARK INTRA:                  -0.358
+REMARK UNBOUND:                -0.291
+REMARK  Name = natives/HDAC2_surrogate_native_SHH.pdb
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_1  and  N1_3
+REMARK    2  A    between atoms: C1_4  and  C2_5
+REMARK    3  A    between atoms: C2_5  and  C3_6
+REMARK    4  A    between atoms: C3_6  and  C4_7
+REMARK    5  A    between atoms: C4_7  and  C5_8
+REMARK    6  A    between atoms: C5_8  and  C6_9
+REMARK    7  A    between atoms: C6_9  and  C7_10
+REMARK    8  A    between atoms: C7_10  and  C8_11
+REMARK    9  A    between atoms: N2_13  and  C9_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  SHH A 407      26.815 -11.866  -3.994  0.00  0.00    +0.010 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C5  SHH A 407      26.249 -10.453  -3.756  0.00  0.00    +0.001 C 
+BRANCH   2   3
+ATOM      3  C4  SHH A 407      26.801  -9.526  -4.856  0.00  0.00    +0.001 C 
+BRANCH   3   4
+ATOM      4  C3  SHH A 407      25.679  -9.090  -5.815  0.00  0.00    +0.010 C 
+BRANCH   4   5
+ATOM      5  C2  SHH A 407      24.641  -8.302  -4.973  0.00  0.00    +0.089 C 
+BRANCH   5   8
+ATOM      6  O2  SHH A 407      23.901  -7.147  -6.941  0.00  0.00    -0.271 OA
+ATOM      7  N1  SHH A 407      22.472  -7.174  -5.247  0.00  0.00    -0.028 N 
+ATOM      8  C1  SHH A 407      23.656  -7.508  -5.796  0.00  0.00    +0.270 C 
+ATOM      9  H   SHH A 407      22.259  -7.457  -4.328  0.00  0.00    +0.000 HD
+BRANCH   7  10
+ATOM     10  O1  SHH A 407      21.540  -6.424  -5.982  0.00  0.00    -0.071 OA
+ATOM     11  H   SHH A 407      20.723  -6.936  -6.088  0.00  0.00    +0.000 HD
+ENDBRANCH   7  10
+ENDBRANCH   5   8
+ENDBRANCH   4   5
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  12
+ATOM     12  C7  SHH A 407      25.728 -12.946  -3.851  0.00  0.00    +0.087 C 
+BRANCH  12  13
+ATOM     13  C8  SHH A 407      25.916 -13.791  -2.614  0.00  0.00    +0.246 C 
+ATOM     14  O3  SHH A 407      26.483 -13.280  -1.666  0.00  0.00    -0.273 OA
+ATOM     15  N2  SHH A 407      25.459 -15.084  -2.611  0.00  0.00    -0.179 N 
+ATOM     16  H   SHH A 407      24.980 -15.361  -3.424  0.00  0.00    +0.000 HD
+BRANCH  15  17
+ATOM     17  C9  SHH A 407      25.577 -16.081  -1.608  0.00  0.00    +0.073 A 
+ATOM     18  C10 SHH A 407      26.804 -16.506  -1.076  0.00  0.00    +0.017 A 
+ATOM     19  C11 SHH A 407      26.850 -17.553  -0.155  0.00  0.00    +0.001 A 
+ATOM     20  C12 SHH A 407      25.677 -18.192   0.242  0.00  0.00    +0.000 A 
+ATOM     21  C13 SHH A 407      24.456 -17.796  -0.296  0.00  0.00    +0.001 A 
+ATOM     22  C14 SHH A 407      24.413 -16.768  -1.232  0.00  0.00    +0.017 A 
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 9
+ENDMDL

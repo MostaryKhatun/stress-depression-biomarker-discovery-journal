@@ -1,0 +1,1143 @@
+MODEL 1
+REMARK VINA RESULT:    -9.177      0.000      0.000
+REMARK INTER + INTRA:         -19.351
+REMARK INTER:                 -16.688
+REMARK INTRA:                  -2.663
+REMARK UNBOUND:                -2.663
+REMARK  Name = natives/STAT3_native_KQV.pdb
+REMARK  16 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C_13
+REMARK    2  A    between atoms: C5_5  and  C6_6
+REMARK    3  A    between atoms: C7_7  and  N1_10
+REMARK    4  A    between atoms: C_13  and  P_20
+REMARK    5  A    between atoms: O_14  and  P_20
+REMARK    6  A    between atoms: P_20  and  O2_21
+REMARK    7  A    between atoms: C34_25  and  C35_27
+REMARK    8  A    between atoms: C9_34  and  C10_35
+REMARK    9  A    between atoms: N3_37  and  C11_38
+REMARK   10  A    between atoms: C11_38  and  C12_39
+REMARK   11  A    between atoms: C11_38  and  C15_44
+REMARK   12  A    between atoms: C12_39  and  C13_40
+REMARK   13  A    between atoms: C13_40  and  C14_41
+REMARK   14  A    between atoms: N5_46  and  C16_47
+REMARK   15  A    between atoms: C16_47  and  C23_48
+REMARK   16  A    between atoms: C16_47  and  C17_54
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C7  KQV A 701      11.569  55.657  -2.357  0.00  0.00    +0.191 C 
+ATOM      2  C8  KQV A 701      12.463  56.067  -1.155  0.00  0.00    +0.248 C 
+ATOM      3  N2  KQV A 701      13.112  57.397  -1.224  0.00  0.00    -0.273 N 
+ATOM      4  C36 KQV A 701      10.226  56.459  -2.267  0.00  0.00    +0.124 C 
+ATOM      5  N6  KQV A 701      10.282  57.724  -3.126  0.00  0.00    -0.277 N 
+ATOM      6  C34 KQV A 701       9.835  57.794  -4.412  0.00  0.00    +0.226 C 
+ATOM      7  O6  KQV A 701       8.867  58.483  -4.702  0.00  0.00    -0.275 OA
+ATOM      8  C35 KQV A 701      10.582  57.035  -5.468  0.00  0.00    +0.095 C 
+ATOM      9  C33 KQV A 701      10.776  58.942  -2.467  0.00  0.00    +0.095 C 
+ATOM     10  C32 KQV A 701      12.239  59.259  -2.700  0.00  0.00    +0.041 C 
+ATOM     11  C31 KQV A 701      13.316  58.190  -2.457  0.00  0.00    +0.078 C 
+ATOM     12  O7  KQV A 701      12.621  55.327  -0.198  0.00  0.00    -0.273 OA
+ATOM     13  C30 KQV A 701      14.738  58.720  -2.267  0.00  0.00    +0.022 C 
+ATOM     14  C29 KQV A 701      14.881  58.862  -0.746  0.00  0.00    +0.031 C 
+ATOM     15  C9  KQV A 701      14.139  57.638  -0.207  0.00  0.00    +0.154 C 
+ENDROOT
+BRANCH   1  17
+ATOM     16  C6  KQV A 701      12.617  53.482  -2.968  0.00  0.00    +0.283 C 
+ATOM     17  N1  KQV A 701      11.557  54.219  -2.584  0.00  0.00    -0.191 N 
+ATOM     18  O8  KQV A 701      13.654  53.967  -3.426  0.00  0.00    -0.267 OA
+ATOM     19  H   KQV A 701      10.704  53.747  -2.446  0.00  0.00    +0.000 HD
+BRANCH  16  24
+ATOM     20  C1  KQV A 701      11.425  47.548  -2.286  0.00  0.00    +0.049 C 
+ATOM     21  C2  KQV A 701      10.929  48.718  -2.853  0.00  0.00    -0.000 C 
+ATOM     22  C3  KQV A 701      11.643  49.913  -2.776  0.00  0.00    +0.005 C 
+ATOM     23  C4  KQV A 701      12.889  49.911  -2.124  0.00  0.00    +0.148 C 
+ATOM     24  C5  KQV A 701      12.471  52.016  -2.798  0.00  0.00    +0.131 C 
+ATOM     25  N   KQV A 701      13.381  51.206  -2.147  0.00  0.00    -0.259 NA
+ATOM     26  C37 KQV A 701      11.401  51.259  -3.199  0.00  0.00    +0.021 C 
+ATOM     27  C38 KQV A 701      13.422  48.748  -1.570  0.00  0.00    +0.002 C 
+ATOM     28  C39 KQV A 701      12.677  47.576  -1.661  0.00  0.00    -0.001 C 
+BRANCH  20  29
+ATOM     29  C   KQV A 701      10.480  46.327  -2.310  0.00  0.00    +0.376 C 
+ATOM     30  F1  KQV A 701       9.280  46.647  -2.845  0.00  0.00    -0.186 F 
+ATOM     31  F   KQV A 701      10.910  45.410  -3.215  0.00  0.00    -0.186 F 
+BRANCH  29  33
+ATOM     32  O1  KQV A 701       9.609  46.569   0.269  0.00  0.00    -0.247 OA
+ATOM     33  P   KQV A 701      10.295  45.509  -0.624  0.00  0.00    +0.459 P 
+BRANCH  33  34
+ATOM     34  O   KQV A 701       9.302  44.355  -0.854  0.00  0.00    -0.134 OA
+ATOM     35  H   KQV A 701       8.396  44.676  -0.721  0.00  0.00    +0.000 HD
+ENDBRANCH  33  34
+BRANCH  33  36
+ATOM     36  O2  KQV A 701      11.607  45.040  -0.079  0.00  0.00    -0.134 OA
+ATOM     37  H   KQV A 701      11.736  44.106  -0.307  0.00  0.00    +0.000 HD
+ENDBRANCH  33  36
+ENDBRANCH  29  33
+ENDBRANCH  20  29
+ENDBRANCH  16  24
+ENDBRANCH   1  17
+BRANCH  15  38
+ATOM     38  C10 KQV A 701      13.548  57.897   1.176  0.00  0.00    +0.260 C 
+ATOM     39  O5  KQV A 701      12.792  58.846   1.374  0.00  0.00    -0.272 OA
+ATOM     40  N3  KQV A 701      13.895  57.013   2.119  0.00  0.00    -0.196 N 
+ATOM     41  H   KQV A 701      14.563  56.326   1.891  0.00  0.00    +0.000 HD
+BRANCH  40  42
+ATOM     42  C11 KQV A 701      13.339  57.015   3.462  0.00  0.00    +0.173 C 
+BRANCH  42  43
+ATOM     43  C15 KQV A 701      14.045  57.997   4.399  0.00  0.00    +0.262 C 
+ATOM     44  O4  KQV A 701      15.119  58.497   4.066  0.00  0.00    -0.271 OA
+ATOM     45  N5  KQV A 701      13.427  58.278   5.557  0.00  0.00    -0.197 N 
+ATOM     46  H   KQV A 701      12.615  57.776   5.794  0.00  0.00    +0.000 HD
+BRANCH  45  47
+ATOM     47  C16 KQV A 701      13.919  59.307   6.484  0.00  0.00    +0.140 C 
+BRANCH  47  48
+ATOM     48  C23 KQV A 701      13.432  60.712   6.146  0.00  0.00    +0.002 A 
+ATOM     49  C28 KQV A 701      14.118  61.837   6.593  0.00  0.00    -0.002 A 
+ATOM     50  C27 KQV A 701      13.625  63.111   6.346  0.00  0.00    -0.000 A 
+ATOM     51  C26 KQV A 701      12.445  63.277   5.646  0.00  0.00    -0.000 A 
+ATOM     52  C25 KQV A 701      11.762  62.168   5.184  0.00  0.00    -0.000 A 
+ATOM     53  C24 KQV A 701      12.254  60.894   5.429  0.00  0.00    -0.002 A 
+ENDBRANCH  47  48
+BRANCH  47  54
+ATOM     54  C17 KQV A 701      13.727  58.925   7.947  0.00  0.00    +0.002 A 
+ATOM     55  C22 KQV A 701      12.493  59.102   8.561  0.00  0.00    -0.002 A 
+ATOM     56  C21 KQV A 701      12.286  58.688   9.870  0.00  0.00    -0.000 A 
+ATOM     57  C20 KQV A 701      13.313  58.096  10.581  0.00  0.00    -0.000 A 
+ATOM     58  C19 KQV A 701      14.547  57.920   9.982  0.00  0.00    -0.000 A 
+ATOM     59  C18 KQV A 701      14.755  58.337   8.675  0.00  0.00    -0.002 A 
+ENDBRANCH  47  54
+ENDBRANCH  45  47
+ENDBRANCH  42  43
+BRANCH  42  60
+ATOM     60  C12 KQV A 701      13.348  55.604   4.054  0.00  0.00    +0.041 C 
+BRANCH  60  61
+ATOM     61  C13 KQV A 701      14.723  54.929   4.006  0.00  0.00    +0.091 C 
+BRANCH  61  62
+ATOM     62  C14 KQV A 701      15.105  54.175   5.260  0.00  0.00    +0.261 C 
+ATOM     63  O3  KQV A 701      16.122  54.461   5.896  0.00  0.00    -0.272 OA
+ATOM     64  N4  KQV A 701      14.291  53.192   5.615  0.00  0.00    -0.088 N 
+ATOM     65  H   KQV A 701      13.490  52.997   5.077  0.00  0.00    +0.000 HD
+ATOM     66  H   KQV A 701      14.487  52.656   6.417  0.00  0.00    +0.000 HD
+ENDBRANCH  61  62
+ENDBRANCH  60  61
+ENDBRANCH  42  60
+ENDBRANCH  40  42
+ENDBRANCH  15  38
+TORSDOF 15
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -9.088      0.861      1.256
+REMARK INTER + INTRA:         -19.190
+REMARK INTER:                 -16.453
+REMARK INTRA:                  -2.737
+REMARK UNBOUND:                -2.663
+REMARK  Name = natives/STAT3_native_KQV.pdb
+REMARK  16 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C_13
+REMARK    2  A    between atoms: C5_5  and  C6_6
+REMARK    3  A    between atoms: C7_7  and  N1_10
+REMARK    4  A    between atoms: C_13  and  P_20
+REMARK    5  A    between atoms: O_14  and  P_20
+REMARK    6  A    between atoms: P_20  and  O2_21
+REMARK    7  A    between atoms: C34_25  and  C35_27
+REMARK    8  A    between atoms: C9_34  and  C10_35
+REMARK    9  A    between atoms: N3_37  and  C11_38
+REMARK   10  A    between atoms: C11_38  and  C12_39
+REMARK   11  A    between atoms: C11_38  and  C15_44
+REMARK   12  A    between atoms: C12_39  and  C13_40
+REMARK   13  A    between atoms: C13_40  and  C14_41
+REMARK   14  A    between atoms: N5_46  and  C16_47
+REMARK   15  A    between atoms: C16_47  and  C23_48
+REMARK   16  A    between atoms: C16_47  and  C17_54
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C7  KQV A 701      11.576  55.679  -2.674  0.00  0.00    +0.191 C 
+ATOM      2  C8  KQV A 701      12.426  55.980  -1.408  0.00  0.00    +0.248 C 
+ATOM      3  N2  KQV A 701      13.198  57.244  -1.402  0.00  0.00    -0.273 N 
+ATOM      4  C36 KQV A 701      10.311  56.602  -2.647  0.00  0.00    +0.124 C 
+ATOM      5  N6  KQV A 701      10.539  57.873  -3.467  0.00  0.00    -0.277 N 
+ATOM      6  C34 KQV A 701      10.183  58.011  -4.776  0.00  0.00    +0.226 C 
+ATOM      7  O6  KQV A 701       9.304  58.793  -5.109  0.00  0.00    -0.275 OA
+ATOM      8  C35 KQV A 701      10.924  57.206  -5.804  0.00  0.00    +0.095 C 
+ATOM      9  C33 KQV A 701      11.100  59.026  -2.748  0.00  0.00    +0.095 C 
+ATOM     10  C32 KQV A 701      12.598  59.209  -2.881  0.00  0.00    +0.041 C 
+ATOM     11  C31 KQV A 701      13.554  58.039  -2.599  0.00  0.00    +0.078 C 
+ATOM     12  O7  KQV A 701      12.453  55.210  -0.463  0.00  0.00    -0.273 OA
+ATOM     13  C30 KQV A 701      15.004  58.429  -2.308  0.00  0.00    +0.022 C 
+ATOM     14  C29 KQV A 701      15.061  58.526  -0.777  0.00  0.00    +0.031 C 
+ATOM     15  C9  KQV A 701      14.176  57.367  -0.318  0.00  0.00    +0.154 C 
+ENDROOT
+BRANCH   1  17
+ATOM     16  C6  KQV A 701      12.430  53.452  -3.390  0.00  0.00    +0.283 C 
+ATOM     17  N1  KQV A 701      11.446  54.254  -2.939  0.00  0.00    -0.191 N 
+ATOM     18  O8  KQV A 701      13.480  53.872  -3.881  0.00  0.00    -0.267 OA
+ATOM     19  H   KQV A 701      10.567  53.842  -2.774  0.00  0.00    +0.000 HD
+BRANCH  16  24
+ATOM     20  C1  KQV A 701      11.562  47.532  -2.249  0.00  0.00    +0.049 C 
+ATOM     21  C2  KQV A 701      11.511  48.792  -1.659  0.00  0.00    -0.000 C 
+ATOM     22  C3  KQV A 701      11.769  49.944  -2.400  0.00  0.00    +0.005 C 
+ATOM     23  C4  KQV A 701      12.070  49.810  -3.768  0.00  0.00    +0.148 C 
+ATOM     24  C5  KQV A 701      12.181  51.996  -3.252  0.00  0.00    +0.131 C 
+ATOM     25  N   KQV A 701      12.319  51.076  -4.273  0.00  0.00    -0.259 NA
+ATOM     26  C37 KQV A 701      11.842  51.340  -2.097  0.00  0.00    +0.021 C 
+ATOM     27  C38 KQV A 701      12.103  48.563  -4.391  0.00  0.00    +0.002 C 
+ATOM     28  C39 KQV A 701      11.845  47.435  -3.616  0.00  0.00    -0.001 C 
+BRANCH  20  29
+ATOM     29  C   KQV A 701      11.401  46.328  -1.295  0.00  0.00    +0.376 C 
+ATOM     30  F1  KQV A 701      11.801  45.179  -1.886  0.00  0.00    -0.186 F 
+ATOM     31  F   KQV A 701      12.301  46.402  -0.281  0.00  0.00    -0.186 F 
+BRANCH  29  33
+ATOM     32  O1  KQV A 701       8.715  46.370  -1.792  0.00  0.00    -0.247 OA
+ATOM     33  P   KQV A 701       9.664  46.180  -0.586  0.00  0.00    +0.459 P 
+BRANCH  33  34
+ATOM     34  O   KQV A 701       9.556  44.718  -0.111  0.00  0.00    -0.134 OA
+ATOM     35  H   KQV A 701       8.621  44.479  -0.012  0.00  0.00    +0.000 HD
+ENDBRANCH  33  34
+BRANCH  33  36
+ATOM     36  O2  KQV A 701       9.420  47.162   0.516  0.00  0.00    -0.134 OA
+ATOM     37  H   KQV A 701       9.292  46.686   1.351  0.00  0.00    +0.000 HD
+ENDBRANCH  33  36
+ENDBRANCH  29  33
+ENDBRANCH  20  29
+ENDBRANCH  16  24
+ENDBRANCH   1  17
+BRANCH  15  38
+ATOM     38  C10 KQV A 701      13.523  57.653   1.032  0.00  0.00    +0.260 C 
+ATOM     39  O5  KQV A 701      12.645  58.506   1.143  0.00  0.00    -0.272 OA
+ATOM     40  N3  KQV A 701      13.961  56.899   2.048  0.00  0.00    -0.196 N 
+ATOM     41  H   KQV A 701      14.718  56.290   1.885  0.00  0.00    +0.000 HD
+BRANCH  40  42
+ATOM     42  C11 KQV A 701      13.378  56.932   3.379  0.00  0.00    +0.173 C 
+BRANCH  42  43
+ATOM     43  C15 KQV A 701      14.043  57.960   4.296  0.00  0.00    +0.262 C 
+ATOM     44  O4  KQV A 701      15.051  58.556   3.919  0.00  0.00    -0.271 OA
+ATOM     45  N5  KQV A 701      13.464  58.170   5.489  0.00  0.00    -0.197 N 
+ATOM     46  H   KQV A 701      12.711  57.596   5.757  0.00  0.00    +0.000 HD
+BRANCH  45  47
+ATOM     47  C16 KQV A 701      13.911  59.226   6.408  0.00  0.00    +0.140 C 
+BRANCH  47  48
+ATOM     48  C23 KQV A 701      13.402  60.615   6.032  0.00  0.00    +0.002 A 
+ATOM     49  C28 KQV A 701      12.151  60.787   5.448  0.00  0.00    -0.002 A 
+ATOM     50  C27 KQV A 701      11.728  62.044   5.039  0.00  0.00    -0.000 A 
+ATOM     51  C26 KQV A 701      12.547  63.144   5.213  0.00  0.00    -0.000 A 
+ATOM     52  C25 KQV A 701      13.786  62.988   5.805  0.00  0.00    -0.000 A 
+ATOM     53  C24 KQV A 701      14.209  61.733   6.216  0.00  0.00    -0.002 A 
+ENDBRANCH  47  48
+BRANCH  47  54
+ATOM     54  C17 KQV A 701      13.693  58.867   7.872  0.00  0.00    +0.002 A 
+ATOM     55  C22 KQV A 701      12.443  59.037   8.457  0.00  0.00    -0.002 A 
+ATOM     56  C21 KQV A 701      12.214  58.642   9.768  0.00  0.00    -0.000 A 
+ATOM     57  C20 KQV A 701      13.233  58.077  10.511  0.00  0.00    -0.000 A 
+ATOM     58  C19 KQV A 701      14.482  57.908   9.942  0.00  0.00    -0.000 A 
+ATOM     59  C18 KQV A 701      14.713  58.305   8.633  0.00  0.00    -0.002 A 
+ENDBRANCH  47  54
+ENDBRANCH  45  47
+ENDBRANCH  42  43
+BRANCH  42  60
+ATOM     60  C12 KQV A 701      13.406  55.542   4.018  0.00  0.00    +0.041 C 
+BRANCH  60  61
+ATOM     61  C13 KQV A 701      14.793  54.890   4.003  0.00  0.00    +0.091 C 
+BRANCH  61  62
+ATOM     62  C14 KQV A 701      15.142  54.111   5.252  0.00  0.00    +0.261 C 
+ATOM     63  O3  KQV A 701      16.198  54.310   5.857  0.00  0.00    -0.272 OA
+ATOM     64  N4  KQV A 701      14.254  53.207   5.638  0.00  0.00    -0.088 N 
+ATOM     65  H   KQV A 701      13.424  53.082   5.124  0.00  0.00    +0.000 HD
+ATOM     66  H   KQV A 701      14.425  52.660   6.439  0.00  0.00    +0.000 HD
+ENDBRANCH  61  62
+ENDBRANCH  60  61
+ENDBRANCH  42  60
+ENDBRANCH  40  42
+ENDBRANCH  15  38
+TORSDOF 15
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -8.895      1.906      2.571
+REMARK INTER + INTRA:         -18.838
+REMARK INTER:                 -16.075
+REMARK INTRA:                  -2.763
+REMARK UNBOUND:                -2.663
+REMARK  Name = natives/STAT3_native_KQV.pdb
+REMARK  16 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C_13
+REMARK    2  A    between atoms: C5_5  and  C6_6
+REMARK    3  A    between atoms: C7_7  and  N1_10
+REMARK    4  A    between atoms: C_13  and  P_20
+REMARK    5  A    between atoms: O_14  and  P_20
+REMARK    6  A    between atoms: P_20  and  O2_21
+REMARK    7  A    between atoms: C34_25  and  C35_27
+REMARK    8  A    between atoms: C9_34  and  C10_35
+REMARK    9  A    between atoms: N3_37  and  C11_38
+REMARK   10  A    between atoms: C11_38  and  C12_39
+REMARK   11  A    between atoms: C11_38  and  C15_44
+REMARK   12  A    between atoms: C12_39  and  C13_40
+REMARK   13  A    between atoms: C13_40  and  C14_41
+REMARK   14  A    between atoms: N5_46  and  C16_47
+REMARK   15  A    between atoms: C16_47  and  C23_48
+REMARK   16  A    between atoms: C16_47  and  C17_54
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C7  KQV A 701      11.687  55.451  -2.424  0.00  0.00    +0.191 C 
+ATOM      2  C8  KQV A 701      12.611  55.903  -1.260  0.00  0.00    +0.248 C 
+ATOM      3  N2  KQV A 701      13.358  57.169  -1.447  0.00  0.00    -0.273 N 
+ATOM      4  C36 KQV A 701      10.409  56.357  -2.417  0.00  0.00    +0.124 C 
+ATOM      5  N6  KQV A 701      10.559  57.529  -3.388  0.00  0.00    -0.277 N 
+ATOM      6  C34 KQV A 701      10.117  57.513  -4.678  0.00  0.00    +0.226 C 
+ATOM      7  O6  KQV A 701       9.203  58.242  -5.037  0.00  0.00    -0.275 OA
+ATOM      8  C35 KQV A 701      10.805  56.605  -5.655  0.00  0.00    +0.095 C 
+ATOM      9  C33 KQV A 701      11.144  58.762  -2.842  0.00  0.00    +0.095 C 
+ATOM     10  C32 KQV A 701      12.626  58.946  -3.095  0.00  0.00    +0.041 C 
+ATOM     11  C31 KQV A 701      13.620  57.827  -2.747  0.00  0.00    +0.078 C 
+ATOM     12  O7  KQV A 701      12.714  55.246  -0.237  0.00  0.00    -0.273 OA
+ATOM     13  C30 KQV A 701      15.078  58.264  -2.598  0.00  0.00    +0.022 C 
+ATOM     14  C29 KQV A 701      15.233  58.535  -1.095  0.00  0.00    +0.031 C 
+ATOM     15  C9  KQV A 701      14.401  57.426  -0.450  0.00  0.00    +0.154 C 
+ENDROOT
+BRANCH   1  17
+ATOM     16  C6  KQV A 701      12.590  53.148  -2.704  0.00  0.00    +0.283 C 
+ATOM     17  N1  KQV A 701      11.567  54.004  -2.517  0.00  0.00    -0.191 N 
+ATOM     18  O8  KQV A 701      13.711  53.497  -3.081  0.00  0.00    -0.267 OA
+ATOM     19  H   KQV A 701      10.664  53.619  -2.436  0.00  0.00    +0.000 HD
+BRANCH  16  24
+ATOM     20  C1  KQV A 701      10.831  47.481  -1.328  0.00  0.00    +0.049 C 
+ATOM     21  C2  KQV A 701      10.347  48.724  -1.727  0.00  0.00    -0.000 C 
+ATOM     22  C3  KQV A 701      11.215  49.784  -1.983  0.00  0.00    +0.005 C 
+ATOM     23  C4  KQV A 701      12.598  49.571  -1.842  0.00  0.00    +0.148 C 
+ATOM     24  C5  KQV A 701      12.292  51.723  -2.418  0.00  0.00    +0.131 C 
+ATOM     25  N   KQV A 701      13.241  50.768  -2.113  0.00  0.00    -0.259 NA
+ATOM     26  C37 KQV A 701      11.045  51.156  -2.353  0.00  0.00    +0.021 C 
+ATOM     27  C38 KQV A 701      13.112  48.329  -1.468  0.00  0.00    +0.002 C 
+ATOM     28  C39 KQV A 701      12.213  47.296  -1.216  0.00  0.00    -0.001 C 
+BRANCH  20  29
+ATOM     29  C   KQV A 701       9.768  46.432  -0.935  0.00  0.00    +0.376 C 
+ATOM     30  F1  KQV A 701       9.387  46.579   0.354  0.00  0.00    -0.186 F 
+ATOM     31  F   KQV A 701       8.592  46.689  -1.565  0.00  0.00    -0.186 F 
+BRANCH  29  33
+ATOM     32  O1  KQV A 701      11.262  44.284  -0.152  0.00  0.00    -0.247 OA
+ATOM     33  P   KQV A 701      10.307  44.667  -1.305  0.00  0.00    +0.459 P 
+BRANCH  33  34
+ATOM     34  O   KQV A 701       9.023  43.827  -1.170  0.00  0.00    -0.134 OA
+ATOM     35  H   KQV A 701       9.248  42.883  -1.202  0.00  0.00    +0.000 HD
+ENDBRANCH  33  34
+BRANCH  33  36
+ATOM     36  O2  KQV A 701      10.936  44.542  -2.657  0.00  0.00    -0.134 OA
+ATOM     37  H   KQV A 701      10.340  44.056  -3.248  0.00  0.00    +0.000 HD
+ENDBRANCH  33  36
+ENDBRANCH  29  33
+ENDBRANCH  20  29
+ENDBRANCH  16  24
+ENDBRANCH   1  17
+BRANCH  15  38
+ATOM     38  C10 KQV A 701      13.832  57.855   0.899  0.00  0.00    +0.260 C 
+ATOM     39  O5  KQV A 701      12.763  58.458   0.972  0.00  0.00    -0.272 OA
+ATOM     40  N3  KQV A 701      14.565  57.507   1.963  0.00  0.00    -0.196 N 
+ATOM     41  H   KQV A 701      15.443  57.089   1.809  0.00  0.00    +0.000 HD
+BRANCH  40  42
+ATOM     42  C11 KQV A 701      14.132  57.713   3.336  0.00  0.00    +0.173 C 
+BRANCH  42  43
+ATOM     43  C15 KQV A 701      14.413  59.128   3.844  0.00  0.00    +0.262 C 
+ATOM     44  O4  KQV A 701      15.371  59.332   4.588  0.00  0.00    -0.271 OA
+ATOM     45  N5  KQV A 701      13.585  60.097   3.424  0.00  0.00    -0.197 N 
+ATOM     46  H   KQV A 701      12.790  59.846   2.900  0.00  0.00    +0.000 HD
+BRANCH  45  47
+ATOM     47  C16 KQV A 701      13.819  61.518   3.717  0.00  0.00    +0.140 C 
+BRANCH  47  48
+ATOM     48  C23 KQV A 701      13.512  62.440   2.541  0.00  0.00    +0.002 A 
+ATOM     49  C28 KQV A 701      13.563  63.823   2.682  0.00  0.00    -0.002 A 
+ATOM     50  C27 KQV A 701      13.207  64.654   1.629  0.00  0.00    -0.000 A 
+ATOM     51  C26 KQV A 701      12.802  64.115   0.422  0.00  0.00    -0.000 A 
+ATOM     52  C25 KQV A 701      12.762  62.742   0.266  0.00  0.00    -0.000 A 
+ATOM     53  C24 KQV A 701      13.118  61.910   1.317  0.00  0.00    -0.002 A 
+ENDBRANCH  47  48
+BRANCH  47  54
+ATOM     54  C17 KQV A 701      13.185  61.963   5.029  0.00  0.00    +0.002 A 
+ATOM     55  C22 KQV A 701      13.964  62.541   6.024  0.00  0.00    -0.002 A 
+ATOM     56  C21 KQV A 701      13.383  63.018   7.191  0.00  0.00    -0.000 A 
+ATOM     57  C20 KQV A 701      12.018  62.918   7.379  0.00  0.00    -0.000 A 
+ATOM     58  C19 KQV A 701      11.233  62.338   6.399  0.00  0.00    -0.000 A 
+ATOM     59  C18 KQV A 701      11.813  61.858   5.233  0.00  0.00    -0.002 A 
+ENDBRANCH  47  54
+ENDBRANCH  45  47
+ENDBRANCH  42  43
+BRANCH  42  60
+ATOM     60  C12 KQV A 701      14.761  56.671   4.265  0.00  0.00    +0.041 C 
+BRANCH  60  61
+ATOM     61  C13 KQV A 701      14.103  55.290   4.169  0.00  0.00    +0.091 C 
+BRANCH  61  62
+ATOM     62  C14 KQV A 701      14.856  54.179   4.866  0.00  0.00    +0.261 C 
+ATOM     63  O3  KQV A 701      16.082  54.077   4.772  0.00  0.00    -0.272 OA
+ATOM     64  N4  KQV A 701      14.119  53.329   5.565  0.00  0.00    -0.088 N 
+ATOM     65  H   KQV A 701      13.143  53.448   5.613  0.00  0.00    +0.000 HD
+ATOM     66  H   KQV A 701      14.547  52.578   6.036  0.00  0.00    +0.000 HD
+ENDBRANCH  61  62
+ENDBRANCH  60  61
+ENDBRANCH  42  60
+ENDBRANCH  40  42
+ENDBRANCH  15  38
+TORSDOF 15
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -8.886      1.304      2.042
+REMARK INTER + INTRA:         -18.823
+REMARK INTER:                 -16.003
+REMARK INTRA:                  -2.820
+REMARK UNBOUND:                -2.663
+REMARK  Name = natives/STAT3_native_KQV.pdb
+REMARK  16 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C_13
+REMARK    2  A    between atoms: C5_5  and  C6_6
+REMARK    3  A    between atoms: C7_7  and  N1_10
+REMARK    4  A    between atoms: C_13  and  P_20
+REMARK    5  A    between atoms: O_14  and  P_20
+REMARK    6  A    between atoms: P_20  and  O2_21
+REMARK    7  A    between atoms: C34_25  and  C35_27
+REMARK    8  A    between atoms: C9_34  and  C10_35
+REMARK    9  A    between atoms: N3_37  and  C11_38
+REMARK   10  A    between atoms: C11_38  and  C12_39
+REMARK   11  A    between atoms: C11_38  and  C15_44
+REMARK   12  A    between atoms: C12_39  and  C13_40
+REMARK   13  A    between atoms: C13_40  and  C14_41
+REMARK   14  A    between atoms: N5_46  and  C16_47
+REMARK   15  A    between atoms: C16_47  and  C23_48
+REMARK   16  A    between atoms: C16_47  and  C17_54
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C7  KQV A 701      11.621  55.651  -2.775  0.00  0.00    +0.191 C 
+ATOM      2  C8  KQV A 701      12.436  55.948  -1.486  0.00  0.00    +0.248 C 
+ATOM      3  N2  KQV A 701      13.239  57.192  -1.471  0.00  0.00    -0.273 N 
+ATOM      4  C36 KQV A 701      10.379  56.605  -2.802  0.00  0.00    +0.124 C 
+ATOM      5  N6  KQV A 701      10.666  57.859  -3.630  0.00  0.00    -0.277 N 
+ATOM      6  C34 KQV A 701      10.357  57.988  -4.952  0.00  0.00    +0.226 C 
+ATOM      7  O6  KQV A 701       9.508  58.786  -5.323  0.00  0.00    -0.275 OA
+ATOM      8  C35 KQV A 701      11.110  57.151  -5.944  0.00  0.00    +0.095 C 
+ATOM      9  C33 KQV A 701      11.232  59.007  -2.907  0.00  0.00    +0.095 C 
+ATOM     10  C32 KQV A 701      12.737  59.151  -2.994  0.00  0.00    +0.041 C 
+ATOM     11  C31 KQV A 701      13.654  57.962  -2.665  0.00  0.00    +0.078 C 
+ATOM     12  O7  KQV A 701      12.413  55.190  -0.531  0.00  0.00    -0.273 OA
+ATOM     13  C30 KQV A 701      15.103  58.320  -2.332  0.00  0.00    +0.022 C 
+ATOM     14  C29 KQV A 701      15.112  58.437  -0.801  0.00  0.00    +0.031 C 
+ATOM     15  C9  KQV A 701      14.184  57.306  -0.356  0.00  0.00    +0.154 C 
+ENDROOT
+BRANCH   1  17
+ATOM     16  C6  KQV A 701      12.443  53.394  -3.431  0.00  0.00    +0.283 C 
+ATOM     17  N1  KQV A 701      11.464  54.226  -3.026  0.00  0.00    -0.191 N 
+ATOM     18  O8  KQV A 701      13.520  53.780  -3.890  0.00  0.00    -0.267 OA
+ATOM     19  H   KQV A 701      10.569  53.839  -2.887  0.00  0.00    +0.000 HD
+BRANCH  16  24
+ATOM     20  C1  KQV A 701      11.468  47.494  -2.269  0.00  0.00    +0.049 C 
+ATOM     21  C2  KQV A 701      11.534  48.745  -1.663  0.00  0.00    -0.000 C 
+ATOM     22  C3  KQV A 701      11.754  49.898  -2.415  0.00  0.00    +0.005 C 
+ATOM     23  C4  KQV A 701      11.896  49.775  -3.809  0.00  0.00    +0.148 C 
+ATOM     24  C5  KQV A 701      12.153  51.947  -3.284  0.00  0.00    +0.131 C 
+ATOM     25  N   KQV A 701      12.139  51.038  -4.324  0.00  0.00    -0.259 NA
+ATOM     26  C37 KQV A 701      11.916  51.286  -2.106  0.00  0.00    +0.021 C 
+ATOM     27  C38 KQV A 701      11.810  48.537  -4.446  0.00  0.00    +0.002 C 
+ATOM     28  C39 KQV A 701      11.595  47.408  -3.660  0.00  0.00    -0.001 C 
+BRANCH  20  29
+ATOM     29  C   KQV A 701      11.366  46.282  -1.318  0.00  0.00    +0.376 C 
+ATOM     30  F1  KQV A 701      11.779  45.147  -1.925  0.00  0.00    -0.186 F 
+ATOM     31  F   KQV A 701      12.291  46.376  -0.328  0.00  0.00    -0.186 F 
+BRANCH  29  33
+ATOM     32  O1  KQV A 701       8.665  46.353  -1.720  0.00  0.00    -0.247 OA
+ATOM     33  P   KQV A 701       9.653  46.085  -0.562  0.00  0.00    +0.459 P 
+BRANCH  33  34
+ATOM     34  O   KQV A 701       9.560  44.595  -0.181  0.00  0.00    -0.134 OA
+ATOM     35  H   KQV A 701       9.028  44.125  -0.843  0.00  0.00    +0.000 HD
+ENDBRANCH  33  34
+BRANCH  33  36
+ATOM     36  O2  KQV A 701       9.447  46.992   0.610  0.00  0.00    -0.134 OA
+ATOM     37  H   KQV A 701       8.899  47.747   0.342  0.00  0.00    +0.000 HD
+ENDBRANCH  33  36
+ENDBRANCH  29  33
+ENDBRANCH  20  29
+ENDBRANCH  16  24
+ENDBRANCH   1  17
+BRANCH  15  38
+ATOM     38  C10 KQV A 701      13.495  57.626   0.967  0.00  0.00    +0.260 C 
+ATOM     39  O5  KQV A 701      12.609  58.476   1.031  0.00  0.00    -0.272 OA
+ATOM     40  N3  KQV A 701      13.911  56.906   2.015  0.00  0.00    -0.196 N 
+ATOM     41  H   KQV A 701      14.676  56.298   1.890  0.00  0.00    +0.000 HD
+BRANCH  40  42
+ATOM     42  C11 KQV A 701      13.294  56.973   3.330  0.00  0.00    +0.173 C 
+BRANCH  42  43
+ATOM     43  C15 KQV A 701      13.845  58.112   4.190  0.00  0.00    +0.262 C 
+ATOM     44  O4  KQV A 701      14.568  58.968   3.683  0.00  0.00    -0.271 OA
+ATOM     45  N5  KQV A 701      13.485  58.121   5.484  0.00  0.00    -0.197 N 
+ATOM     46  H   KQV A 701      12.975  57.357   5.839  0.00  0.00    +0.000 HD
+BRANCH  45  47
+ATOM     47  C16 KQV A 701      13.823  59.228   6.389  0.00  0.00    +0.140 C 
+BRANCH  47  48
+ATOM     48  C23 KQV A 701      12.718  59.555   7.388  0.00  0.00    +0.002 A 
+ATOM     49  C28 KQV A 701      12.606  58.861   8.588  0.00  0.00    -0.002 A 
+ATOM     50  C27 KQV A 701      11.553  59.112   9.456  0.00  0.00    -0.000 A 
+ATOM     51  C26 KQV A 701      10.601  60.062   9.138  0.00  0.00    -0.000 A 
+ATOM     52  C25 KQV A 701      10.709  60.769   7.956  0.00  0.00    -0.000 A 
+ATOM     53  C24 KQV A 701      11.762  60.521   7.088  0.00  0.00    -0.002 A 
+ENDBRANCH  47  48
+BRANCH  47  54
+ATOM     54  C17 KQV A 701      15.200  59.073   7.023  0.00  0.00    +0.002 A 
+ATOM     55  C22 KQV A 701      15.853  60.176   7.560  0.00  0.00    -0.002 A 
+ATOM     56  C21 KQV A 701      17.072  60.033   8.208  0.00  0.00    -0.000 A 
+ATOM     57  C20 KQV A 701      17.655  58.785   8.321  0.00  0.00    -0.000 A 
+ATOM     58  C19 KQV A 701      17.018  57.681   7.784  0.00  0.00    -0.000 A 
+ATOM     59  C18 KQV A 701      15.801  57.824   7.135  0.00  0.00    -0.002 A 
+ENDBRANCH  47  54
+ENDBRANCH  45  47
+ENDBRANCH  42  43
+BRANCH  42  60
+ATOM     60  C12 KQV A 701      13.425  55.634   4.060  0.00  0.00    +0.041 C 
+BRANCH  60  61
+ATOM     61  C13 KQV A 701      14.847  55.061   4.036  0.00  0.00    +0.091 C 
+BRANCH  61  62
+ATOM     62  C14 KQV A 701      15.208  54.208   5.231  0.00  0.00    +0.261 C 
+ATOM     63  O3  KQV A 701      16.213  54.443   5.906  0.00  0.00    -0.272 OA
+ATOM     64  N4  KQV A 701      14.390  53.199   5.491  0.00  0.00    -0.088 N 
+ATOM     65  H   KQV A 701      13.599  53.048   4.925  0.00  0.00    +0.000 HD
+ATOM     66  H   KQV A 701      14.573  52.600   6.251  0.00  0.00    +0.000 HD
+ENDBRANCH  61  62
+ENDBRANCH  60  61
+ENDBRANCH  42  60
+ENDBRANCH  40  42
+ENDBRANCH  15  38
+TORSDOF 15
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -8.446      2.171      3.579
+REMARK INTER + INTRA:         -18.021
+REMARK INTER:                 -15.305
+REMARK INTRA:                  -2.716
+REMARK UNBOUND:                -2.663
+REMARK  Name = natives/STAT3_native_KQV.pdb
+REMARK  16 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C_13
+REMARK    2  A    between atoms: C5_5  and  C6_6
+REMARK    3  A    between atoms: C7_7  and  N1_10
+REMARK    4  A    between atoms: C_13  and  P_20
+REMARK    5  A    between atoms: O_14  and  P_20
+REMARK    6  A    between atoms: P_20  and  O2_21
+REMARK    7  A    between atoms: C34_25  and  C35_27
+REMARK    8  A    between atoms: C9_34  and  C10_35
+REMARK    9  A    between atoms: N3_37  and  C11_38
+REMARK   10  A    between atoms: C11_38  and  C12_39
+REMARK   11  A    between atoms: C11_38  and  C15_44
+REMARK   12  A    between atoms: C12_39  and  C13_40
+REMARK   13  A    between atoms: C13_40  and  C14_41
+REMARK   14  A    between atoms: N5_46  and  C16_47
+REMARK   15  A    between atoms: C16_47  and  C23_48
+REMARK   16  A    between atoms: C16_47  and  C17_54
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C7  KQV A 701      11.853  55.455  -2.402  0.00  0.00    +0.191 C 
+ATOM      2  C8  KQV A 701      12.624  55.928  -1.139  0.00  0.00    +0.248 C 
+ATOM      3  N2  KQV A 701      13.419  57.172  -1.264  0.00  0.00    -0.273 N 
+ATOM      4  C36 KQV A 701      10.607  56.384  -2.595  0.00  0.00    +0.124 C 
+ATOM      5  N6  KQV A 701      10.914  57.519  -3.573  0.00  0.00    -0.277 N 
+ATOM      6  C34 KQV A 701      10.648  57.468  -4.910  0.00  0.00    +0.226 C 
+ATOM      7  O6  KQV A 701       9.808  58.202  -5.411  0.00  0.00    -0.275 OA
+ATOM      8  C35 KQV A 701      11.438  56.514  -5.757  0.00  0.00    +0.095 C 
+ATOM      9  C33 KQV A 701      11.449  58.759  -2.992  0.00  0.00    +0.095 C 
+ATOM     10  C32 KQV A 701      12.956  58.905  -3.050  0.00  0.00    +0.041 C 
+ATOM     11  C31 KQV A 701      13.868  57.779  -2.537  0.00  0.00    +0.078 C 
+ATOM     12  O7  KQV A 701      12.573  55.304  -0.092  0.00  0.00    -0.273 OA
+ATOM     13  C30 KQV A 701      15.303  58.193  -2.208  0.00  0.00    +0.022 C 
+ATOM     14  C29 KQV A 701      15.262  58.512  -0.707  0.00  0.00    +0.031 C 
+ATOM     15  C9  KQV A 701      14.326  57.442  -0.145  0.00  0.00    +0.154 C 
+ENDROOT
+BRANCH   1  17
+ATOM     16  C6  KQV A 701      12.709  53.138  -2.718  0.00  0.00    +0.283 C 
+ATOM     17  N1  KQV A 701      11.712  54.007  -2.465  0.00  0.00    -0.191 N 
+ATOM     18  O8  KQV A 701      13.801  53.470  -3.184  0.00  0.00    -0.267 OA
+ATOM     19  H   KQV A 701      10.814  53.634  -2.309  0.00  0.00    +0.000 HD
+BRANCH  16  24
+ATOM     20  C1  KQV A 701      10.997  47.508  -1.145  0.00  0.00    +0.049 C 
+ATOM     21  C2  KQV A 701      10.500  48.744  -1.545  0.00  0.00    -0.000 C 
+ATOM     22  C3  KQV A 701      11.358  49.796  -1.863  0.00  0.00    +0.005 C 
+ATOM     23  C4  KQV A 701      12.745  49.579  -1.785  0.00  0.00    +0.148 C 
+ATOM     24  C5  KQV A 701      12.420  51.721  -2.389  0.00  0.00    +0.131 C 
+ATOM     25  N   KQV A 701      13.379  50.767  -2.111  0.00  0.00    -0.259 NA
+ATOM     26  C37 KQV A 701      11.175  51.161  -2.252  0.00  0.00    +0.021 C 
+ATOM     27  C38 KQV A 701      13.272  48.342  -1.412  0.00  0.00    +0.002 C 
+ATOM     28  C39 KQV A 701      12.383  47.319  -1.096  0.00  0.00    -0.001 C 
+BRANCH  20  29
+ATOM     29  C   KQV A 701       9.950  46.472  -0.680  0.00  0.00    +0.376 C 
+ATOM     30  F1  KQV A 701       9.777  46.517   0.660  0.00  0.00    -0.186 F 
+ATOM     31  F   KQV A 701       8.709  46.832  -1.096  0.00  0.00    -0.186 F 
+BRANCH  29  33
+ATOM     32  O1  KQV A 701      11.209  44.102  -0.165  0.00  0.00    -0.247 OA
+ATOM     33  P   KQV A 701      10.331  44.726  -1.274  0.00  0.00    +0.459 P 
+BRANCH  33  34
+ATOM     34  O   KQV A 701       8.970  44.006  -1.277  0.00  0.00    -0.134 OA
+ATOM     35  H   KQV A 701       8.541  44.121  -0.415  0.00  0.00    +0.000 HD
+ENDBRANCH  33  34
+BRANCH  33  36
+ATOM     36  O2  KQV A 701      10.988  44.720  -2.619  0.00  0.00    -0.134 OA
+ATOM     37  H   KQV A 701      11.141  45.634  -2.908  0.00  0.00    +0.000 HD
+ENDBRANCH  33  36
+ENDBRANCH  29  33
+ENDBRANCH  20  29
+ENDBRANCH  16  24
+ENDBRANCH   1  17
+BRANCH  15  38
+ATOM     38  C10 KQV A 701      13.592  57.929   1.102  0.00  0.00    +0.260 C 
+ATOM     39  O5  KQV A 701      12.617  58.673   1.013  0.00  0.00    -0.272 OA
+ATOM     40  N3  KQV A 701      14.075  57.469   2.263  0.00  0.00    -0.196 N 
+ATOM     41  H   KQV A 701      14.902  56.936   2.246  0.00  0.00    +0.000 HD
+BRANCH  40  42
+ATOM     42  C11 KQV A 701      13.440  57.715   3.547  0.00  0.00    +0.173 C 
+BRANCH  42  43
+ATOM     43  C15 KQV A 701      13.478  59.188   3.959  0.00  0.00    +0.262 C 
+ATOM     44  O4  KQV A 701      12.707  59.603   4.822  0.00  0.00    -0.271 OA
+ATOM     45  N5  KQV A 701      14.389  59.963   3.348  0.00  0.00    -0.197 N 
+ATOM     46  H   KQV A 701      14.913  59.583   2.606  0.00  0.00    +0.000 HD
+BRANCH  45  47
+ATOM     47  C16 KQV A 701      14.632  61.357   3.745  0.00  0.00    +0.140 C 
+BRANCH  47  48
+ATOM     48  C23 KQV A 701      16.075  61.628   4.159  0.00  0.00    +0.002 A 
+ATOM     49  C28 KQV A 701      17.064  61.854   3.207  0.00  0.00    -0.002 A 
+ATOM     50  C27 KQV A 701      18.387  62.023   3.589  0.00  0.00    -0.000 A 
+ATOM     51  C26 KQV A 701      18.738  61.974   4.925  0.00  0.00    -0.000 A 
+ATOM     52  C25 KQV A 701      17.762  61.764   5.880  0.00  0.00    -0.000 A 
+ATOM     53  C24 KQV A 701      16.439  61.596   5.501  0.00  0.00    -0.002 A 
+ENDBRANCH  47  48
+BRANCH  47  54
+ATOM     54  C17 KQV A 701      14.081  62.362   2.740  0.00  0.00    +0.002 A 
+ATOM     55  C22 KQV A 701      13.831  61.976   1.428  0.00  0.00    -0.002 A 
+ATOM     56  C21 KQV A 701      13.259  62.862   0.526  0.00  0.00    -0.000 A 
+ATOM     57  C20 KQV A 701      12.935  64.146   0.924  0.00  0.00    -0.000 A 
+ATOM     58  C19 KQV A 701      13.185  64.543   2.224  0.00  0.00    -0.000 A 
+ATOM     59  C18 KQV A 701      13.759  63.659   3.126  0.00  0.00    -0.002 A 
+ENDBRANCH  47  54
+ENDBRANCH  45  47
+ENDBRANCH  42  43
+BRANCH  42  60
+ATOM     60  C12 KQV A 701      14.059  56.835   4.635  0.00  0.00    +0.041 C 
+BRANCH  60  61
+ATOM     61  C13 KQV A 701      14.002  55.337   4.316  0.00  0.00    +0.091 C 
+BRANCH  61  62
+ATOM     62  C14 KQV A 701      14.727  54.450   5.303  0.00  0.00    +0.261 C 
+ATOM     63  O3  KQV A 701      15.796  54.797   5.812  0.00  0.00    -0.272 OA
+ATOM     64  N4  KQV A 701      14.151  53.287   5.569  0.00  0.00    -0.088 N 
+ATOM     65  H   KQV A 701      13.298  53.050   5.139  0.00  0.00    +0.000 HD
+ATOM     66  H   KQV A 701      14.577  52.659   6.197  0.00  0.00    +0.000 HD
+ENDBRANCH  61  62
+ENDBRANCH  60  61
+ENDBRANCH  42  60
+ENDBRANCH  40  42
+ENDBRANCH  15  38
+TORSDOF 15
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -8.216      2.479      3.209
+REMARK INTER + INTRA:         -17.604
+REMARK INTER:                 -14.559
+REMARK INTRA:                  -3.045
+REMARK UNBOUND:                -2.663
+REMARK  Name = natives/STAT3_native_KQV.pdb
+REMARK  16 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C_13
+REMARK    2  A    between atoms: C5_5  and  C6_6
+REMARK    3  A    between atoms: C7_7  and  N1_10
+REMARK    4  A    between atoms: C_13  and  P_20
+REMARK    5  A    between atoms: O_14  and  P_20
+REMARK    6  A    between atoms: P_20  and  O2_21
+REMARK    7  A    between atoms: C34_25  and  C35_27
+REMARK    8  A    between atoms: C9_34  and  C10_35
+REMARK    9  A    between atoms: N3_37  and  C11_38
+REMARK   10  A    between atoms: C11_38  and  C12_39
+REMARK   11  A    between atoms: C11_38  and  C15_44
+REMARK   12  A    between atoms: C12_39  and  C13_40
+REMARK   13  A    between atoms: C13_40  and  C14_41
+REMARK   14  A    between atoms: N5_46  and  C16_47
+REMARK   15  A    between atoms: C16_47  and  C23_48
+REMARK   16  A    between atoms: C16_47  and  C17_54
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C7  KQV A 701      12.136  55.352  -2.964  0.00  0.00    +0.191 C 
+ATOM      2  C8  KQV A 701      12.810  55.601  -1.587  0.00  0.00    +0.248 C 
+ATOM      3  N2  KQV A 701      13.960  56.533  -1.560  0.00  0.00    -0.273 N 
+ATOM      4  C36 KQV A 701      11.286  56.616  -3.331  0.00  0.00    +0.124 C 
+ATOM      5  N6  KQV A 701      12.077  57.571  -4.226  0.00  0.00    -0.277 N 
+ATOM      6  C34 KQV A 701      12.018  57.566  -5.588  0.00  0.00    +0.226 C 
+ATOM      7  O6  KQV A 701      11.536  58.508  -6.199  0.00  0.00    -0.275 OA
+ATOM      8  C35 KQV A 701      12.595  56.390  -6.320  0.00  0.00    +0.095 C 
+ATOM      9  C33 KQV A 701      12.873  58.601  -3.543  0.00  0.00    +0.095 C 
+ATOM     10  C32 KQV A 701      14.341  58.272  -3.360  0.00  0.00    +0.041 C 
+ATOM     11  C31 KQV A 701      14.768  56.935  -2.734  0.00  0.00    +0.078 C 
+ATOM     12  O7  KQV A 701      12.406  55.054  -0.574  0.00  0.00    -0.273 OA
+ATOM     13  C30 KQV A 701      16.191  56.894  -2.176  0.00  0.00    +0.022 C 
+ATOM     14  C29 KQV A 701      16.018  57.254  -0.694  0.00  0.00    +0.031 C 
+ATOM     15  C9  KQV A 701      14.721  56.543  -0.308  0.00  0.00    +0.154 C 
+ENDROOT
+BRANCH   1  17
+ATOM     16  C6  KQV A 701      12.125  52.985  -3.736  0.00  0.00    +0.283 C 
+ATOM     17  N1  KQV A 701      11.565  54.018  -3.078  0.00  0.00    -0.191 N 
+ATOM     18  O8  KQV A 701      13.053  53.110  -4.538  0.00  0.00    -0.267 OA
+ATOM     19  H   KQV A 701      10.699  53.859  -2.638  0.00  0.00    +0.000 HD
+BRANCH  16  24
+ATOM     20  C1  KQV A 701       9.528  47.522  -3.017  0.00  0.00    +0.049 C 
+ATOM     21  C2  KQV A 701      10.031  48.390  -3.982  0.00  0.00    -0.000 C 
+ATOM     22  C3  KQV A 701      10.615  49.604  -3.623  0.00  0.00    +0.005 C 
+ATOM     23  C4  KQV A 701      10.699  49.932  -2.258  0.00  0.00    +0.148 C 
+ATOM     24  C5  KQV A 701      11.556  51.649  -3.430  0.00  0.00    +0.131 C 
+ATOM     25  N   KQV A 701      11.278  51.187  -2.159  0.00  0.00    -0.259 NA
+ATOM     26  C37 KQV A 701      11.169  50.707  -4.347  0.00  0.00    +0.021 C 
+ATOM     27  C38 KQV A 701      10.226  49.070  -1.269  0.00  0.00    +0.002 C 
+ATOM     28  C39 KQV A 701       9.645  47.870  -1.667  0.00  0.00    -0.001 C 
+BRANCH  20  29
+ATOM     29  C   KQV A 701       8.778  46.280  -3.545  0.00  0.00    +0.376 C 
+ATOM     30  F1  KQV A 701       9.463  45.682  -4.545  0.00  0.00    -0.186 F 
+ATOM     31  F   KQV A 701       8.791  45.288  -2.617  0.00  0.00    -0.186 F 
+BRANCH  29  33
+ATOM     32  O1  KQV A 701       6.994  46.607  -5.589  0.00  0.00    -0.247 OA
+ATOM     33  P   KQV A 701       7.001  46.652  -4.043  0.00  0.00    +0.459 P 
+BRANCH  33  34
+ATOM     34  O   KQV A 701       6.186  45.454  -3.520  0.00  0.00    -0.134 OA
+ATOM     35  H   KQV A 701       5.927  44.889  -4.265  0.00  0.00    +0.000 HD
+ENDBRANCH  33  34
+BRANCH  33  36
+ATOM     36  O2  KQV A 701       6.523  47.958  -3.491  0.00  0.00    -0.134 OA
+ATOM     37  H   KQV A 701       5.852  47.795  -2.810  0.00  0.00    +0.000 HD
+ENDBRANCH  33  36
+ENDBRANCH  29  33
+ENDBRANCH  20  29
+ENDBRANCH  16  24
+ENDBRANCH   1  17
+BRANCH  15  38
+ATOM     38  C10 KQV A 701      13.990  57.269   0.819  0.00  0.00    +0.260 C 
+ATOM     39  O5  KQV A 701      13.199  58.178   0.577  0.00  0.00    -0.272 OA
+ATOM     40  N3  KQV A 701      14.261  56.825   2.052  0.00  0.00    -0.196 N 
+ATOM     41  H   KQV A 701      14.962  56.142   2.159  0.00  0.00    +0.000 HD
+BRANCH  40  42
+ATOM     42  C11 KQV A 701      13.574  57.300   3.242  0.00  0.00    +0.173 C 
+BRANCH  42  43
+ATOM     43  C15 KQV A 701      14.002  58.710   3.655  0.00  0.00    +0.262 C 
+ATOM     44  O4  KQV A 701      15.020  58.868   4.328  0.00  0.00    -0.271 OA
+ATOM     45  N5  KQV A 701      13.230  59.724   3.235  0.00  0.00    -0.197 N 
+ATOM     46  H   KQV A 701      12.385  59.516   2.774  0.00  0.00    +0.000 HD
+BRANCH  45  47
+ATOM     47  C16 KQV A 701      13.598  61.132   3.437  0.00  0.00    +0.140 C 
+BRANCH  47  48
+ATOM     48  C23 KQV A 701      13.241  62.029   2.255  0.00  0.00    +0.002 A 
+ATOM     49  C28 KQV A 701      12.631  61.509   1.118  0.00  0.00    -0.002 A 
+ATOM     50  C27 KQV A 701      12.381  62.317   0.017  0.00  0.00    -0.000 A 
+ATOM     51  C26 KQV A 701      12.732  63.654   0.041  0.00  0.00    -0.000 A 
+ATOM     52  C25 KQV A 701      13.325  64.185   1.170  0.00  0.00    -0.000 A 
+ATOM     53  C24 KQV A 701      13.575  63.379   2.271  0.00  0.00    -0.002 A 
+ENDBRANCH  47  48
+BRANCH  47  54
+ATOM     54  C17 KQV A 701      13.136  61.677   4.783  0.00  0.00    +0.002 A 
+ATOM     55  C22 KQV A 701      14.061  61.943   5.786  0.00  0.00    -0.002 A 
+ATOM     56  C21 KQV A 701      13.659  62.509   6.988  0.00  0.00    -0.000 A 
+ATOM     57  C20 KQV A 701      12.328  62.811   7.202  0.00  0.00    -0.000 A 
+ATOM     58  C19 KQV A 701      11.398  62.545   6.214  0.00  0.00    -0.000 A 
+ATOM     59  C18 KQV A 701      11.798  61.976   5.013  0.00  0.00    -0.002 A 
+ENDBRANCH  47  54
+ENDBRANCH  45  47
+ENDBRANCH  42  43
+BRANCH  42  60
+ATOM     60  C12 KQV A 701      13.759  56.319   4.402  0.00  0.00    +0.041 C 
+BRANCH  60  61
+ATOM     61  C13 KQV A 701      14.610  55.097   4.040  0.00  0.00    +0.091 C 
+BRANCH  61  62
+ATOM     62  C14 KQV A 701      15.082  54.279   5.221  0.00  0.00    +0.261 C 
+ATOM     63  O3  KQV A 701      16.122  54.561   5.821  0.00  0.00    -0.272 OA
+ATOM     64  N4  KQV A 701      14.320  53.248   5.554  0.00  0.00    -0.088 N 
+ATOM     65  H   KQV A 701      13.498  53.060   5.047  0.00  0.00    +0.000 HD
+ATOM     66  H   KQV A 701      14.576  52.670   6.309  0.00  0.00    +0.000 HD
+ENDBRANCH  61  62
+ENDBRANCH  60  61
+ENDBRANCH  42  60
+ENDBRANCH  40  42
+ENDBRANCH  15  38
+TORSDOF 15
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -8.190      2.196      4.172
+REMARK INTER + INTRA:         -17.556
+REMARK INTER:                 -14.850
+REMARK INTRA:                  -2.706
+REMARK UNBOUND:                -2.663
+REMARK  Name = natives/STAT3_native_KQV.pdb
+REMARK  16 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C_13
+REMARK    2  A    between atoms: C5_5  and  C6_6
+REMARK    3  A    between atoms: C7_7  and  N1_10
+REMARK    4  A    between atoms: C_13  and  P_20
+REMARK    5  A    between atoms: O_14  and  P_20
+REMARK    6  A    between atoms: P_20  and  O2_21
+REMARK    7  A    between atoms: C34_25  and  C35_27
+REMARK    8  A    between atoms: C9_34  and  C10_35
+REMARK    9  A    between atoms: N3_37  and  C11_38
+REMARK   10  A    between atoms: C11_38  and  C12_39
+REMARK   11  A    between atoms: C11_38  and  C15_44
+REMARK   12  A    between atoms: C12_39  and  C13_40
+REMARK   13  A    between atoms: C13_40  and  C14_41
+REMARK   14  A    between atoms: N5_46  and  C16_47
+REMARK   15  A    between atoms: C16_47  and  C23_48
+REMARK   16  A    between atoms: C16_47  and  C17_54
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C7  KQV A 701      11.755  55.535  -3.105  0.00  0.00    +0.191 C 
+ATOM      2  C8  KQV A 701      13.136  55.906  -2.496  0.00  0.00    +0.248 C 
+ATOM      3  N2  KQV A 701      13.854  57.049  -3.106  0.00  0.00    -0.273 N 
+ATOM      4  C36 KQV A 701      10.710  56.605  -2.640  0.00  0.00    +0.124 C 
+ATOM      5  N6  KQV A 701      10.543  57.704  -3.691  0.00  0.00    -0.277 N 
+ATOM      6  C34 KQV A 701       9.584  57.694  -4.660  0.00  0.00    +0.226 C 
+ATOM      7  O6  KQV A 701       8.686  58.525  -4.663  0.00  0.00    -0.275 OA
+ATOM      8  C35 KQV A 701       9.678  56.661  -5.744  0.00  0.00    +0.095 C 
+ATOM      9  C33 KQV A 701      11.432  58.868  -3.569  0.00  0.00    +0.095 C 
+ATOM     10  C32 KQV A 701      12.666  58.839  -4.447  0.00  0.00    +0.041 C 
+ATOM     11  C31 KQV A 701      13.590  57.610  -4.451  0.00  0.00    +0.078 C 
+ATOM     12  O7  KQV A 701      13.604  55.284  -1.558  0.00  0.00    -0.273 OA
+ATOM     13  C30 KQV A 701      15.003  57.851  -4.982  0.00  0.00    +0.022 C 
+ATOM     14  C29 KQV A 701      15.825  58.162  -3.724  0.00  0.00    +0.031 C 
+ATOM     15  C9  KQV A 701      15.247  57.204  -2.681  0.00  0.00    +0.154 C 
+ENDROOT
+BRANCH   1  17
+ATOM     16  C6  KQV A 701      12.042  53.139  -3.718  0.00  0.00    +0.283 C 
+ATOM     17  N1  KQV A 701      11.456  54.115  -2.997  0.00  0.00    -0.191 N 
+ATOM     18  O8  KQV A 701      12.706  53.348  -4.735  0.00  0.00    -0.267 OA
+ATOM     19  H   KQV A 701      10.771  53.845  -2.343  0.00  0.00    +0.000 HD
+BRANCH  16  24
+ATOM     20  C1  KQV A 701      10.670  47.635  -1.498  0.00  0.00    +0.049 C 
+ATOM     21  C2  KQV A 701      10.121  48.729  -2.160  0.00  0.00    -0.000 C 
+ATOM     22  C3  KQV A 701      10.910  49.819  -2.524  0.00  0.00    +0.005 C 
+ATOM     23  C4  KQV A 701      12.283  49.786  -2.221  0.00  0.00    +0.148 C 
+ATOM     24  C5  KQV A 701      11.846  51.761  -3.205  0.00  0.00    +0.131 C 
+ATOM     25  N   KQV A 701      12.839  50.982  -2.645  0.00  0.00    -0.259 NA
+ATOM     26  C37 KQV A 701      10.657  51.080  -3.152  0.00  0.00    +0.021 C 
+ATOM     27  C38 KQV A 701      12.865  48.692  -1.581  0.00  0.00    +0.002 C 
+ATOM     28  C39 KQV A 701      12.043  47.625  -1.229  0.00  0.00    -0.001 C 
+BRANCH  20  29
+ATOM     29  C   KQV A 701       9.671  46.559  -1.020  0.00  0.00    +0.376 C 
+ATOM     30  F1  KQV A 701       9.222  46.827   0.227  0.00  0.00    -0.186 F 
+ATOM     31  F   KQV A 701       8.509  46.645  -1.718  0.00  0.00    -0.186 F 
+BRANCH  29  33
+ATOM     32  O1  KQV A 701       9.136  43.880  -0.967  0.00  0.00    -0.247 OA
+ATOM     33  P   KQV A 701      10.357  44.810  -1.152  0.00  0.00    +0.459 P 
+BRANCH  33  34
+ATOM     34  O   KQV A 701      10.842  44.687  -2.609  0.00  0.00    -0.134 OA
+ATOM     35  H   KQV A 701      11.696  44.227  -2.628  0.00  0.00    +0.000 HD
+ENDBRANCH  33  34
+BRANCH  33  36
+ATOM     36  O2  KQV A 701      11.447  44.556  -0.159  0.00  0.00    -0.134 OA
+ATOM     37  H   KQV A 701      11.182  44.904   0.707  0.00  0.00    +0.000 HD
+ENDBRANCH  33  36
+ENDBRANCH  29  33
+ENDBRANCH  20  29
+ENDBRANCH  16  24
+ENDBRANCH   1  17
+BRANCH  15  38
+ATOM     38  C10 KQV A 701      15.372  57.763  -1.267  0.00  0.00    +0.260 C 
+ATOM     39  O5  KQV A 701      16.085  57.214  -0.429  0.00  0.00    -0.272 OA
+ATOM     40  N3  KQV A 701      14.676  58.882  -1.033  0.00  0.00    -0.196 N 
+ATOM     41  H   KQV A 701      14.075  59.213  -1.739  0.00  0.00    +0.000 HD
+BRANCH  40  42
+ATOM     42  C11 KQV A 701      14.764  59.635   0.208  0.00  0.00    +0.173 C 
+BRANCH  42  43
+ATOM     43  C15 KQV A 701      13.738  59.187   1.250  0.00  0.00    +0.262 C 
+ATOM     44  O4  KQV A 701      12.623  58.812   0.891  0.00  0.00    -0.271 OA
+ATOM     45  N5  KQV A 701      14.129  59.214   2.534  0.00  0.00    -0.197 N 
+ATOM     46  H   KQV A 701      15.005  59.606   2.754  0.00  0.00    +0.000 HD
+BRANCH  45  47
+ATOM     47  C16 KQV A 701      13.300  58.679   3.623  0.00  0.00    +0.140 C 
+BRANCH  47  48
+ATOM     48  C23 KQV A 701      13.883  57.428   4.273  0.00  0.00    +0.002 A 
+ATOM     49  C28 KQV A 701      14.971  57.508   5.136  0.00  0.00    -0.002 A 
+ATOM     50  C27 KQV A 701      15.543  56.358   5.662  0.00  0.00    -0.000 A 
+ATOM     51  C26 KQV A 701      15.034  55.115   5.336  0.00  0.00    -0.000 A 
+ATOM     52  C25 KQV A 701      13.944  55.024   4.491  0.00  0.00    -0.000 A 
+ATOM     53  C24 KQV A 701      13.370  56.172   3.966  0.00  0.00    -0.002 A 
+ENDBRANCH  47  48
+BRANCH  47  54
+ATOM     54  C17 KQV A 701      12.874  59.749   4.621  0.00  0.00    +0.002 A 
+ATOM     55  C22 KQV A 701      12.668  61.058   4.201  0.00  0.00    -0.002 A 
+ATOM     56  C21 KQV A 701      12.207  62.022   5.086  0.00  0.00    -0.000 A 
+ATOM     57  C20 KQV A 701      11.953  61.690   6.404  0.00  0.00    -0.000 A 
+ATOM     58  C19 KQV A 701      12.161  60.393   6.835  0.00  0.00    -0.000 A 
+ATOM     59  C18 KQV A 701      12.624  59.429   5.951  0.00  0.00    -0.002 A 
+ENDBRANCH  47  54
+ENDBRANCH  45  47
+ENDBRANCH  42  43
+BRANCH  42  60
+ATOM     60  C12 KQV A 701      14.640  61.137  -0.060  0.00  0.00    +0.041 C 
+BRANCH  60  61
+ATOM     61  C13 KQV A 701      13.553  61.820   0.778  0.00  0.00    +0.091 C 
+BRANCH  61  62
+ATOM     62  C14 KQV A 701      12.295  62.175   0.018  0.00  0.00    +0.261 C 
+ATOM     63  O3  KQV A 701      12.267  63.126  -0.768  0.00  0.00    -0.272 OA
+ATOM     64  N4  KQV A 701      11.237  61.415   0.259  0.00  0.00    -0.088 N 
+ATOM     65  H   KQV A 701      11.304  60.666   0.894  0.00  0.00    +0.000 HD
+ATOM     66  H   KQV A 701      10.385  61.599  -0.197  0.00  0.00    +0.000 HD
+ENDBRANCH  61  62
+ENDBRANCH  60  61
+ENDBRANCH  42  60
+ENDBRANCH  40  42
+ENDBRANCH  15  38
+TORSDOF 15
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -8.043      5.565      8.699
+REMARK INTER + INTRA:         -17.289
+REMARK INTER:                 -14.120
+REMARK INTRA:                  -3.169
+REMARK UNBOUND:                -2.663
+REMARK  Name = natives/STAT3_native_KQV.pdb
+REMARK  16 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C_13
+REMARK    2  A    between atoms: C5_5  and  C6_6
+REMARK    3  A    between atoms: C7_7  and  N1_10
+REMARK    4  A    between atoms: C_13  and  P_20
+REMARK    5  A    between atoms: O_14  and  P_20
+REMARK    6  A    between atoms: P_20  and  O2_21
+REMARK    7  A    between atoms: C34_25  and  C35_27
+REMARK    8  A    between atoms: C9_34  and  C10_35
+REMARK    9  A    between atoms: N3_37  and  C11_38
+REMARK   10  A    between atoms: C11_38  and  C12_39
+REMARK   11  A    between atoms: C11_38  and  C15_44
+REMARK   12  A    between atoms: C12_39  and  C13_40
+REMARK   13  A    between atoms: C13_40  and  C14_41
+REMARK   14  A    between atoms: N5_46  and  C16_47
+REMARK   15  A    between atoms: C16_47  and  C23_48
+REMARK   16  A    between atoms: C16_47  and  C17_54
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C7  KQV A 701      15.184  57.139   0.747  0.00  0.00    +0.191 C 
+ATOM      2  C8  KQV A 701      14.418  57.409   2.071  0.00  0.00    +0.248 C 
+ATOM      3  N2  KQV A 701      14.890  56.694   3.279  0.00  0.00    -0.273 N 
+ATOM      4  C36 KQV A 701      16.557  57.890   0.811  0.00  0.00    +0.124 C 
+ATOM      5  N6  KQV A 701      17.671  56.960   1.296  0.00  0.00    -0.277 N 
+ATOM      6  C34 KQV A 701      18.491  56.253   0.467  0.00  0.00    +0.226 C 
+ATOM      7  O6  KQV A 701      19.686  56.505   0.403  0.00  0.00    -0.275 OA
+ATOM      8  C35 KQV A 701      17.897  55.134  -0.338  0.00  0.00    +0.095 C 
+ATOM      9  C33 KQV A 701      17.900  56.913   2.747  0.00  0.00    +0.095 C 
+ATOM     10  C32 KQV A 701      17.236  55.761   3.473  0.00  0.00    +0.041 C 
+ATOM     11  C31 KQV A 701      15.737  55.479   3.281  0.00  0.00    +0.078 C 
+ATOM     12  O7  KQV A 701      13.472  58.178   2.112  0.00  0.00    -0.273 OA
+ATOM     13  C30 KQV A 701      15.081  54.631   4.372  0.00  0.00    +0.022 C 
+ATOM     14  C29 KQV A 701      14.513  55.665   5.354  0.00  0.00    +0.031 C 
+ATOM     15  C9  KQV A 701      13.995  56.774   4.436  0.00  0.00    +0.154 C 
+ENDROOT
+BRANCH   1  17
+ATOM     16  C6  KQV A 701      13.297  56.445  -0.722  0.00  0.00    +0.283 C 
+ATOM     17  N1  KQV A 701      14.333  57.253  -0.429  0.00  0.00    -0.191 N 
+ATOM     18  O8  KQV A 701      13.105  55.357  -0.174  0.00  0.00    -0.267 OA
+ATOM     19  H   KQV A 701      14.532  57.982  -1.061  0.00  0.00    +0.000 HD
+BRANCH  16  24
+ATOM     20  C1  KQV A 701       9.667  59.068  -4.850  0.00  0.00    +0.049 C 
+ATOM     21  C2  KQV A 701      10.882  59.221  -4.189  0.00  0.00    -0.000 C 
+ATOM     22  C3  KQV A 701      11.342  58.253  -3.298  0.00  0.00    +0.005 C 
+ATOM     23  C4  KQV A 701      10.558  57.104  -3.089  0.00  0.00    +0.148 C 
+ATOM     24  C5  KQV A 701      12.367  56.949  -1.762  0.00  0.00    +0.131 C 
+ATOM     25  N   KQV A 701      11.201  56.318  -2.146  0.00  0.00    -0.259 NA
+ATOM     26  C37 KQV A 701      12.487  58.130  -2.449  0.00  0.00    +0.021 C 
+ATOM     27  C38 KQV A 701       9.348  56.913  -3.757  0.00  0.00    +0.002 C 
+ATOM     28  C39 KQV A 701       8.920  57.905  -4.635  0.00  0.00    -0.001 C 
+BRANCH  20  29
+ATOM     29  C   KQV A 701       9.198  60.271  -5.697  0.00  0.00    +0.376 C 
+ATOM     30  F1  KQV A 701       7.939  60.640  -5.370  0.00  0.00    -0.186 F 
+ATOM     31  F   KQV A 701       9.877  61.394  -5.345  0.00  0.00    -0.186 F 
+BRANCH  29  33
+ATOM     32  O1  KQV A 701      10.670  59.144  -7.704  0.00  0.00    -0.247 OA
+ATOM     33  P   KQV A 701       9.379  59.981  -7.549  0.00  0.00    +0.459 P 
+BRANCH  33  34
+ATOM     34  O   KQV A 701       8.178  59.093  -7.927  0.00  0.00    -0.134 OA
+ATOM     35  H   KQV A 701       7.644  59.542  -8.601  0.00  0.00    +0.000 HD
+ENDBRANCH  33  34
+BRANCH  33  36
+ATOM     36  O2  KQV A 701       9.412  61.263  -8.319  0.00  0.00    -0.134 OA
+ATOM     37  H   KQV A 701       8.539  61.430  -8.707  0.00  0.00    +0.000 HD
+ENDBRANCH  33  36
+ENDBRANCH  29  33
+ENDBRANCH  20  29
+ENDBRANCH  16  24
+ENDBRANCH   1  17
+BRANCH  15  38
+ATOM     38  C10 KQV A 701      14.037  58.139   5.117  0.00  0.00    +0.260 C 
+ATOM     39  O5  KQV A 701      15.087  58.587   5.573  0.00  0.00    -0.272 OA
+ATOM     40  N3  KQV A 701      12.870  58.794   5.152  0.00  0.00    -0.196 N 
+ATOM     41  H   KQV A 701      12.065  58.330   4.828  0.00  0.00    +0.000 HD
+BRANCH  40  42
+ATOM     42  C11 KQV A 701      12.731  60.155   5.643  0.00  0.00    +0.173 C 
+BRANCH  42  43
+ATOM     43  C15 KQV A 701      13.521  61.171   4.817  0.00  0.00    +0.262 C 
+ATOM     44  O4  KQV A 701      14.640  61.524   5.187  0.00  0.00    -0.271 OA
+ATOM     45  N5  KQV A 701      12.938  61.621   3.694  0.00  0.00    -0.197 N 
+ATOM     46  H   KQV A 701      12.007  61.361   3.507  0.00  0.00    +0.000 HD
+BRANCH  45  47
+ATOM     47  C16 KQV A 701      13.638  62.488   2.735  0.00  0.00    +0.140 C 
+BRANCH  47  48
+ATOM     48  C23 KQV A 701      13.094  62.382   1.313  0.00  0.00    +0.002 A 
+ATOM     49  C28 KQV A 701      12.465  61.224   0.869  0.00  0.00    -0.002 A 
+ATOM     50  C27 KQV A 701      12.044  61.108  -0.448  0.00  0.00    -0.000 A 
+ATOM     51  C26 KQV A 701      12.240  62.149  -1.336  0.00  0.00    -0.000 A 
+ATOM     52  C25 KQV A 701      12.851  63.311  -0.903  0.00  0.00    -0.000 A 
+ATOM     53  C24 KQV A 701      13.272  63.428   0.413  0.00  0.00    -0.002 A 
+ENDBRANCH  47  48
+BRANCH  47  54
+ATOM     54  C17 KQV A 701      13.786  63.920   3.232  0.00  0.00    +0.002 A 
+ATOM     55  C22 KQV A 701      12.721  64.559   3.857  0.00  0.00    -0.002 A 
+ATOM     56  C21 KQV A 701      12.870  65.836   4.380  0.00  0.00    -0.000 A 
+ATOM     57  C20 KQV A 701      14.083  66.491   4.280  0.00  0.00    -0.000 A 
+ATOM     58  C19 KQV A 701      15.147  65.868   3.655  0.00  0.00    -0.000 A 
+ATOM     59  C18 KQV A 701      14.999  64.592   3.129  0.00  0.00    -0.002 A 
+ENDBRANCH  47  54
+ENDBRANCH  45  47
+ENDBRANCH  42  43
+BRANCH  42  60
+ATOM     60  C12 KQV A 701      13.122  60.241   7.121  0.00  0.00    +0.041 C 
+BRANCH  60  61
+ATOM     61  C13 KQV A 701      11.946  60.574   8.046  0.00  0.00    +0.091 C 
+BRANCH  61  62
+ATOM     62  C14 KQV A 701      11.089  59.391   8.434  0.00  0.00    +0.261 C 
+ATOM     63  O3  KQV A 701      11.466  58.575   9.280  0.00  0.00    -0.272 OA
+ATOM     64  N4  KQV A 701       9.928  59.284   7.805  0.00  0.00    -0.088 N 
+ATOM     65  H   KQV A 701       9.667  59.958   7.137  0.00  0.00    +0.000 HD
+ATOM     66  H   KQV A 701       9.327  58.531   8.006  0.00  0.00    +0.000 HD
+ENDBRANCH  61  62
+ENDBRANCH  60  61
+ENDBRANCH  42  60
+ENDBRANCH  40  42
+ENDBRANCH  15  38
+TORSDOF 15
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -7.899      3.116      6.652
+REMARK INTER + INTRA:         -17.027
+REMARK INTER:                 -13.003
+REMARK INTRA:                  -4.024
+REMARK UNBOUND:                -2.663
+REMARK  Name = natives/STAT3_native_KQV.pdb
+REMARK  16 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C_13
+REMARK    2  A    between atoms: C5_5  and  C6_6
+REMARK    3  A    between atoms: C7_7  and  N1_10
+REMARK    4  A    between atoms: C_13  and  P_20
+REMARK    5  A    between atoms: O_14  and  P_20
+REMARK    6  A    between atoms: P_20  and  O2_21
+REMARK    7  A    between atoms: C34_25  and  C35_27
+REMARK    8  A    between atoms: C9_34  and  C10_35
+REMARK    9  A    between atoms: N3_37  and  C11_38
+REMARK   10  A    between atoms: C11_38  and  C12_39
+REMARK   11  A    between atoms: C11_38  and  C15_44
+REMARK   12  A    between atoms: C12_39  and  C13_40
+REMARK   13  A    between atoms: C13_40  and  C14_41
+REMARK   14  A    between atoms: N5_46  and  C16_47
+REMARK   15  A    between atoms: C16_47  and  C23_48
+REMARK   16  A    between atoms: C16_47  and  C17_54
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C7  KQV A 701      13.918  55.071  -1.934  0.00  0.00    +0.191 C 
+ATOM      2  C8  KQV A 701      13.700  55.625  -0.499  0.00  0.00    +0.248 C 
+ATOM      3  N2  KQV A 701      14.861  56.270   0.156  0.00  0.00    -0.273 N 
+ATOM      4  C36 KQV A 701      13.969  56.281  -2.926  0.00  0.00    +0.124 C 
+ATOM      5  N6  KQV A 701      15.412  56.712  -3.195  0.00  0.00    -0.277 N 
+ATOM      6  C34 KQV A 701      16.158  56.266  -4.246  0.00  0.00    +0.226 C 
+ATOM      7  O6  KQV A 701      16.503  57.028  -5.138  0.00  0.00    -0.275 OA
+ATOM      8  C35 KQV A 701      16.577  54.825  -4.262  0.00  0.00    +0.095 C 
+ATOM      9  C33 KQV A 701      15.970  57.733  -2.297  0.00  0.00    +0.095 C 
+ATOM     10  C32 KQV A 701      16.815  57.203  -1.156  0.00  0.00    +0.041 C 
+ATOM     11  C31 KQV A 701      16.277  56.093  -0.239  0.00  0.00    +0.078 C 
+ATOM     12  O7  KQV A 701      12.619  55.535   0.060  0.00  0.00    -0.273 OA
+ATOM     13  C30 KQV A 701      16.976  55.962   1.115  0.00  0.00    +0.022 C 
+ATOM     14  C29 KQV A 701      16.121  56.820   2.058  0.00  0.00    +0.031 C 
+ATOM     15  C9  KQV A 701      14.692  56.545   1.585  0.00  0.00    +0.154 C 
+ENDROOT
+BRANCH   1  17
+ATOM     16  C6  KQV A 701      13.536  52.702  -2.601  0.00  0.00    +0.283 C 
+ATOM     17  N1  KQV A 701      13.084  53.913  -2.222  0.00  0.00    -0.191 N 
+ATOM     18  O8  KQV A 701      14.683  52.498  -3.003  0.00  0.00    -0.267 OA
+ATOM     19  H   KQV A 701      12.109  54.025  -2.133  0.00  0.00    +0.000 HD
+BRANCH  16  24
+ATOM     20  C1  KQV A 701       9.911  47.867  -1.836  0.00  0.00    +0.049 C 
+ATOM     21  C2  KQV A 701      10.914  48.607  -1.217  0.00  0.00    -0.000 C 
+ATOM     22  C3  KQV A 701      11.437  49.752  -1.816  0.00  0.00    +0.005 C 
+ATOM     23  C4  KQV A 701      10.919  50.157  -3.060  0.00  0.00    +0.148 C 
+ATOM     24  C5  KQV A 701      12.555  51.594  -2.499  0.00  0.00    +0.131 C 
+ATOM     25  N   KQV A 701      11.615  51.285  -3.462  0.00  0.00    -0.259 NA
+ATOM     26  C37 KQV A 701      12.471  50.682  -1.478  0.00  0.00    +0.021 C 
+ATOM     27  C38 KQV A 701       9.896  49.449  -3.691  0.00  0.00    +0.002 C 
+ATOM     28  C39 KQV A 701       9.404  48.308  -3.064  0.00  0.00    -0.001 C 
+BRANCH  20  29
+ATOM     29  C   KQV A 701       9.517  46.544  -1.145  0.00  0.00    +0.376 C 
+ATOM     30  F1  KQV A 701       8.895  46.773   0.033  0.00  0.00    -0.186 F 
+ATOM     31  F   KQV A 701       8.517  45.930  -1.830  0.00  0.00    -0.186 F 
+BRANCH  29  33
+ATOM     32  O1  KQV A 701      10.342  44.032  -0.456  0.00  0.00    -0.247 OA
+ATOM     33  P   KQV A 701      10.966  45.358  -0.949  0.00  0.00    +0.459 P 
+BRANCH  33  34
+ATOM     34  O   KQV A 701      11.495  45.143  -2.379  0.00  0.00    -0.134 OA
+ATOM     35  H   KQV A 701      11.094  45.796  -2.974  0.00  0.00    +0.000 HD
+ENDBRANCH  33  34
+BRANCH  33  36
+ATOM     36  O2  KQV A 701      12.012  45.896  -0.023  0.00  0.00    -0.134 OA
+ATOM     37  H   KQV A 701      12.235  45.223   0.638  0.00  0.00    +0.000 HD
+ENDBRANCH  33  36
+ENDBRANCH  29  33
+ENDBRANCH  20  29
+ENDBRANCH  16  24
+ENDBRANCH   1  17
+BRANCH  15  38
+ATOM     38  C10 KQV A 701      13.770  57.731   1.851  0.00  0.00    +0.260 C 
+ATOM     39  O5  KQV A 701      12.990  57.726   2.801  0.00  0.00    -0.272 OA
+ATOM     40  N3  KQV A 701      13.897  58.754   0.998  0.00  0.00    -0.196 N 
+ATOM     41  H   KQV A 701      14.494  58.644   0.223  0.00  0.00    +0.000 HD
+BRANCH  40  42
+ATOM     42  C11 KQV A 701      13.200  60.020   1.156  0.00  0.00    +0.173 C 
+BRANCH  42  43
+ATOM     43  C15 KQV A 701      12.280  60.346  -0.022  0.00  0.00    +0.262 C 
+ATOM     44  O4  KQV A 701      11.496  61.291   0.056  0.00  0.00    -0.271 OA
+ATOM     45  N5  KQV A 701      12.396  59.570  -1.112  0.00  0.00    -0.197 N 
+ATOM     46  H   KQV A 701      12.982  58.781  -1.071  0.00  0.00    +0.000 HD
+BRANCH  45  47
+ATOM     47  C16 KQV A 701      11.679  59.856  -2.363  0.00  0.00    +0.140 C 
+BRANCH  47  48
+ATOM     48  C23 KQV A 701      12.536  60.567  -3.405  0.00  0.00    +0.002 A 
+ATOM     49  C28 KQV A 701      13.650  59.947  -3.963  0.00  0.00    -0.002 A 
+ATOM     50  C27 KQV A 701      14.467  60.629  -4.853  0.00  0.00    -0.000 A 
+ATOM     51  C26 KQV A 701      14.181  61.936  -5.200  0.00  0.00    -0.000 A 
+ATOM     52  C25 KQV A 701      13.070  62.558  -4.664  0.00  0.00    -0.000 A 
+ATOM     53  C24 KQV A 701      12.250  61.877  -3.776  0.00  0.00    -0.002 A 
+ENDBRANCH  47  48
+BRANCH  47  54
+ATOM     54  C17 KQV A 701      10.931  58.644  -2.904  0.00  0.00    +0.002 A 
+ATOM     55  C22 KQV A 701      10.818  57.489  -2.138  0.00  0.00    -0.002 A 
+ATOM     56  C21 KQV A 701      10.075  56.408  -2.591  0.00  0.00    -0.000 A 
+ATOM     57  C20 KQV A 701       9.440  56.467  -3.817  0.00  0.00    -0.000 A 
+ATOM     58  C19 KQV A 701       9.550  57.607  -4.591  0.00  0.00    -0.000 A 
+ATOM     59  C18 KQV A 701      10.295  58.688  -4.140  0.00  0.00    -0.002 A 
+ENDBRANCH  47  54
+ENDBRANCH  45  47
+ENDBRANCH  42  43
+BRANCH  42  60
+ATOM     60  C12 KQV A 701      14.194  61.160   1.395  0.00  0.00    +0.041 C 
+BRANCH  60  61
+ATOM     61  C13 KQV A 701      13.783  62.101   2.532  0.00  0.00    +0.091 C 
+BRANCH  61  62
+ATOM     62  C14 KQV A 701      13.254  61.410   3.769  0.00  0.00    +0.261 C 
+ATOM     63  O3  KQV A 701      13.941  60.596   4.392  0.00  0.00    -0.272 OA
+ATOM     64  N4  KQV A 701      12.018  61.724   4.124  0.00  0.00    -0.088 N 
+ATOM     65  H   KQV A 701      11.505  62.379   3.597  0.00  0.00    +0.000 HD
+ATOM     66  H   KQV A 701      11.610  61.302   4.915  0.00  0.00    +0.000 HD
+ENDBRANCH  61  62
+ENDBRANCH  60  61
+ENDBRANCH  42  60
+ENDBRANCH  40  42
+ENDBRANCH  15  38
+TORSDOF 15
+ENDMDL

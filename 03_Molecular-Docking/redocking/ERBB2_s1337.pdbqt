@@ -1,0 +1,792 @@
+MODEL 1
+REMARK VINA RESULT:   -10.491      0.000      0.000
+REMARK INTER + INTRA:         -17.753
+REMARK INTER:                 -16.318
+REMARK INTRA:                  -1.435
+REMARK UNBOUND:                -1.435
+REMARK  Name = natives/ERBB2_native_03P.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N3_2  and  C7_6
+REMARK    2  A    between atoms: C6_5  and  C7_6
+REMARK    3  A    between atoms: C6_5  and  N2_33
+REMARK    4  A    between atoms: C8_7  and  C9_35
+REMARK    5  A    between atoms: C10_8  and  N4_27
+REMARK    6  A    between atoms: C13_9  and  O1_22
+REMARK    7  A    between atoms: C20_12  and  C22_14
+REMARK    8  A    between atoms: C24_15  and  C23_36
+REMARK    9  A    between atoms: C16_21  and  O1_22
+REMARK   10  A    between atoms: C9_35  and  C23_36
+REMARK   11  A    between atoms: C23_36  and  O2_37
+REMARK   12  A    between atoms: C23_36  and  C25_38
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  03P A9001      14.867  -0.176  28.326  0.00  0.00    -0.206 NA
+ATOM      2  C4  03P A9001      17.644   1.760  25.345  0.00  0.00    +0.078 A 
+ATOM      3  C5  03P A9001      17.880   0.434  25.620  0.00  0.00    +0.039 A 
+ATOM      4  N4  03P A9001      14.266   2.137  27.991  0.00  0.00    -0.193 N 
+ATOM      5  C1  03P A9001      15.062   1.015  27.741  0.00  0.00    +0.171 A 
+ATOM      6  C   03P A9001      15.699  -1.170  27.995  0.00  0.00    +0.200 A 
+ATOM      7  C3  03P A9001      16.104   1.110  26.845  0.00  0.00    +0.112 A 
+ATOM      8  C2  03P A9001      16.910   0.027  26.566  0.00  0.00    +0.103 A 
+ATOM      9  N   03P A9001      16.730  -1.171  27.144  0.00  0.00    -0.222 NA
+ATOM     10  N2  03P A9001      16.571   2.152  26.090  0.00  0.00    -0.321 N 
+ATOM     11  H   03P A9001      14.459   2.969  27.502  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   4  12
+ATOM     12  C10 03P A9001      13.211   2.133  28.901  0.00  0.00    +0.073 A 
+ATOM     13  C13 03P A9001      11.257   2.100  30.806  0.00  0.00    +0.156 A 
+ATOM     14  C15 03P A9001      11.915   2.464  28.554  0.00  0.00    +0.020 A 
+ATOM     15  C12 03P A9001      12.552   1.783  31.161  0.00  0.00    +0.093 A 
+ATOM     16  CL  03P A9001      13.056   1.351  32.757  0.00  0.00    -0.079 Cl
+ATOM     17  C11 03P A9001      13.526   1.801  30.198  0.00  0.00    +0.031 A 
+ATOM     18  C14 03P A9001      10.927   2.449  29.515  0.00  0.00    +0.040 A 
+BRANCH  13  19
+ATOM     19  O1  03P A9001      10.292   2.107  31.765  0.00  0.00    -0.453 OA
+BRANCH  19  25
+ATOM     20  C17 03P A9001       8.052   1.600  31.969  0.00  0.00    +0.037 A 
+ATOM     21  C20 03P A9001       8.546  -1.071  31.556  0.00  0.00    +0.074 A 
+ATOM     22  C21 03P A9001       9.602  -0.183  31.537  0.00  0.00    +0.041 A 
+ATOM     23  C19 03P A9001       7.258  -0.634  31.775  0.00  0.00    +0.004 A 
+ATOM     24  C18 03P A9001       7.011   0.704  31.981  0.00  0.00    +0.003 A 
+ATOM     25  C16 03P A9001       9.329   1.149  31.744  0.00  0.00    +0.145 A 
+BRANCH  21  26
+ATOM     26  C22 03P A9001       8.772  -2.517  31.332  0.00  0.00    +0.419 C 
+ATOM     27  F2  03P A9001       8.368  -2.943  30.104  0.00  0.00    -0.166 F 
+ATOM     28  F   03P A9001      10.081  -2.869  31.425  0.00  0.00    -0.166 F 
+ATOM     29  F1  03P A9001       8.111  -3.250  32.267  0.00  0.00    -0.166 F 
+ENDBRANCH  21  26
+ENDBRANCH  19  25
+ENDBRANCH  13  19
+ENDBRANCH   4  12
+BRANCH  10  30
+ATOM     30  C6  03P A9001      16.038   3.500  26.073  0.00  0.00    +0.130 C 
+BRANCH  30  31
+ATOM     31  C7  03P A9001      15.192   3.749  24.849  0.00  0.00    +0.140 C 
+BRANCH  31  32
+ATOM     32  N3  03P A9001      13.832   4.040  25.214  0.00  0.00    -0.203 N 
+ATOM     33  C8  03P A9001      13.410   5.316  25.532  0.00  0.00    +0.244 C 
+ATOM     34  O   03P A9001      14.082   6.335  25.410  0.00  0.00    -0.273 OA
+ATOM     35  H   03P A9001      13.179   3.304  25.238  0.00  0.00    +0.000 HD
+BRANCH  33  36
+ATOM     36  C9  03P A9001      12.008   5.330  26.105  0.00  0.00    +0.117 C 
+BRANCH  36  38
+ATOM     37  C24 03P A9001      10.922   7.498  25.394  0.00  0.00    +0.033 C 
+ATOM     38  C23 03P A9001      10.917   5.988  25.257  0.00  0.00    +0.135 C 
+ATOM     39  C25 03P A9001      11.153   5.629  23.806  0.00  0.00    +0.033 C 
+BRANCH  38  40
+ATOM     40  O2  03P A9001       9.620   5.523  25.603  0.00  0.00    -0.225 OA
+ATOM     41  H   03P A9001       8.969   6.220  25.425  0.00  0.00    +0.000 HD
+ENDBRANCH  38  40
+ENDBRANCH  36  38
+ENDBRANCH  33  36
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  10  30
+TORSDOF 10
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:   -10.080      1.373      1.808
+REMARK INTER + INTRA:         -17.113
+REMARK INTER:                 -15.604
+REMARK INTRA:                  -1.509
+REMARK UNBOUND:                -1.435
+REMARK  Name = natives/ERBB2_native_03P.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N3_2  and  C7_6
+REMARK    2  A    between atoms: C6_5  and  C7_6
+REMARK    3  A    between atoms: C6_5  and  N2_33
+REMARK    4  A    between atoms: C8_7  and  C9_35
+REMARK    5  A    between atoms: C10_8  and  N4_27
+REMARK    6  A    between atoms: C13_9  and  O1_22
+REMARK    7  A    between atoms: C20_12  and  C22_14
+REMARK    8  A    between atoms: C24_15  and  C23_36
+REMARK    9  A    between atoms: C16_21  and  O1_22
+REMARK   10  A    between atoms: C9_35  and  C23_36
+REMARK   11  A    between atoms: C23_36  and  O2_37
+REMARK   12  A    between atoms: C23_36  and  C25_38
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  03P A9001      15.199  -0.047  27.895  0.00  0.00    -0.206 NA
+ATOM      2  C4  03P A9001      17.835   2.231  25.031  0.00  0.00    +0.078 A 
+ATOM      3  C5  03P A9001      18.207   0.934  25.294  0.00  0.00    +0.039 A 
+ATOM      4  N4  03P A9001      14.359   2.192  27.574  0.00  0.00    -0.193 N 
+ATOM      5  C1  03P A9001      15.280   1.168  27.333  0.00  0.00    +0.171 A 
+ATOM      6  C   03P A9001      16.144  -0.939  27.576  0.00  0.00    +0.200 A 
+ATOM      7  C3  03P A9001      16.331   1.391  26.472  0.00  0.00    +0.112 A 
+ATOM      8  C2  03P A9001      17.260   0.408  26.203  0.00  0.00    +0.103 A 
+ATOM      9  N   03P A9001      17.195  -0.812  26.758  0.00  0.00    -0.222 NA
+ATOM     10  N2  03P A9001      16.704   2.491  25.746  0.00  0.00    -0.321 N 
+ATOM     11  H   03P A9001      14.475   3.048  27.103  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   4  12
+ATOM     12  C10 03P A9001      13.284   2.057  28.450  0.00  0.00    +0.073 A 
+ATOM     13  C13 03P A9001      11.287   1.811  30.293  0.00  0.00    +0.156 A 
+ATOM     14  C15 03P A9001      11.968   2.025  28.029  0.00  0.00    +0.020 A 
+ATOM     15  C12 03P A9001      12.598   1.857  30.720  0.00  0.00    +0.093 A 
+ATOM     16  CL  03P A9001      13.098   1.766  32.373  0.00  0.00    -0.079 Cl
+ATOM     17  C11 03P A9001      13.594   1.979  29.788  0.00  0.00    +0.031 A 
+ATOM     18  C14 03P A9001      10.958   1.902  28.959  0.00  0.00    +0.040 A 
+BRANCH  13  19
+ATOM     19  O1  03P A9001      10.295   1.714  31.218  0.00  0.00    -0.453 OA
+BRANCH  19  25
+ATOM     20  C17 03P A9001      10.526  -0.579  31.169  0.00  0.00    +0.037 A 
+ATOM     21  C20 03P A9001       7.982  -0.928  32.147  0.00  0.00    +0.074 A 
+ATOM     22  C21 03P A9001       8.457   0.353  31.953  0.00  0.00    +0.041 A 
+ATOM     23  C19 03P A9001       8.767  -2.023  31.861  0.00  0.00    +0.004 A 
+ATOM     24  C18 03P A9001      10.040  -1.849  31.372  0.00  0.00    +0.003 A 
+ATOM     25  C16 03P A9001       9.733   0.501  31.466  0.00  0.00    +0.145 A 
+BRANCH  21  26
+ATOM     26  C22 03P A9001       6.618  -1.156  32.678  0.00  0.00    +0.419 C 
+ATOM     27  F2  03P A9001       5.649  -0.513  31.971  0.00  0.00    -0.166 F 
+ATOM     28  F   03P A9001       6.261  -2.467  32.675  0.00  0.00    -0.166 F 
+ATOM     29  F1  03P A9001       6.539  -0.740  33.970  0.00  0.00    -0.166 F 
+ENDBRANCH  21  26
+ENDBRANCH  19  25
+ENDBRANCH  13  19
+ENDBRANCH   4  12
+BRANCH  10  30
+ATOM     30  C6  03P A9001      16.027   3.773  25.732  0.00  0.00    +0.130 C 
+BRANCH  30  31
+ATOM     31  C7  03P A9001      15.305   4.007  24.428  0.00  0.00    +0.140 C 
+BRANCH  31  32
+ATOM     32  N3  03P A9001      14.404   5.122  24.532  0.00  0.00    -0.203 N 
+ATOM     33  C8  03P A9001      13.096   4.976  24.951  0.00  0.00    +0.244 C 
+ATOM     34  O   03P A9001      12.607   3.946  25.401  0.00  0.00    -0.273 OA
+ATOM     35  H   03P A9001      14.730   6.021  24.297  0.00  0.00    +0.000 HD
+BRANCH  33  36
+ATOM     36  C9  03P A9001      12.287   6.242  24.755  0.00  0.00    +0.117 C 
+BRANCH  36  38
+ATOM     37  C24 03P A9001       9.761   6.289  24.731  0.00  0.00    +0.033 C 
+ATOM     38  C23 03P A9001      11.021   6.134  23.902  0.00  0.00    +0.135 C 
+ATOM     39  C25 03P A9001      11.052   7.224  22.853  0.00  0.00    +0.033 C 
+BRANCH  38  40
+ATOM     40  O2  03P A9001      10.943   4.891  23.219  0.00  0.00    -0.225 OA
+ATOM     41  H   03P A9001      11.790   4.708  22.784  0.00  0.00    +0.000 HD
+ENDBRANCH  38  40
+ENDBRANCH  36  38
+ENDBRANCH  33  36
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  10  30
+TORSDOF 10
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:   -10.075      2.381      3.574
+REMARK INTER + INTRA:         -17.105
+REMARK INTER:                 -15.746
+REMARK INTRA:                  -1.360
+REMARK UNBOUND:                -1.435
+REMARK  Name = natives/ERBB2_native_03P.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N3_2  and  C7_6
+REMARK    2  A    between atoms: C6_5  and  C7_6
+REMARK    3  A    between atoms: C6_5  and  N2_33
+REMARK    4  A    between atoms: C8_7  and  C9_35
+REMARK    5  A    between atoms: C10_8  and  N4_27
+REMARK    6  A    between atoms: C13_9  and  O1_22
+REMARK    7  A    between atoms: C20_12  and  C22_14
+REMARK    8  A    between atoms: C24_15  and  C23_36
+REMARK    9  A    between atoms: C16_21  and  O1_22
+REMARK   10  A    between atoms: C9_35  and  C23_36
+REMARK   11  A    between atoms: C23_36  and  O2_37
+REMARK   12  A    between atoms: C23_36  and  C25_38
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  03P A9001      14.647  -0.401  28.423  0.00  0.00    -0.206 NA
+ATOM      2  C4  03P A9001      17.692   1.332  25.583  0.00  0.00    +0.078 A 
+ATOM      3  C5  03P A9001      17.820  -0.007  25.865  0.00  0.00    +0.039 A 
+ATOM      4  N4  03P A9001      14.227   1.949  28.068  0.00  0.00    -0.193 N 
+ATOM      5  C1  03P A9001      14.953   0.773  27.852  0.00  0.00    +0.171 A 
+ATOM      6  C   03P A9001      15.421  -1.451  28.129  0.00  0.00    +0.200 A 
+ATOM      7  C3  03P A9001      16.040   0.794  27.007  0.00  0.00    +0.112 A 
+ATOM      8  C2  03P A9001      16.780  -0.344  26.763  0.00  0.00    +0.103 A 
+ATOM      9  N   03P A9001      16.489  -1.525  27.328  0.00  0.00    -0.222 NA
+ATOM     10  N2  03P A9001      16.615   1.800  26.277  0.00  0.00    -0.321 N 
+ATOM     11  H   03P A9001      14.502   2.765  27.591  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   4  12
+ATOM     12  C10 03P A9001      13.133   2.020  28.927  0.00  0.00    +0.073 A 
+ATOM     13  C13 03P A9001      11.095   2.133  30.738  0.00  0.00    +0.156 A 
+ATOM     14  C15 03P A9001      11.869   2.393  28.509  0.00  0.00    +0.020 A 
+ATOM     15  C12 03P A9001      12.357   1.775  31.163  0.00  0.00    +0.093 A 
+ATOM     16  CL  03P A9001      12.769   1.377  32.795  0.00  0.00    -0.079 Cl
+ATOM     17  C11 03P A9001      13.374   1.719  30.247  0.00  0.00    +0.031 A 
+ATOM     18  C14 03P A9001      10.839   2.451  29.422  0.00  0.00    +0.040 A 
+BRANCH  13  19
+ATOM     19  O1  03P A9001      10.089   2.213  31.650  0.00  0.00    -0.453 OA
+BRANCH  19  25
+ATOM     20  C17 03P A9001       7.919   1.576  32.100  0.00  0.00    +0.037 A 
+ATOM     21  C20 03P A9001       8.522  -1.063  31.632  0.00  0.00    +0.074 A 
+ATOM     22  C21 03P A9001       9.515  -0.114  31.497  0.00  0.00    +0.041 A 
+ATOM     23  C19 03P A9001       7.243  -0.702  31.992  0.00  0.00    +0.004 A 
+ATOM     24  C18 03P A9001       6.940   0.619  32.226  0.00  0.00    +0.003 A 
+ATOM     25  C16 03P A9001       9.187   1.200  31.734  0.00  0.00    +0.145 A 
+BRANCH  21  26
+ATOM     26  C22 03P A9001       8.808  -2.495  31.382  0.00  0.00    +0.419 C 
+ATOM     27  F2  03P A9001       8.241  -3.327  32.298  0.00  0.00    -0.166 F 
+ATOM     28  F   03P A9001       8.354  -2.922  30.174  0.00  0.00    -0.166 F 
+ATOM     29  F1  03P A9001      10.148  -2.718  31.387  0.00  0.00    -0.166 F 
+ENDBRANCH  21  26
+ENDBRANCH  19  25
+ENDBRANCH  13  19
+ENDBRANCH   4  12
+BRANCH  10  30
+ATOM     30  C6  03P A9001      16.180   3.183  26.239  0.00  0.00    +0.130 C 
+BRANCH  30  31
+ATOM     31  C7  03P A9001      15.798   3.608  24.843  0.00  0.00    +0.140 C 
+BRANCH  31  32
+ATOM     32  N3  03P A9001      16.813   4.447  24.266  0.00  0.00    -0.203 N 
+ATOM     33  C8  03P A9001      17.603   4.031  23.212  0.00  0.00    +0.244 C 
+ATOM     34  O   03P A9001      17.446   2.995  22.575  0.00  0.00    -0.273 OA
+ATOM     35  H   03P A9001      16.950   5.350  24.635  0.00  0.00    +0.000 HD
+BRANCH  33  36
+ATOM     36  C9  03P A9001      18.743   4.990  22.937  0.00  0.00    +0.117 C 
+BRANCH  36  38
+ATOM     37  C24 03P A9001      17.974   6.587  21.136  0.00  0.00    +0.033 C 
+ATOM     38  C23 03P A9001      18.924   5.460  21.492  0.00  0.00    +0.135 C 
+ATOM     39  C25 03P A9001      20.346   5.948  21.319  0.00  0.00    +0.033 C 
+BRANCH  38  40
+ATOM     40  O2  03P A9001      18.721   4.408  20.560  0.00  0.00    -0.225 OA
+ATOM     41  H   03P A9001      19.275   4.558  19.777  0.00  0.00    +0.000 HD
+ENDBRANCH  38  40
+ENDBRANCH  36  38
+ENDBRANCH  33  36
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  10  30
+TORSDOF 10
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -9.776      1.699      2.337
+REMARK INTER + INTRA:         -16.640
+REMARK INTER:                 -15.194
+REMARK INTRA:                  -1.447
+REMARK UNBOUND:                -1.435
+REMARK  Name = natives/ERBB2_native_03P.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N3_2  and  C7_6
+REMARK    2  A    between atoms: C6_5  and  C7_6
+REMARK    3  A    between atoms: C6_5  and  N2_33
+REMARK    4  A    between atoms: C8_7  and  C9_35
+REMARK    5  A    between atoms: C10_8  and  N4_27
+REMARK    6  A    between atoms: C13_9  and  O1_22
+REMARK    7  A    between atoms: C20_12  and  C22_14
+REMARK    8  A    between atoms: C24_15  and  C23_36
+REMARK    9  A    between atoms: C16_21  and  O1_22
+REMARK   10  A    between atoms: C9_35  and  C23_36
+REMARK   11  A    between atoms: C23_36  and  O2_37
+REMARK   12  A    between atoms: C23_36  and  C25_38
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  03P A9001      16.209   1.503  27.050  0.00  0.00    -0.206 NA
+ATOM      2  C4  03P A9001      16.423   4.068  23.346  0.00  0.00    +0.078 A 
+ATOM      3  C5  03P A9001      17.480   3.214  23.553  0.00  0.00    +0.039 A 
+ATOM      4  N4  03P A9001      14.256   2.910  26.884  0.00  0.00    -0.193 N 
+ATOM      5  C1  03P A9001      15.489   2.442  26.419  0.00  0.00    +0.171 A 
+ATOM      6  C   03P A9001      17.372   1.140  26.496  0.00  0.00    +0.200 A 
+ATOM      7  C3  03P A9001      16.008   2.949  25.250  0.00  0.00    +0.112 A 
+ATOM      8  C2  03P A9001      17.218   2.512  24.753  0.00  0.00    +0.103 A 
+ATOM      9  N   03P A9001      17.953   1.576  25.373  0.00  0.00    -0.222 NA
+ATOM     10  N2  03P A9001      15.545   3.896  24.375  0.00  0.00    -0.321 N 
+ATOM     11  H   03P A9001      13.777   3.583  26.349  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   4  12
+ATOM     12  C10 03P A9001      13.673   2.469  28.070  0.00  0.00    +0.073 A 
+ATOM     13  C13 03P A9001      12.537   1.449  30.332  0.00  0.00    +0.156 A 
+ATOM     14  C15 03P A9001      13.491   3.286  29.170  0.00  0.00    +0.020 A 
+ATOM     15  C12 03P A9001      12.730   0.626  29.242  0.00  0.00    +0.093 A 
+ATOM     16  CL  03P A9001      12.297  -1.047  29.186  0.00  0.00    -0.079 Cl
+ATOM     17  C11 03P A9001      13.299   1.146  28.111  0.00  0.00    +0.031 A 
+ATOM     18  C14 03P A9001      12.919   2.772  30.313  0.00  0.00    +0.040 A 
+BRANCH  13  19
+ATOM     19  O1  03P A9001      11.994   0.928  31.465  0.00  0.00    -0.453 OA
+BRANCH  19  25
+ATOM     20  C17 03P A9001      10.129   2.178  31.991  0.00  0.00    +0.037 A 
+ATOM     21  C20 03P A9001       8.491  -0.007  31.684  0.00  0.00    +0.074 A 
+ATOM     22  C21 03P A9001       9.848  -0.150  31.472  0.00  0.00    +0.041 A 
+ATOM     23  C19 03P A9001       7.956   1.211  32.041  0.00  0.00    +0.004 A 
+ATOM     24  C18 03P A9001       8.775   2.305  32.195  0.00  0.00    +0.003 A 
+ATOM     25  C16 03P A9001      10.645   0.958  31.629  0.00  0.00    +0.145 A 
+BRANCH  21  26
+ATOM     26  C22 03P A9001       7.576  -1.160  31.522  0.00  0.00    +0.419 C 
+ATOM     27  F2  03P A9001       7.470  -1.589  30.234  0.00  0.00    -0.166 F 
+ATOM     28  F   03P A9001       7.966  -2.249  32.235  0.00  0.00    -0.166 F 
+ATOM     29  F1  03P A9001       6.331  -0.841  31.961  0.00  0.00    -0.166 F 
+ENDBRANCH  21  26
+ENDBRANCH  19  25
+ENDBRANCH  13  19
+ENDBRANCH   4  12
+BRANCH  10  30
+ATOM     30  C6  03P A9001      14.310   4.644  24.503  0.00  0.00    +0.130 C 
+BRANCH  30  31
+ATOM     31  C7  03P A9001      14.504   5.906  25.306  0.00  0.00    +0.140 C 
+BRANCH  31  32
+ATOM     32  N3  03P A9001      13.329   6.733  25.258  0.00  0.00    -0.203 N 
+ATOM     33  C8  03P A9001      12.166   6.399  25.924  0.00  0.00    +0.244 C 
+ATOM     34  O   03P A9001      12.044   5.472  26.717  0.00  0.00    -0.273 OA
+ATOM     35  H   03P A9001      13.353   7.565  24.733  0.00  0.00    +0.000 HD
+BRANCH  33  36
+ATOM     36  C9  03P A9001      11.006   7.293  25.535  0.00  0.00    +0.117 C 
+BRANCH  36  38
+ATOM     37  C24 03P A9001       8.512   7.341  25.132  0.00  0.00    +0.033 C 
+ATOM     38  C23 03P A9001       9.816   6.627  24.840  0.00  0.00    +0.135 C 
+ATOM     39  C25 03P A9001      10.059   6.645  23.347  0.00  0.00    +0.033 C 
+BRANCH  38  40
+ATOM     40  O2  03P A9001       9.665   5.269  25.227  0.00  0.00    -0.225 OA
+ATOM     41  H   03P A9001       9.032   4.832  24.635  0.00  0.00    +0.000 HD
+ENDBRANCH  38  40
+ENDBRANCH  36  38
+ENDBRANCH  33  36
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  10  30
+TORSDOF 10
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -9.759      2.715      3.240
+REMARK INTER + INTRA:         -16.615
+REMARK INTER:                 -15.137
+REMARK INTRA:                  -1.478
+REMARK UNBOUND:                -1.435
+REMARK  Name = natives/ERBB2_native_03P.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N3_2  and  C7_6
+REMARK    2  A    between atoms: C6_5  and  C7_6
+REMARK    3  A    between atoms: C6_5  and  N2_33
+REMARK    4  A    between atoms: C8_7  and  C9_35
+REMARK    5  A    between atoms: C10_8  and  N4_27
+REMARK    6  A    between atoms: C13_9  and  O1_22
+REMARK    7  A    between atoms: C20_12  and  C22_14
+REMARK    8  A    between atoms: C24_15  and  C23_36
+REMARK    9  A    between atoms: C16_21  and  O1_22
+REMARK   10  A    between atoms: C9_35  and  C23_36
+REMARK   11  A    between atoms: C23_36  and  O2_37
+REMARK   12  A    between atoms: C23_36  and  C25_38
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  03P A9001      15.014   0.773  27.857  0.00  0.00    -0.206 NA
+ATOM      2  C4  03P A9001      16.501   3.915  24.983  0.00  0.00    +0.078 A 
+ATOM      3  C5  03P A9001      17.254   2.769  25.069  0.00  0.00    +0.039 A 
+ATOM      4  N4  03P A9001      13.542   2.685  27.862  0.00  0.00    -0.193 N 
+ATOM      5  C1  03P A9001      14.675   1.995  27.420  0.00  0.00    +0.171 A 
+ATOM      6  C   03P A9001      16.122   0.221  27.349  0.00  0.00    +0.200 A 
+ATOM      7  C3  03P A9001      15.497   2.575  26.480  0.00  0.00    +0.112 A 
+ATOM      8  C2  03P A9001      16.622   1.927  26.014  0.00  0.00    +0.103 A 
+ATOM      9  N   03P A9001      16.977   0.706  26.442  0.00  0.00    -0.222 NA
+ATOM     10  N2  03P A9001      15.447   3.783  25.837  0.00  0.00    -0.321 N 
+ATOM     11  H   03P A9001      13.348   3.569  27.473  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   4  12
+ATOM     12  C10 03P A9001      12.674   2.182  28.827  0.00  0.00    +0.073 A 
+ATOM     13  C13 03P A9001      11.090   1.229  30.835  0.00  0.00    +0.156 A 
+ATOM     14  C15 03P A9001      11.361   1.843  28.558  0.00  0.00    +0.020 A 
+ATOM     15  C12 03P A9001      12.395   1.579  31.112  0.00  0.00    +0.093 A 
+ATOM     16  CL  03P A9001      13.135   1.458  32.671  0.00  0.00    -0.079 Cl
+ATOM     17  C11 03P A9001      13.183   2.055  30.099  0.00  0.00    +0.031 A 
+ATOM     18  C14 03P A9001      10.559   1.363  29.571  0.00  0.00    +0.040 A 
+BRANCH  13  19
+ATOM     19  O1  03P A9001      10.298   0.779  31.845  0.00  0.00    -0.453 OA
+BRANCH  19  25
+ATOM     20  C17 03P A9001       8.028   0.463  32.101  0.00  0.00    +0.037 A 
+ATOM     21  C20 03P A9001       7.601   3.170  32.298  0.00  0.00    +0.074 A 
+ATOM     22  C21 03P A9001       8.889   2.704  32.127  0.00  0.00    +0.041 A 
+ATOM     23  C19 03P A9001       6.538   2.297  32.374  0.00  0.00    +0.004 A 
+ATOM     24  C18 03P A9001       6.751   0.942  32.276  0.00  0.00    +0.003 A 
+ATOM     25  C16 03P A9001       9.077   1.346  32.034  0.00  0.00    +0.145 A 
+BRANCH  21  26
+ATOM     26  C22 03P A9001       7.333   4.622  32.415  0.00  0.00    +0.419 C 
+ATOM     27  F2  03P A9001       6.208   4.908  33.125  0.00  0.00    -0.166 F 
+ATOM     28  F   03P A9001       8.335   5.297  33.036  0.00  0.00    -0.166 F 
+ATOM     29  F1  03P A9001       7.202   5.179  31.182  0.00  0.00    -0.166 F 
+ENDBRANCH  21  26
+ENDBRANCH  19  25
+ENDBRANCH  13  19
+ENDBRANCH   4  12
+BRANCH  10  30
+ATOM     30  C6  03P A9001      14.440   4.809  26.028  0.00  0.00    +0.130 C 
+BRANCH  30  31
+ATOM     31  C7  03P A9001      13.449   4.834  24.892  0.00  0.00    +0.140 C 
+BRANCH  31  32
+ATOM     32  N3  03P A9001      12.334   5.688  25.200  0.00  0.00    -0.203 N 
+ATOM     33  C8  03P A9001      12.146   6.909  24.580  0.00  0.00    +0.244 C 
+ATOM     34  O   03P A9001      12.800   7.329  23.631  0.00  0.00    -0.273 OA
+ATOM     35  H   03P A9001      11.682   5.394  25.876  0.00  0.00    +0.000 HD
+BRANCH  33  36
+ATOM     36  C9  03P A9001      11.047   7.720  25.234  0.00  0.00    +0.117 C 
+BRANCH  36  38
+ATOM     37  C24 03P A9001       8.593   8.192  25.609  0.00  0.00    +0.033 C 
+ATOM     38  C23 03P A9001       9.614   7.210  25.070  0.00  0.00    +0.135 C 
+ATOM     39  C25 03P A9001       9.348   6.989  23.597  0.00  0.00    +0.033 C 
+BRANCH  38  40
+ATOM     40  O2  03P A9001       9.412   5.967  25.727  0.00  0.00    -0.225 OA
+ATOM     41  H   03P A9001       8.475   5.874  25.962  0.00  0.00    +0.000 HD
+ENDBRANCH  38  40
+ENDBRANCH  36  38
+ENDBRANCH  33  36
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  10  30
+TORSDOF 10
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -9.502      5.000      9.531
+REMARK INTER + INTRA:         -16.214
+REMARK INTER:                 -15.001
+REMARK INTRA:                  -1.213
+REMARK UNBOUND:                -1.435
+REMARK  Name = natives/ERBB2_native_03P.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N3_2  and  C7_6
+REMARK    2  A    between atoms: C6_5  and  C7_6
+REMARK    3  A    between atoms: C6_5  and  N2_33
+REMARK    4  A    between atoms: C8_7  and  C9_35
+REMARK    5  A    between atoms: C10_8  and  N4_27
+REMARK    6  A    between atoms: C13_9  and  O1_22
+REMARK    7  A    between atoms: C20_12  and  C22_14
+REMARK    8  A    between atoms: C24_15  and  C23_36
+REMARK    9  A    between atoms: C16_21  and  O1_22
+REMARK   10  A    between atoms: C9_35  and  C23_36
+REMARK   11  A    between atoms: C23_36  and  O2_37
+REMARK   12  A    between atoms: C23_36  and  C25_38
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  03P A9001      13.391   2.642  29.965  0.00  0.00    -0.206 NA
+ATOM      2  C4  03P A9001       9.929   1.038  32.369  0.00  0.00    +0.078 A 
+ATOM      3  C5  03P A9001      11.137   1.110  33.021  0.00  0.00    +0.039 A 
+ATOM      4  N4  03P A9001      11.380   2.613  28.631  0.00  0.00    -0.193 N 
+ATOM      5  C1  03P A9001      12.084   2.383  29.818  0.00  0.00    +0.171 A 
+ATOM      6  C   03P A9001      13.943   2.380  31.155  0.00  0.00    +0.200 A 
+ATOM      7  C3  03P A9001      11.420   1.870  30.910  0.00  0.00    +0.112 A 
+ATOM      8  C2  03P A9001      12.075   1.632  32.100  0.00  0.00    +0.103 A 
+ATOM      9  N   03P A9001      13.383   1.884  32.264  0.00  0.00    -0.222 NA
+ATOM     10  N2  03P A9001      10.116   1.500  31.100  0.00  0.00    -0.321 N 
+ATOM     11  H   03P A9001      10.415   2.419  28.612  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   4  12
+ATOM     12  C10 03P A9001      11.981   3.104  27.474  0.00  0.00    +0.073 A 
+ATOM     13  C13 03P A9001      13.119   4.220  25.260  0.00  0.00    +0.156 A 
+ATOM     14  C15 03P A9001      12.698   2.307  26.601  0.00  0.00    +0.020 A 
+ATOM     15  C12 03P A9001      12.418   5.022  26.136  0.00  0.00    +0.093 A 
+ATOM     16  CL  03P A9001      12.190   6.725  25.942  0.00  0.00    -0.079 Cl
+ATOM     17  C11 03P A9001      11.849   4.453  27.244  0.00  0.00    +0.031 A 
+ATOM     18  C14 03P A9001      13.274   2.870  25.483  0.00  0.00    +0.040 A 
+BRANCH  13  19
+ATOM     19  O1  03P A9001      13.707   4.787  24.172  0.00  0.00    -0.453 OA
+BRANCH  19  25
+ATOM     20  C17 03P A9001      15.300   6.409  24.553  0.00  0.00    +0.037 A 
+ATOM     21  C20 03P A9001      17.332   4.645  23.999  0.00  0.00    +0.074 A 
+ATOM     22  C21 03P A9001      16.026   4.205  23.937  0.00  0.00    +0.041 A 
+ATOM     23  C19 03P A9001      17.624   5.948  24.337  0.00  0.00    +0.004 A 
+ATOM     24  C18 03P A9001      16.607   6.831  24.615  0.00  0.00    +0.003 A 
+ATOM     25  C16 03P A9001      15.027   5.106  24.221  0.00  0.00    +0.145 A 
+BRANCH  21  26
+ATOM     26  C22 03P A9001      18.454   3.721  23.713  0.00  0.00    +0.419 C 
+ATOM     27  F2  03P A9001      18.542   2.688  24.596  0.00  0.00    -0.166 F 
+ATOM     28  F   03P A9001      18.365   3.144  22.487  0.00  0.00    -0.166 F 
+ATOM     29  F1  03P A9001      19.636   4.392  23.736  0.00  0.00    -0.166 F 
+ENDBRANCH  21  26
+ENDBRANCH  19  25
+ENDBRANCH  13  19
+ENDBRANCH   4  12
+BRANCH  10  30
+ATOM     30  C6  03P A9001       9.059   1.558  30.108  0.00  0.00    +0.130 C 
+BRANCH  30  31
+ATOM     31  C7  03P A9001       8.318   2.870  30.161  0.00  0.00    +0.140 C 
+BRANCH  31  32
+ATOM     32  N3  03P A9001       7.742   3.083  31.461  0.00  0.00    -0.203 N 
+ATOM     33  C8  03P A9001       6.751   4.018  31.685  0.00  0.00    +0.244 C 
+ATOM     34  O   03P A9001       6.166   4.653  30.814  0.00  0.00    -0.273 OA
+ATOM     35  H   03P A9001       8.066   2.544  32.219  0.00  0.00    +0.000 HD
+BRANCH  33  36
+ATOM     36  C9  03P A9001       6.476   4.220  33.161  0.00  0.00    +0.117 C 
+BRANCH  36  38
+ATOM     37  C24 03P A9001       4.879   2.283  33.455  0.00  0.00    +0.033 C 
+ATOM     38  C23 03P A9001       5.111   3.764  33.683  0.00  0.00    +0.135 C 
+ATOM     39  C25 03P A9001       5.047   4.044  35.169  0.00  0.00    +0.033 C 
+BRANCH  38  40
+ATOM     40  O2  03P A9001       4.043   4.472  33.072  0.00  0.00    -0.225 OA
+ATOM     41  H   03P A9001       3.589   5.012  33.739  0.00  0.00    +0.000 HD
+ENDBRANCH  38  40
+ENDBRANCH  36  38
+ENDBRANCH  33  36
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  10  30
+TORSDOF 10
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -9.436      2.438      5.140
+REMARK INTER + INTRA:         -16.112
+REMARK INTER:                 -14.653
+REMARK INTRA:                  -1.459
+REMARK UNBOUND:                -1.435
+REMARK  Name = natives/ERBB2_native_03P.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N3_2  and  C7_6
+REMARK    2  A    between atoms: C6_5  and  C7_6
+REMARK    3  A    between atoms: C6_5  and  N2_33
+REMARK    4  A    between atoms: C8_7  and  C9_35
+REMARK    5  A    between atoms: C10_8  and  N4_27
+REMARK    6  A    between atoms: C13_9  and  O1_22
+REMARK    7  A    between atoms: C20_12  and  C22_14
+REMARK    8  A    between atoms: C24_15  and  C23_36
+REMARK    9  A    between atoms: C16_21  and  O1_22
+REMARK   10  A    between atoms: C9_35  and  C23_36
+REMARK   11  A    between atoms: C23_36  and  O2_37
+REMARK   12  A    between atoms: C23_36  and  C25_38
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  03P A9001      10.949   4.886  26.019  0.00  0.00    -0.206 NA
+ATOM      2  C4  03P A9001      13.195   5.446  22.148  0.00  0.00    +0.078 A 
+ATOM      3  C5  03P A9001      12.021   6.150  22.274  0.00  0.00    +0.039 A 
+ATOM      4  N4  03P A9001      12.972   3.569  26.019  0.00  0.00    -0.193 N 
+ATOM      5  C1  03P A9001      12.074   4.461  25.424  0.00  0.00    +0.171 A 
+ATOM      6  C   03P A9001      10.179   5.744  25.342  0.00  0.00    +0.200 A 
+ATOM      7  C3  03P A9001      12.340   4.950  24.165  0.00  0.00    +0.112 A 
+ATOM      8  C2  03P A9001      11.483   5.836  23.544  0.00  0.00    +0.103 A 
+ATOM      9  N   03P A9001      10.353   6.268  24.124  0.00  0.00    -0.222 NA
+ATOM     10  N2  03P A9001      13.373   4.730  23.294  0.00  0.00    -0.321 N 
+ATOM     11  H   03P A9001      13.788   3.326  25.526  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   4  12
+ATOM     12  C10 03P A9001      12.765   3.008  27.277  0.00  0.00    +0.073 A 
+ATOM     13  C13 03P A9001      12.407   1.761  29.677  0.00  0.00    +0.156 A 
+ATOM     14  C15 03P A9001      12.493   3.762  28.403  0.00  0.00    +0.020 A 
+ATOM     15  C12 03P A9001      12.692   1.005  28.560  0.00  0.00    +0.093 A 
+ATOM     16  CL  03P A9001      12.845  -0.717  28.550  0.00  0.00    -0.079 Cl
+ATOM     17  C11 03P A9001      12.869   1.639  27.359  0.00  0.00    +0.031 A 
+ATOM     18  C14 03P A9001      12.313   3.134  29.616  0.00  0.00    +0.040 A 
+BRANCH  13  19
+ATOM     19  O1  03P A9001      12.255   1.136  30.876  0.00  0.00    -0.453 OA
+BRANCH  19  25
+ATOM     20  C17 03P A9001      10.266   1.803  31.834  0.00  0.00    +0.037 A 
+ATOM     21  C20 03P A9001       9.249  -0.743  31.664  0.00  0.00    +0.074 A 
+ATOM     22  C21 03P A9001      10.523  -0.498  31.195  0.00  0.00    +0.041 A 
+ATOM     23  C19 03P A9001       8.488   0.268  32.208  0.00  0.00    +0.004 A 
+ATOM     24  C18 03P A9001       8.997   1.543  32.293  0.00  0.00    +0.003 A 
+ATOM     25  C16 03P A9001      11.008   0.785  31.289  0.00  0.00    +0.145 A 
+BRANCH  21  26
+ATOM     26  C22 03P A9001       8.664  -2.102  31.584  0.00  0.00    +0.419 C 
+ATOM     27  F2  03P A9001       8.399  -2.502  30.310  0.00  0.00    -0.166 F 
+ATOM     28  F   03P A9001       9.477  -3.059  32.103  0.00  0.00    -0.166 F 
+ATOM     29  F1  03P A9001       7.504  -2.160  32.291  0.00  0.00    -0.166 F 
+ENDBRANCH  21  26
+ENDBRANCH  19  25
+ENDBRANCH  13  19
+ENDBRANCH   4  12
+BRANCH  10  30
+ATOM     30  C6  03P A9001      14.504   3.850  23.518  0.00  0.00    +0.130 C 
+BRANCH  30  31
+ATOM     31  C7  03P A9001      15.730   4.617  23.946  0.00  0.00    +0.140 C 
+BRANCH  31  32
+ATOM     32  N3  03P A9001      16.577   3.808  24.780  0.00  0.00    -0.203 N 
+ATOM     33  C8  03P A9001      17.371   2.800  24.268  0.00  0.00    +0.244 C 
+ATOM     34  O   03P A9001      17.549   2.575  23.076  0.00  0.00    -0.273 OA
+ATOM     35  H   03P A9001      16.593   3.979  25.749  0.00  0.00    +0.000 HD
+BRANCH  33  36
+ATOM     36  C9  03P A9001      17.986   1.946  25.358  0.00  0.00    +0.117 C 
+BRANCH  36  38
+ATOM     37  C24 03P A9001      17.233  -0.280  26.287  0.00  0.00    +0.033 C 
+ATOM     38  C23 03P A9001      17.022   1.221  26.301  0.00  0.00    +0.135 C 
+ATOM     39  C25 03P A9001      17.249   1.734  27.706  0.00  0.00    +0.033 C 
+BRANCH  38  40
+ATOM     40  O2  03P A9001      15.664   1.474  25.972  0.00  0.00    -0.225 OA
+ATOM     41  H   03P A9001      15.595   1.698  25.030  0.00  0.00    +0.000 HD
+ENDBRANCH  38  40
+ENDBRANCH  36  38
+ENDBRANCH  33  36
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  10  30
+TORSDOF 10
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -9.422      2.794      3.935
+REMARK INTER + INTRA:         -16.091
+REMARK INTER:                 -14.997
+REMARK INTRA:                  -1.093
+REMARK UNBOUND:                -1.435
+REMARK  Name = natives/ERBB2_native_03P.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N3_2  and  C7_6
+REMARK    2  A    between atoms: C6_5  and  C7_6
+REMARK    3  A    between atoms: C6_5  and  N2_33
+REMARK    4  A    between atoms: C8_7  and  C9_35
+REMARK    5  A    between atoms: C10_8  and  N4_27
+REMARK    6  A    between atoms: C13_9  and  O1_22
+REMARK    7  A    between atoms: C20_12  and  C22_14
+REMARK    8  A    between atoms: C24_15  and  C23_36
+REMARK    9  A    between atoms: C16_21  and  O1_22
+REMARK   10  A    between atoms: C9_35  and  C23_36
+REMARK   11  A    between atoms: C23_36  and  O2_37
+REMARK   12  A    between atoms: C23_36  and  C25_38
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  03P A9001      16.303   2.557  25.188  0.00  0.00    -0.206 NA
+ATOM      2  C4  03P A9001      18.172   6.535  24.179  0.00  0.00    +0.078 A 
+ATOM      3  C5  03P A9001      18.802   5.424  23.671  0.00  0.00    +0.039 A 
+ATOM      4  N4  03P A9001      15.034   4.359  26.173  0.00  0.00    -0.193 N 
+ATOM      5  C1  03P A9001      16.101   3.863  25.416  0.00  0.00    +0.171 A 
+ATOM      6  C   03P A9001      17.360   2.216  24.443  0.00  0.00    +0.200 A 
+ATOM      7  C3  03P A9001      17.001   4.742  24.857  0.00  0.00    +0.112 A 
+ATOM      8  C2  03P A9001      18.064   4.296  24.100  0.00  0.00    +0.103 A 
+ATOM      9  N   03P A9001      18.281   2.993  23.865  0.00  0.00    -0.222 NA
+ATOM     10  N2  03P A9001      17.090   6.108  24.890  0.00  0.00    -0.321 N 
+ATOM     11  H   03P A9001      14.942   5.334  26.272  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   4  12
+ATOM     12  C10 03P A9001      14.096   3.537  26.793  0.00  0.00    +0.073 A 
+ATOM     13  C13 03P A9001      12.384   1.827  28.055  0.00  0.00    +0.156 A 
+ATOM     14  C15 03P A9001      12.766   3.886  26.937  0.00  0.00    +0.020 A 
+ATOM     15  C12 03P A9001      13.713   1.481  27.928  0.00  0.00    +0.093 A 
+ATOM     16  CL  03P A9001      14.406   0.010  28.516  0.00  0.00    -0.079 Cl
+ATOM     17  C11 03P A9001      14.565   2.344  27.292  0.00  0.00    +0.031 A 
+ATOM     18  C14 03P A9001      11.901   3.024  27.574  0.00  0.00    +0.040 A 
+BRANCH  13  19
+ATOM     19  O1  03P A9001      11.541   0.983  28.708  0.00  0.00    -0.453 OA
+BRANCH  19  25
+ATOM     20  C17 03P A9001      11.900   1.120  30.982  0.00  0.00    +0.037 A 
+ATOM     21  C20 03P A9001       9.397   2.177  31.385  0.00  0.00    +0.074 A 
+ATOM     22  C21 03P A9001       9.795   1.867  30.101  0.00  0.00    +0.041 A 
+ATOM     23  C19 03P A9001      10.237   1.967  32.456  0.00  0.00    +0.004 A 
+ATOM     24  C18 03P A9001      11.490   1.438  32.255  0.00  0.00    +0.003 A 
+ATOM     25  C16 03P A9001      11.053   1.342  29.925  0.00  0.00    +0.145 A 
+BRANCH  21  26
+ATOM     26  C22 03P A9001       8.057   2.754  31.641  0.00  0.00    +0.419 C 
+ATOM     27  F2  03P A9001       8.064   3.742  32.578  0.00  0.00    -0.166 F 
+ATOM     28  F   03P A9001       7.500   3.310  30.533  0.00  0.00    -0.166 F 
+ATOM     29  F1  03P A9001       7.197   1.788  32.058  0.00  0.00    -0.166 F 
+ENDBRANCH  21  26
+ENDBRANCH  19  25
+ENDBRANCH  13  19
+ENDBRANCH   4  12
+BRANCH  10  30
+ATOM     30  C6  03P A9001      16.189   7.005  25.589  0.00  0.00    +0.130 C 
+BRANCH  30  31
+ATOM     31  C7  03P A9001      15.118   7.542  24.673  0.00  0.00    +0.140 C 
+BRANCH  31  32
+ATOM     32  N3  03P A9001      13.813   7.124  25.107  0.00  0.00    -0.203 N 
+ATOM     33  C8  03P A9001      12.655   7.576  24.504  0.00  0.00    +0.244 C 
+ATOM     34  O   03P A9001      12.606   8.247  23.479  0.00  0.00    -0.273 OA
+ATOM     35  H   03P A9001      13.741   6.494  25.860  0.00  0.00    +0.000 HD
+BRANCH  33  36
+ATOM     36  C9  03P A9001      11.415   7.183  25.280  0.00  0.00    +0.117 C 
+BRANCH  36  38
+ATOM     37  C24 03P A9001       9.477   6.850  23.691  0.00  0.00    +0.033 C 
+ATOM     38  C23 03P A9001      10.470   6.176  24.618  0.00  0.00    +0.135 C 
+ATOM     39  C25 03P A9001      11.297   5.196  23.816  0.00  0.00    +0.033 C 
+BRANCH  38  40
+ATOM     40  O2  03P A9001       9.734   5.427  25.574  0.00  0.00    -0.225 OA
+ATOM     41  H   03P A9001       8.927   5.910  25.812  0.00  0.00    +0.000 HD
+ENDBRANCH  38  40
+ENDBRANCH  36  38
+ENDBRANCH  33  36
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  10  30
+TORSDOF 10
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -9.290      3.548      6.582
+REMARK INTER + INTRA:         -15.884
+REMARK INTER:                 -13.676
+REMARK INTRA:                  -2.209
+REMARK UNBOUND:                -1.435
+REMARK  Name = natives/ERBB2_native_03P.pdb
+REMARK  12 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N3_2  and  C7_6
+REMARK    2  A    between atoms: C6_5  and  C7_6
+REMARK    3  A    between atoms: C6_5  and  N2_33
+REMARK    4  A    between atoms: C8_7  and  C9_35
+REMARK    5  A    between atoms: C10_8  and  N4_27
+REMARK    6  A    between atoms: C13_9  and  O1_22
+REMARK    7  A    between atoms: C20_12  and  C22_14
+REMARK    8  A    between atoms: C24_15  and  C23_36
+REMARK    9  A    between atoms: C16_21  and  O1_22
+REMARK   10  A    between atoms: C9_35  and  C23_36
+REMARK   11  A    between atoms: C23_36  and  O2_37
+REMARK   12  A    between atoms: C23_36  and  C25_38
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  03P A9001      13.346   6.534  25.472  0.00  0.00    -0.206 NA
+ATOM      2  C4  03P A9001      14.229   8.121  21.344  0.00  0.00    +0.078 A 
+ATOM      3  C5  03P A9001      13.761   9.035  22.257  0.00  0.00    +0.039 A 
+ATOM      4  N4  03P A9001      14.160   4.766  24.046  0.00  0.00    -0.193 N 
+ATOM      5  C1  03P A9001      13.794   6.094  24.287  0.00  0.00    +0.171 A 
+ATOM      6  C   03P A9001      13.033   7.831  25.571  0.00  0.00    +0.200 A 
+ATOM      7  C3  03P A9001      13.896   7.020  23.274  0.00  0.00    +0.112 A 
+ATOM      8  C2  03P A9001      13.550   8.340  23.470  0.00  0.00    +0.103 A 
+ATOM      9  N   03P A9001      13.097   8.796  24.649  0.00  0.00    -0.222 NA
+ATOM     10  N2  03P A9001      14.306   6.913  21.972  0.00  0.00    -0.321 N 
+ATOM     11  H   03P A9001      14.504   4.529  23.155  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   4  12
+ATOM     12  C10 03P A9001      14.062   3.764  25.008  0.00  0.00    +0.073 A 
+ATOM     13  C13 03P A9001      14.030   1.829  26.931  0.00  0.00    +0.156 A 
+ATOM     14  C15 03P A9001      12.867   3.157  25.346  0.00  0.00    +0.020 A 
+ATOM     15  C12 03P A9001      15.223   2.440  26.609  0.00  0.00    +0.093 A 
+ATOM     16  CL  03P A9001      16.746   2.072  27.340  0.00  0.00    -0.079 Cl
+ATOM     17  C11 03P A9001      15.230   3.409  25.641  0.00  0.00    +0.031 A 
+ATOM     18  C14 03P A9001      12.849   2.181  26.317  0.00  0.00    +0.040 A 
+BRANCH  13  19
+ATOM     19  O1  03P A9001      14.016   0.883  27.910  0.00  0.00    -0.453 OA
+BRANCH  19  25
+ATOM     20  C17 03P A9001      14.104   2.085  29.875  0.00  0.00    +0.037 A 
+ATOM     21  C20 03P A9001      11.774   0.934  30.766  0.00  0.00    +0.074 A 
+ATOM     22  C21 03P A9001      12.266   0.580  29.527  0.00  0.00    +0.041 A 
+ATOM     23  C19 03P A9001      12.432   1.854  31.552  0.00  0.00    +0.004 A 
+ATOM     24  C18 03P A9001      13.598   2.431  31.106  0.00  0.00    +0.003 A 
+ATOM     25  C16 03P A9001      13.432   1.171  29.103  0.00  0.00    +0.145 A 
+BRANCH  21  26
+ATOM     26  C22 03P A9001      10.517   0.340  31.278  0.00  0.00    +0.419 C 
+ATOM     27  F2  03P A9001      10.148   0.821  32.497  0.00  0.00    -0.166 F 
+ATOM     28  F   03P A9001       9.454   0.566  30.462  0.00  0.00    -0.166 F 
+ATOM     29  F1  03P A9001      10.640  -1.010  31.381  0.00  0.00    -0.166 F 
+ENDBRANCH  21  26
+ENDBRANCH  19  25
+ENDBRANCH  13  19
+ENDBRANCH   4  12
+BRANCH  10  30
+ATOM     30  C6  03P A9001      14.748   5.698  21.314  0.00  0.00    +0.130 C 
+BRANCH  30  31
+ATOM     31  C7  03P A9001      15.840   5.974  20.311  0.00  0.00    +0.140 C 
+BRANCH  31  32
+ATOM     32  N3  03P A9001      17.134   5.935  20.936  0.00  0.00    -0.203 N 
+ATOM     33  C8  03P A9001      17.886   4.778  21.003  0.00  0.00    +0.244 C 
+ATOM     34  O   03P A9001      17.616   3.724  20.438  0.00  0.00    -0.273 OA
+ATOM     35  H   03P A9001      17.497   6.761  21.329  0.00  0.00    +0.000 HD
+BRANCH  33  36
+ATOM     36  C9  03P A9001      19.093   4.932  21.906  0.00  0.00    +0.117 C 
+BRANCH  36  38
+ATOM     37  C24 03P A9001      18.693   3.615  24.025  0.00  0.00    +0.033 C 
+ATOM     38  C23 03P A9001      18.832   4.995  23.413  0.00  0.00    +0.135 C 
+ATOM     39  C25 03P A9001      19.992   5.707  24.073  0.00  0.00    +0.033 C 
+BRANCH  38  40
+ATOM     40  O2  03P A9001      17.655   5.728  23.719  0.00  0.00    -0.225 OA
+ATOM     41  H   03P A9001      17.424   6.297  22.968  0.00  0.00    +0.000 HD
+ENDBRANCH  38  40
+ENDBRANCH  36  38
+ENDBRANCH  33  36
+ENDBRANCH  31  32
+ENDBRANCH  30  31
+ENDBRANCH  10  30
+TORSDOF 10
+ENDMDL

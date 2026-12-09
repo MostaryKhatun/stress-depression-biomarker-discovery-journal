@@ -1,0 +1,531 @@
+MODEL 1
+REMARK VINA RESULT:   -10.809      0.000      0.000
+REMARK INTER + INTRA:         -14.510
+REMARK INTER:                 -13.337
+REMARK INTRA:                  -1.173
+REMARK UNBOUND:                -1.173
+REMARK  Name = natives/IGF1R_native_LGV.pdb
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C8_8  and  C15_15
+REMARK    2  A    between atoms: C10_10  and  C18_18
+REMARK    3  A    between atoms: C14_14  and  C19_19
+REMARK    4  A    between atoms: C19_19  and  N27_27
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  LGV A   1     -17.499   9.518  11.307  0.00  0.00    +0.022 A 
+ATOM      2  C3  LGV A   1     -18.006   8.400  12.023  0.00  0.00    +0.025 A 
+ATOM      3  C5  LGV A   1     -18.236   2.916  12.436  0.00  0.00    +0.108 C 
+ATOM      4  C7  LGV A   1     -16.709   9.035  10.281  0.00  0.00    +0.098 A 
+ATOM      5  C9  LGV A   1     -17.508   7.272  11.412  0.00  0.00    +0.126 A 
+ATOM      6  C10 LGV A   1     -18.685   1.873  13.230  0.00  0.00    +0.065 C 
+ATOM      7  C11 LGV A   1     -18.646   4.106  13.108  0.00  0.00    +0.158 C 
+ATOM      8  C13 LGV A   1     -17.661   5.861  11.673  0.00  0.00    +0.223 C 
+ATOM      9  C14 LGV A   1     -16.252   5.566   9.813  0.00  0.00    +0.221 C 
+ATOM     10  N21 LGV A   1     -19.298   3.787  14.238  0.00  0.00    -0.136 NA
+ATOM     11  N22 LGV A   1     -17.012   5.076  10.847  0.00  0.00    -0.368 NA
+ATOM     12  N23 LGV A   1     -16.066   6.816   9.523  0.00  0.00    -0.104 N 
+ATOM     13  N24 LGV A   1     -19.311   2.438  14.293  0.00  0.00    -0.155 NA
+ATOM     14  N25 LGV A   1     -16.721   7.670  10.354  0.00  0.00    -0.231 N 
+ATOM     15  N26 LGV A   1     -18.444   5.408  12.730  0.00  0.00    -0.165 N 
+ATOM     16  H   LGV A   1     -15.506   7.118   8.772  0.00  0.00    +0.000 HD
+ATOM     17  H   LGV A   1     -18.904   6.096  13.263  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   6  20
+ATOM     18  C16 LGV A   1     -18.399  -0.211  11.617  0.00  0.00    +0.006 C 
+ATOM     19  C17 LGV A   1     -19.683  -0.377  12.375  0.00  0.00    +0.006 C 
+ATOM     20  C18 LGV A   1     -18.529   0.368  12.999  0.00  0.00    +0.038 C 
+ENDBRANCH   6  20
+BRANCH   9  21
+ATOM     21  C19 LGV A   1     -15.585   4.492   8.989  0.00  0.00    +0.193 C 
+BRANCH  21  23
+ATOM     22  C15 LGV A   1     -15.012   2.296   9.959  0.00  0.00    +0.267 C 
+ATOM     23  N27 LGV A   1     -14.886   3.662   9.949  0.00  0.00    -0.192 N 
+ATOM     24  O28 LGV A   1     -15.693   1.663   9.160  0.00  0.00    -0.268 OA
+ATOM     25  H   LGV A   1     -14.303   4.092  10.614  0.00  0.00    +0.000 HD
+BRANCH  22  29
+ATOM     26  C2  LGV A   1     -14.906   0.732  11.990  0.00  0.00    +0.010 A 
+ATOM     27  C4  LGV A   1     -14.105   0.107  12.950  0.00  0.00    +0.050 A 
+ATOM     28  C6  LGV A   1     -12.920   1.746  11.109  0.00  0.00    +0.106 A 
+ATOM     29  C8  LGV A   1     -14.298   1.579  11.047  0.00  0.00    +0.074 A 
+ATOM     30  C12 LGV A   1     -12.750   0.355  12.914  0.00  0.00    +0.222 A 
+ATOM     31  N20 LGV A   1     -12.134   1.157  12.021  0.00  0.00    -0.216 NA
+ATOM     32  F29 LGV A   1     -11.963  -0.229  13.819  0.00  0.00    -0.183 F 
+ENDBRANCH  22  29
+ENDBRANCH  21  23
+ENDBRANCH   9  21
+TORSDOF 4
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -9.107      3.520      4.750
+REMARK INTER + INTRA:         -12.410
+REMARK INTER:                 -11.921
+REMARK INTRA:                  -0.489
+REMARK UNBOUND:                -1.173
+REMARK  Name = natives/IGF1R_native_LGV.pdb
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C8_8  and  C15_15
+REMARK    2  A    between atoms: C10_10  and  C18_18
+REMARK    3  A    between atoms: C14_14  and  C19_19
+REMARK    4  A    between atoms: C19_19  and  N27_27
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  LGV A   1     -17.513   9.486  11.327  0.00  0.00    +0.022 A 
+ATOM      2  C3  LGV A   1     -18.047   8.371  12.027  0.00  0.00    +0.025 A 
+ATOM      3  C5  LGV A   1     -18.250   2.890  12.488  0.00  0.00    +0.108 C 
+ATOM      4  C7  LGV A   1     -16.665   9.000  10.350  0.00  0.00    +0.098 A 
+ATOM      5  C9  LGV A   1     -17.507   7.242  11.457  0.00  0.00    +0.126 A 
+ATOM      6  C10 LGV A   1     -18.731   1.851  13.269  0.00  0.00    +0.065 C 
+ATOM      7  C11 LGV A   1     -18.705   4.083  13.124  0.00  0.00    +0.158 C 
+ATOM      8  C13 LGV A   1     -17.660   5.832  11.724  0.00  0.00    +0.223 C 
+ATOM      9  C14 LGV A   1     -16.151   5.531   9.947  0.00  0.00    +0.221 C 
+ATOM     10  N21 LGV A   1     -19.414   3.770  14.221  0.00  0.00    -0.136 NA
+ATOM     11  N22 LGV A   1     -16.962   5.045  10.944  0.00  0.00    -0.368 NA
+ATOM     12  N23 LGV A   1     -15.962   6.779   9.653  0.00  0.00    -0.104 N 
+ATOM     13  N24 LGV A   1     -19.418   2.421  14.291  0.00  0.00    -0.155 NA
+ATOM     14  N25 LGV A   1     -16.667   7.636  10.438  0.00  0.00    -0.231 N 
+ATOM     15  N26 LGV A   1     -18.496   5.382  12.743  0.00  0.00    -0.165 N 
+ATOM     16  H   LGV A   1     -15.364   7.079   8.930  0.00  0.00    +0.000 HD
+ATOM     17  H   LGV A   1     -18.989   6.072  13.243  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   6  20
+ATOM     18  C16 LGV A   1     -18.411  -0.255  11.691  0.00  0.00    +0.006 C 
+ATOM     19  C17 LGV A   1     -19.691  -0.430  12.454  0.00  0.00    +0.006 C 
+ATOM     20  C18 LGV A   1     -18.549   0.345  13.063  0.00  0.00    +0.038 C 
+ENDBRANCH   6  20
+BRANCH   9  21
+ATOM     21  C19 LGV A   1     -15.432   4.455   9.171  0.00  0.00    +0.193 C 
+BRANCH  21  23
+ATOM     22  C15 LGV A   1     -13.320   5.157   8.101  0.00  0.00    +0.267 C 
+ATOM     23  N27 LGV A   1     -14.692   5.162   8.146  0.00  0.00    -0.192 N 
+ATOM     24  O28 LGV A   1     -12.610   4.546   8.891  0.00  0.00    -0.268 OA
+ATOM     25  H   LGV A   1     -15.189   5.663   7.460  0.00  0.00    +0.000 HD
+BRANCH  22  29
+ATOM     26  C2  LGV A   1     -12.940   5.856   5.663  0.00  0.00    +0.010 A 
+ATOM     27  C4  LGV A   1     -12.293   6.721   4.776  0.00  0.00    +0.050 A 
+ATOM     28  C6  LGV A   1     -11.823   6.986   7.458  0.00  0.00    +0.106 A 
+ATOM     29  C8  LGV A   1     -12.695   5.988   7.040  0.00  0.00    +0.074 A 
+ATOM     30  C12 LGV A   1     -11.446   7.668   5.310  0.00  0.00    +0.222 A 
+ATOM     31  N20 LGV A   1     -11.191   7.826   6.625  0.00  0.00    -0.216 NA
+ATOM     32  F29 LGV A   1     -10.815   8.508   4.486  0.00  0.00    -0.183 F 
+ENDBRANCH  22  29
+ENDBRANCH  21  23
+ENDBRANCH   9  21
+TORSDOF 4
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -8.625      2.884      5.639
+REMARK INTER + INTRA:         -11.815
+REMARK INTER:                 -10.749
+REMARK INTRA:                  -1.066
+REMARK UNBOUND:                -1.173
+REMARK  Name = natives/IGF1R_native_LGV.pdb
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C8_8  and  C15_15
+REMARK    2  A    between atoms: C10_10  and  C18_18
+REMARK    3  A    between atoms: C14_14  and  C19_19
+REMARK    4  A    between atoms: C19_19  and  N27_27
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  LGV A   1     -13.230   7.830   5.373  0.00  0.00    +0.022 A 
+ATOM      2  C3  LGV A   1     -12.915   6.589   5.990  0.00  0.00    +0.025 A 
+ATOM      3  C5  LGV A   1     -13.703   3.260  10.303  0.00  0.00    +0.108 C 
+ATOM      4  C7  LGV A   1     -14.136   8.484   6.187  0.00  0.00    +0.098 A 
+ATOM      5  C9  LGV A   1     -13.639   6.526   7.158  0.00  0.00    +0.126 A 
+ATOM      6  C10 LGV A   1     -13.428   1.998  10.806  0.00  0.00    +0.065 C 
+ATOM      7  C11 LGV A   1     -13.051   3.312   9.034  0.00  0.00    +0.158 C 
+ATOM      8  C13 LGV A   1     -13.744   5.533   8.201  0.00  0.00    +0.223 C 
+ATOM      9  C14 LGV A   1     -15.254   7.032   9.203  0.00  0.00    +0.221 C 
+ATOM     10  N21 LGV A   1     -12.428   2.146   8.798  0.00  0.00    -0.136 NA
+ATOM     11  N22 LGV A   1     -14.560   5.846   9.178  0.00  0.00    -0.368 NA
+ATOM     12  N23 LGV A   1     -15.212   7.964   8.304  0.00  0.00    -0.104 N 
+ATOM     13  N24 LGV A   1     -12.666   1.369   9.876  0.00  0.00    -0.155 NA
+ATOM     14  N25 LGV A   1     -14.378   7.684   7.267  0.00  0.00    -0.231 N 
+ATOM     15  N26 LGV A   1     -13.019   4.347   8.137  0.00  0.00    -0.165 N 
+ATOM     16  H   LGV A   1     -15.735   8.796   8.364  0.00  0.00    +0.000 HD
+ATOM     17  H   LGV A   1     -12.419   4.240   7.364  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   6  20
+ATOM     18  C16 LGV A   1     -13.292   0.101  12.652  0.00  0.00    +0.006 C 
+ATOM     19  C17 LGV A   1     -14.688   0.121  12.101  0.00  0.00    +0.006 C 
+ATOM     20  C18 LGV A   1     -13.872   1.390  12.138  0.00  0.00    +0.038 C 
+ENDBRANCH   6  20
+BRANCH   9  21
+ATOM     21  C19 LGV A   1     -16.141   7.189  10.413  0.00  0.00    +0.193 C 
+BRANCH  21  23
+ATOM     22  C15 LGV A   1     -17.627   5.597  11.577  0.00  0.00    +0.267 C 
+ATOM     23  N27 LGV A   1     -16.562   5.844  10.747  0.00  0.00    -0.192 N 
+ATOM     24  O28 LGV A   1     -18.321   6.472  12.082  0.00  0.00    -0.268 OA
+ATOM     25  H   LGV A   1     -16.069   5.082  10.367  0.00  0.00    +0.000 HD
+BRANCH  22  29
+ATOM     26  C2  LGV A   1     -17.335   3.075  11.216  0.00  0.00    +0.010 A 
+ATOM     27  C4  LGV A   1     -17.667   1.782  11.633  0.00  0.00    +0.050 A 
+ATOM     28  C6  LGV A   1     -18.753   3.915  12.957  0.00  0.00    +0.106 A 
+ATOM     29  C8  LGV A   1     -17.898   4.170  11.892  0.00  0.00    +0.074 A 
+ATOM     30  C12 LGV A   1     -18.531   1.655  12.699  0.00  0.00    +0.222 A 
+ATOM     31  N20 LGV A   1     -19.084   2.685  13.374  0.00  0.00    -0.216 NA
+ATOM     32  F29 LGV A   1     -18.863   0.433  13.119  0.00  0.00    -0.183 F 
+ENDBRANCH  22  29
+ENDBRANCH  21  23
+ENDBRANCH   9  21
+TORSDOF 4
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -8.425      2.860      6.068
+REMARK INTER + INTRA:         -11.568
+REMARK INTER:                 -10.961
+REMARK INTRA:                  -0.607
+REMARK UNBOUND:                -1.173
+REMARK  Name = natives/IGF1R_native_LGV.pdb
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C8_8  and  C15_15
+REMARK    2  A    between atoms: C10_10  and  C18_18
+REMARK    3  A    between atoms: C14_14  and  C19_19
+REMARK    4  A    between atoms: C19_19  and  N27_27
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  LGV A   1     -18.001   7.739  12.241  0.00  0.00    +0.022 A 
+ATOM      2  C3  LGV A   1     -17.096   8.153  11.227  0.00  0.00    +0.025 A 
+ATOM      3  C5  LGV A   1     -13.906   6.638   7.005  0.00  0.00    +0.108 C 
+ATOM      4  C7  LGV A   1     -18.180   6.375  12.112  0.00  0.00    +0.098 A 
+ATOM      5  C9  LGV A   1     -16.752   7.029  10.512  0.00  0.00    +0.126 A 
+ATOM      6  C10 LGV A   1     -13.104   7.118   5.981  0.00  0.00    +0.065 C 
+ATOM      7  C11 LGV A   1     -14.367   7.797   7.699  0.00  0.00    +0.158 C 
+ATOM      8  C13 LGV A   1     -15.885   6.807   9.380  0.00  0.00    +0.223 C 
+ATOM      9  C14 LGV A   1     -16.516   4.552   9.588  0.00  0.00    +0.221 C 
+ATOM     10  N21 LGV A   1     -13.868   8.901   7.119  0.00  0.00    -0.136 NA
+ATOM     11  N22 LGV A   1     -15.816   5.563   8.975  0.00  0.00    -0.368 NA
+ATOM     12  N23 LGV A   1     -17.314   4.677  10.602  0.00  0.00    -0.104 N 
+ATOM     13  N24 LGV A   1     -13.110   8.471   6.088  0.00  0.00    -0.155 NA
+ATOM     14  N25 LGV A   1     -17.418   5.954  11.058  0.00  0.00    -0.231 N 
+ATOM     15  N26 LGV A   1     -15.191   7.861   8.791  0.00  0.00    -0.165 N 
+ATOM     16  H   LGV A   1     -17.799   3.920  11.003  0.00  0.00    +0.000 HD
+ATOM     17  H   LGV A   1     -15.304   8.747   9.204  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   6  20
+ATOM     18  C16 LGV A   1     -11.459   6.997   3.906  0.00  0.00    +0.006 C 
+ATOM     19  C17 LGV A   1     -12.789   6.445   3.484  0.00  0.00    +0.006 C 
+ATOM     20  C18 LGV A   1     -12.342   6.322   4.919  0.00  0.00    +0.038 C 
+ENDBRANCH   6  20
+BRANCH   9  21
+ATOM     21  C19 LGV A   1     -16.300   3.197   8.960  0.00  0.00    +0.193 C 
+BRANCH  21  23
+ATOM     22  C15 LGV A   1     -15.512   1.769  10.813  0.00  0.00    +0.267 C 
+ATOM     23  N27 LGV A   1     -15.246   2.585   9.742  0.00  0.00    -0.192 N 
+ATOM     24  O28 LGV A   1     -16.642   1.470  11.183  0.00  0.00    -0.268 OA
+ATOM     25  H   LGV A   1     -14.309   2.759   9.498  0.00  0.00    +0.000 HD
+BRANCH  22  29
+ATOM     26  C2  LGV A   1     -13.005   1.671  11.345  0.00  0.00    +0.010 A 
+ATOM     27  C4  LGV A   1     -11.995   1.132  12.147  0.00  0.00    +0.050 A 
+ATOM     28  C6  LGV A   1     -14.583   0.364  12.591  0.00  0.00    +0.106 A 
+ATOM     29  C8  LGV A   1     -14.334   1.272  11.569  0.00  0.00    +0.074 A 
+ATOM     30  C12 LGV A   1     -12.364   0.236  13.127  0.00  0.00    +0.222 A 
+ATOM     31  N20 LGV A   1     -13.629  -0.164  13.372  0.00  0.00    -0.216 NA
+ATOM     32  F29 LGV A   1     -11.420  -0.292  13.907  0.00  0.00    -0.183 F 
+ENDBRANCH  22  29
+ENDBRANCH  21  23
+ENDBRANCH   9  21
+TORSDOF 4
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -8.216      2.209      4.798
+REMARK INTER + INTRA:         -11.310
+REMARK INTER:                 -10.123
+REMARK INTRA:                  -1.186
+REMARK UNBOUND:                -1.173
+REMARK  Name = natives/IGF1R_native_LGV.pdb
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C8_8  and  C15_15
+REMARK    2  A    between atoms: C10_10  and  C18_18
+REMARK    3  A    between atoms: C14_14  and  C19_19
+REMARK    4  A    between atoms: C19_19  and  N27_27
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  LGV A   1     -14.891   9.234   8.545  0.00  0.00    +0.022 A 
+ATOM      2  C3  LGV A   1     -14.383   7.909   8.623  0.00  0.00    +0.025 A 
+ATOM      3  C5  LGV A   1     -14.806   2.946  10.966  0.00  0.00    +0.108 C 
+ATOM      4  C7  LGV A   1     -15.963   9.323   9.412  0.00  0.00    +0.098 A 
+ATOM      5  C9  LGV A   1     -15.161   7.233   9.534  0.00  0.00    +0.126 A 
+ATOM      6  C10 LGV A   1     -14.325   1.647  10.927  0.00  0.00    +0.065 C 
+ATOM      7  C11 LGV A   1     -14.089   3.646   9.950  0.00  0.00    +0.158 C 
+ATOM      8  C13 LGV A   1     -15.144   5.879  10.034  0.00  0.00    +0.223 C 
+ATOM      9  C14 LGV A   1     -16.987   6.545  11.334  0.00  0.00    +0.221 C 
+ATOM     10  N21 LGV A   1     -13.233   2.808   9.342  0.00  0.00    -0.136 NA
+ATOM     11  N22 LGV A   1     -16.073   5.607  10.918  0.00  0.00    -0.368 NA
+ATOM     12  N23 LGV A   1     -17.065   7.773  10.927  0.00  0.00    -0.104 N 
+ATOM     13  N24 LGV A   1     -13.390   1.610   9.944  0.00  0.00    -0.155 NA
+ATOM     14  N25 LGV A   1     -16.120   8.103  10.007  0.00  0.00    -0.231 N 
+ATOM     15  N26 LGV A   1     -14.197   4.962   9.586  0.00  0.00    -0.165 N 
+ATOM     16  H   LGV A   1     -17.744   8.407  11.253  0.00  0.00    +0.000 HD
+ATOM     17  H   LGV A   1     -13.533   5.295   8.940  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   6  20
+ATOM     18  C16 LGV A   1     -14.785   0.552  13.297  0.00  0.00    +0.006 C 
+ATOM     19  C17 LGV A   1     -13.672  -0.208  12.637  0.00  0.00    +0.006 C 
+ATOM     20  C18 LGV A   1     -14.735   0.456  11.797  0.00  0.00    +0.038 C 
+ENDBRANCH   6  20
+BRANCH   9  21
+ATOM     21  C19 LGV A   1     -17.972   6.021  12.350  0.00  0.00    +0.193 C 
+BRANCH  21  23
+ATOM     22  C15 LGV A   1     -18.725   3.749  12.953  0.00  0.00    +0.267 C 
+ATOM     23  N27 LGV A   1     -17.967   4.584  12.171  0.00  0.00    -0.192 N 
+ATOM     24  O28 LGV A   1     -19.478   4.135  13.840  0.00  0.00    -0.268 OA
+ATOM     25  H   LGV A   1     -17.403   4.193  11.465  0.00  0.00    +0.000 HD
+BRANCH  22  29
+ATOM     26  C2  LGV A   1     -18.127   1.722  11.499  0.00  0.00    +0.010 A 
+ATOM     27  C4  LGV A   1     -18.004   0.332  11.415  0.00  0.00    +0.050 A 
+ATOM     28  C6  LGV A   1     -18.844   1.442  13.770  0.00  0.00    +0.106 A 
+ATOM     29  C8  LGV A   1     -18.564   2.292  12.707  0.00  0.00    +0.074 A 
+ATOM     30  C12 LGV A   1     -18.316  -0.407  12.536  0.00  0.00    +0.222 A 
+ATOM     31  N20 LGV A   1     -18.733   0.108  13.711  0.00  0.00    -0.216 NA
+ATOM     32  F29 LGV A   1     -18.207  -1.736  12.483  0.00  0.00    -0.183 F 
+ENDBRANCH  22  29
+ENDBRANCH  21  23
+ENDBRANCH   9  21
+TORSDOF 4
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.800      3.248      6.676
+REMARK INTER + INTRA:         -10.796
+REMARK INTER:                  -9.699
+REMARK INTRA:                  -1.097
+REMARK UNBOUND:                -1.173
+REMARK  Name = natives/IGF1R_native_LGV.pdb
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C8_8  and  C15_15
+REMARK    2  A    between atoms: C10_10  and  C18_18
+REMARK    3  A    between atoms: C14_14  and  C19_19
+REMARK    4  A    between atoms: C19_19  and  N27_27
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  LGV A   1     -19.109   1.679  13.942  0.00  0.00    +0.022 A 
+ATOM      2  C3  LGV A   1     -19.031   3.091  13.807  0.00  0.00    +0.025 A 
+ATOM      3  C5  LGV A   1     -17.117   7.337  10.873  0.00  0.00    +0.108 C 
+ATOM      4  C7  LGV A   1     -18.431   1.118  12.876  0.00  0.00    +0.098 A 
+ATOM      5  C9  LGV A   1     -18.311   3.347  12.663  0.00  0.00    +0.126 A 
+ATOM      6  C10 LGV A   1     -17.158   8.717  10.746  0.00  0.00    +0.065 C 
+ATOM      7  C11 LGV A   1     -17.951   7.036  11.991  0.00  0.00    +0.158 C 
+ATOM      8  C13 LGV A   1     -17.903   4.565  12.005  0.00  0.00    +0.223 C 
+ATOM      9  C14 LGV A   1     -16.892   3.143  10.428  0.00  0.00    +0.221 C 
+ATOM     10  N21 LGV A   1     -18.458   8.172  12.497  0.00  0.00    -0.136 NA
+ATOM     11  N22 LGV A   1     -17.208   4.392  10.908  0.00  0.00    -0.368 NA
+ATOM     12  N23 LGV A   1     -17.227   2.010  10.961  0.00  0.00    -0.104 N 
+ATOM     13  N24 LGV A   1     -17.969   9.172  11.734  0.00  0.00    -0.155 NA
+ATOM     14  N25 LGV A   1     -17.951   2.139  12.105  0.00  0.00    -0.231 N 
+ATOM     15  N26 LGV A   1     -18.242   5.810  12.528  0.00  0.00    -0.165 N 
+ATOM     16  H   LGV A   1     -16.981   1.138  10.575  0.00  0.00    +0.000 HD
+ATOM     17  H   LGV A   1     -18.744   5.809  13.375  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   6  20
+ATOM     18  C16 LGV A   1     -15.830  10.915  10.089  0.00  0.00    +0.006 C 
+ATOM     19  C17 LGV A   1     -17.111  10.890   9.308  0.00  0.00    +0.006 C 
+ATOM     20  C18 LGV A   1     -16.448   9.597   9.713  0.00  0.00    +0.038 C 
+ENDBRANCH   6  20
+BRANCH   9  21
+ATOM     21  C19 LGV A   1     -16.093   3.169   9.149  0.00  0.00    +0.193 C 
+BRANCH  21  23
+ATOM     22  C15 LGV A   1     -14.224   4.782   9.108  0.00  0.00    +0.267 C 
+ATOM     23  N27 LGV A   1     -15.570   4.517   9.061  0.00  0.00    -0.192 N 
+ATOM     24  O28 LGV A   1     -13.358   3.919   9.201  0.00  0.00    -0.268 OA
+ATOM     25  H   LGV A   1     -16.199   5.267   8.965  0.00  0.00    +0.000 HD
+BRANCH  22  29
+ATOM     26  C2  LGV A   1     -13.787   7.018   7.932  0.00  0.00    +0.010 A 
+ATOM     27  C4  LGV A   1     -13.419   8.361   8.060  0.00  0.00    +0.050 A 
+ATOM     28  C6  LGV A   1     -13.524   6.801  10.305  0.00  0.00    +0.106 A 
+ATOM     29  C8  LGV A   1     -13.835   6.215   9.084  0.00  0.00    +0.074 A 
+ATOM     30  C12 LGV A   1     -13.128   8.827   9.324  0.00  0.00    +0.222 A 
+ATOM     31  N20 LGV A   1     -13.170   8.086  10.451  0.00  0.00    -0.216 NA
+ATOM     32  F29 LGV A   1     -12.775  10.105   9.476  0.00  0.00    -0.183 F 
+ENDBRANCH  22  29
+ENDBRANCH  21  23
+ENDBRANCH   9  21
+TORSDOF 4
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.663      2.769      5.578
+REMARK INTER + INTRA:         -10.628
+REMARK INTER:                  -9.814
+REMARK INTRA:                  -0.814
+REMARK UNBOUND:                -1.173
+REMARK  Name = natives/IGF1R_native_LGV.pdb
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C8_8  and  C15_15
+REMARK    2  A    between atoms: C10_10  and  C18_18
+REMARK    3  A    between atoms: C14_14  and  C19_19
+REMARK    4  A    between atoms: C19_19  and  N27_27
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  LGV A   1     -14.643  11.078   7.099  0.00  0.00    +0.022 A 
+ATOM      2  C3  LGV A   1     -14.027   9.805   7.241  0.00  0.00    +0.025 A 
+ATOM      3  C5  LGV A   1     -13.918   5.022   9.963  0.00  0.00    +0.108 C 
+ATOM      4  C7  LGV A   1     -15.667  11.153   8.023  0.00  0.00    +0.098 A 
+ATOM      5  C9  LGV A   1     -14.695   9.145   8.246  0.00  0.00    +0.126 A 
+ATOM      6  C10 LGV A   1     -13.338   3.763   9.988  0.00  0.00    +0.065 C 
+ATOM      7  C11 LGV A   1     -13.318   5.692   8.855  0.00  0.00    +0.158 C 
+ATOM      8  C13 LGV A   1     -14.541   7.840   8.842  0.00  0.00    +0.223 C 
+ATOM      9  C14 LGV A   1     -16.353   8.464  10.204  0.00  0.00    +0.221 C 
+ATOM     10  N21 LGV A   1     -12.434   4.877   8.257  0.00  0.00    -0.136 NA
+ATOM     11  N22 LGV A   1     -15.393   7.568   9.800  0.00  0.00    -0.368 NA
+ATOM     12  N23 LGV A   1     -16.553   9.648   9.714  0.00  0.00    -0.104 N 
+ATOM     13  N24 LGV A   1     -12.461   3.721   8.954  0.00  0.00    -0.155 NA
+ATOM     14  N25 LGV A   1     -15.691   9.975   8.715  0.00  0.00    -0.231 N 
+ATOM     15  N26 LGV A   1     -13.551   6.964   8.404  0.00  0.00    -0.165 N 
+ATOM     16  H   LGV A   1     -17.260  10.252  10.035  0.00  0.00    +0.000 HD
+ATOM     17  H   LGV A   1     -12.955   7.295   7.694  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   6  20
+ATOM     18  C16 LGV A   1     -12.481   1.791  11.539  0.00  0.00    +0.006 C 
+ATOM     19  C17 LGV A   1     -13.373   1.205  10.484  0.00  0.00    +0.006 C 
+ATOM     20  C18 LGV A   1     -13.601   2.616  10.967  0.00  0.00    +0.038 C 
+ENDBRANCH   6  20
+BRANCH   9  21
+ATOM     21  C19 LGV A   1     -17.234   7.949  11.316  0.00  0.00    +0.193 C 
+BRANCH  21  23
+ATOM     22  C15 LGV A   1     -18.040   5.691  11.906  0.00  0.00    +0.267 C 
+ATOM     23  N27 LGV A   1     -17.222   6.508  11.167  0.00  0.00    -0.192 N 
+ATOM     24  O28 LGV A   1     -18.856   6.097  12.725  0.00  0.00    -0.268 OA
+ATOM     25  H   LGV A   1     -16.607   6.102  10.515  0.00  0.00    +0.000 HD
+BRANCH  22  29
+ATOM     26  C2  LGV A   1     -17.042   3.644  10.728  0.00  0.00    +0.010 A 
+ATOM     27  C4  LGV A   1     -16.960   2.250  10.663  0.00  0.00    +0.050 A 
+ATOM     28  C6  LGV A   1     -18.557   3.390  12.569  0.00  0.00    +0.106 A 
+ATOM     29  C8  LGV A   1     -17.866   4.230  11.703  0.00  0.00    +0.074 A 
+ATOM     30  C12 LGV A   1     -17.696   1.522  11.572  0.00  0.00    +0.222 A 
+ATOM     31  N20 LGV A   1     -18.493   2.052  12.524  0.00  0.00    -0.216 NA
+ATOM     32  F29 LGV A   1     -17.636   0.189  11.533  0.00  0.00    -0.183 F 
+ENDBRANCH  22  29
+ENDBRANCH  21  23
+ENDBRANCH   9  21
+TORSDOF 4
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -7.639      2.996      7.473
+REMARK INTER + INTRA:         -10.598
+REMARK INTER:                 -10.008
+REMARK INTRA:                  -0.590
+REMARK UNBOUND:                -1.173
+REMARK  Name = natives/IGF1R_native_LGV.pdb
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C8_8  and  C15_15
+REMARK    2  A    between atoms: C10_10  and  C18_18
+REMARK    3  A    between atoms: C14_14  and  C19_19
+REMARK    4  A    between atoms: C19_19  and  N27_27
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  LGV A   1     -11.907   2.424   8.920  0.00  0.00    +0.022 A 
+ATOM      2  C3  LGV A   1     -11.849   3.837   8.790  0.00  0.00    +0.025 A 
+ATOM      3  C5  LGV A   1     -14.640   8.582   8.811  0.00  0.00    +0.108 C 
+ATOM      4  C7  LGV A   1     -13.220   2.081   9.182  0.00  0.00    +0.098 A 
+ATOM      5  C9  LGV A   1     -13.127   4.311   8.977  0.00  0.00    +0.126 A 
+ATOM      6  C10 LGV A   1     -14.502   9.960   8.767  0.00  0.00    +0.065 C 
+ATOM      7  C11 LGV A   1     -13.312   8.066   8.729  0.00  0.00    +0.158 C 
+ATOM      8  C13 LGV A   1     -13.699   5.636   8.967  0.00  0.00    +0.223 C 
+ATOM      9  C14 LGV A   1     -15.734   4.547   9.416  0.00  0.00    +0.221 C 
+ATOM     10  N21 LGV A   1     -12.436   9.081   8.644  0.00  0.00    -0.136 NA
+ATOM     11  N22 LGV A   1     -14.989   5.680   9.192  0.00  0.00    -0.368 NA
+ATOM     12  N23 LGV A   1     -15.289   3.330   9.444  0.00  0.00    -0.104 N 
+ATOM     13  N24 LGV A   1     -13.172  10.212   8.668  0.00  0.00    -0.155 NA
+ATOM     14  N25 LGV A   1     -13.952   3.234   9.215  0.00  0.00    -0.231 N 
+ATOM     15  N26 LGV A   1     -12.907   6.757   8.733  0.00  0.00    -0.165 N 
+ATOM     16  H   LGV A   1     -15.864   2.549   9.614  0.00  0.00    +0.000 HD
+ATOM     17  H   LGV A   1     -11.954   6.592   8.550  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   6  20
+ATOM     18  C16 LGV A   1     -15.285  12.473   9.082  0.00  0.00    +0.006 C 
+ATOM     19  C17 LGV A   1     -15.928  11.643  10.154  0.00  0.00    +0.006 C 
+ATOM     20  C18 LGV A   1     -15.599  11.027   8.817  0.00  0.00    +0.038 C 
+ENDBRANCH   6  20
+BRANCH   9  21
+ATOM     21  C19 LGV A   1     -17.197   4.823   9.660  0.00  0.00    +0.193 C 
+BRANCH  21  23
+ATOM     22  C15 LGV A   1     -18.132   4.146  11.843  0.00  0.00    +0.267 C 
+ATOM     23  N27 LGV A   1     -17.614   3.817  10.616  0.00  0.00    -0.192 N 
+ATOM     24  O28 LGV A   1     -18.309   5.297  12.226  0.00  0.00    -0.268 OA
+ATOM     25  H   LGV A   1     -17.522   2.866  10.377  0.00  0.00    +0.000 HD
+BRANCH  22  29
+ATOM     26  C2  LGV A   1     -18.907   3.140  14.071  0.00  0.00    +0.010 A 
+ATOM     27  C4  LGV A   1     -19.179   1.982  14.805  0.00  0.00    +0.050 A 
+ATOM     28  C6  LGV A   1     -18.289   1.733  12.230  0.00  0.00    +0.106 A 
+ATOM     29  C8  LGV A   1     -18.444   3.012  12.750  0.00  0.00    +0.074 A 
+ATOM     30  C12 LGV A   1     -18.981   0.768  14.183  0.00  0.00    +0.222 A 
+ATOM     31  N20 LGV A   1     -18.544   0.609  12.917  0.00  0.00    -0.216 NA
+ATOM     32  F29 LGV A   1     -19.234  -0.353  14.861  0.00  0.00    -0.183 F 
+ENDBRANCH  22  29
+ENDBRANCH  21  23
+ENDBRANCH   9  21
+TORSDOF 4
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -7.547      3.554      7.119
+REMARK INTER + INTRA:         -10.484
+REMARK INTER:                  -9.449
+REMARK INTRA:                  -1.036
+REMARK UNBOUND:                -1.173
+REMARK  Name = natives/IGF1R_native_LGV.pdb
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C8_8  and  C15_15
+REMARK    2  A    between atoms: C10_10  and  C18_18
+REMARK    3  A    between atoms: C14_14  and  C19_19
+REMARK    4  A    between atoms: C19_19  and  N27_27
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  LGV A   1     -18.738   1.369  12.463  0.00  0.00    +0.022 A 
+ATOM      2  C3  LGV A   1     -18.649   2.768  12.229  0.00  0.00    +0.025 A 
+ATOM      3  C5  LGV A   1     -15.635   6.919  10.233  0.00  0.00    +0.108 C 
+ATOM      4  C7  LGV A   1     -17.589   0.787  11.964  0.00  0.00    +0.098 A 
+ATOM      5  C9  LGV A   1     -17.449   2.993  11.595  0.00  0.00    +0.126 A 
+ATOM      6  C10 LGV A   1     -15.649   8.275   9.949  0.00  0.00    +0.065 C 
+ATOM      7  C11 LGV A   1     -16.916   6.635  10.793  0.00  0.00    +0.158 C 
+ATOM      8  C13 LGV A   1     -16.800   4.187  11.107  0.00  0.00    +0.223 C 
+ATOM      9  C14 LGV A   1     -15.073   2.738  10.439  0.00  0.00    +0.221 C 
+ATOM     10  N21 LGV A   1     -17.649   7.760  10.837  0.00  0.00    -0.136 NA
+ATOM     11  N22 LGV A   1     -15.632   3.988  10.546  0.00  0.00    -0.368 NA
+ATOM     12  N23 LGV A   1     -15.597   1.625  10.849  0.00  0.00    -0.104 N 
+ATOM     13  N24 LGV A   1     -16.869   8.736  10.325  0.00  0.00    -0.155 NA
+ATOM     14  N25 LGV A   1     -16.813   1.781  11.439  0.00  0.00    -0.231 N 
+ATOM     15  N26 LGV A   1     -17.402   5.435  11.239  0.00  0.00    -0.165 N 
+ATOM     16  H   LGV A   1     -15.158   0.751  10.744  0.00  0.00    +0.000 HD
+ATOM     17  H   LGV A   1     -18.270   5.458  11.703  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   6  20
+ATOM     18  C16 LGV A   1     -13.557   9.886  10.188  0.00  0.00    +0.006 C 
+ATOM     19  C17 LGV A   1     -14.641  10.628   9.463  0.00  0.00    +0.006 C 
+ATOM     20  C18 LGV A   1     -14.537   9.129   9.334  0.00  0.00    +0.038 C 
+ENDBRANCH   6  20
+BRANCH   9  21
+ATOM     21  C19 LGV A   1     -13.728   2.732   9.755  0.00  0.00    +0.193 C 
+BRANCH  21  23
+ATOM     22  C15 LGV A   1     -12.537   4.455   8.448  0.00  0.00    +0.267 C 
+ATOM     23  N27 LGV A   1     -13.701   3.949   8.970  0.00  0.00    -0.192 N 
+ATOM     24  O28 LGV A   1     -11.440   3.922   8.574  0.00  0.00    -0.268 OA
+ATOM     25  H   LGV A   1     -14.545   4.429   8.806  0.00  0.00    +0.000 HD
+BRANCH  22  29
+ATOM     26  C2  LGV A   1     -11.821   6.865   7.945  0.00  0.00    +0.010 A 
+ATOM     27  C4  LGV A   1     -12.029   8.017   7.180  0.00  0.00    +0.050 A 
+ATOM     28  C6  LGV A   1     -13.633   5.843   6.753  0.00  0.00    +0.106 A 
+ATOM     29  C8  LGV A   1     -12.648   5.750   7.729  0.00  0.00    +0.074 A 
+ATOM     30  C12 LGV A   1     -13.041   7.992   6.245  0.00  0.00    +0.222 A 
+ATOM     31  N20 LGV A   1     -13.850   6.938   6.010  0.00  0.00    -0.216 NA
+ATOM     32  F29 LGV A   1     -13.261   9.077   5.502  0.00  0.00    -0.183 F 
+ENDBRANCH  22  29
+ENDBRANCH  21  23
+ENDBRANCH   9  21
+TORSDOF 4
+ENDMDL
