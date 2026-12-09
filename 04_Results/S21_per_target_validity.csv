@@ -1,0 +1,8 @@
+gene,positive_control,pc_rank,pc_percentile,pc_z,usable,best_active,best_active_rank
+ERBB2,lapatinib,3/54,5.6,-1.93,True,apigenin,15/54
+MDM2,nutlin-3a,10/54,18.5,-1.16,False,3-acetylursolic_acid,26/54
+IGF1R,linsitinib,15/54,27.8,-0.32,False,luteolin,30/54
+JAK2,ruxolitinib,18/54,33.3,-0.45,False,luteolin,10/54
+JAK1,ruxolitinib,29/54,53.7,0.06,False,3-acetylursolic_acid,16/54
+HDAC1,vorinostat,32/54,59.3,0.2,False,luteolin,15/54
+STAT3,stattic,53/54,98.1,1.89,False,3-acetylursolic_acid,19/54

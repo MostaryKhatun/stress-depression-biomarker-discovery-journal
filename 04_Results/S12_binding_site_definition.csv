@@ -1,0 +1,9 @@
+gene,pdb,site_mode,basis,center,box_size
+JAK2,7F7W,native,ligand 36H,"[24.202, -12.701, 2.484]",24.0
+JAK1,5KHW,native,ligand ADP,"[44.92, -15.161, 4.739]",24.0
+IGF1R,3NW7,native,ligand LGV,"[-16.492, 3.172, 11.983]",24.0
+MDM2,4HG7,native,ligand NUT,"[-23.835, 7.53, -14.053]",24.0
+ERBB2,3RCD,native,ligand 03P,"[13.048, 1.81, 28.169]",24.0
+STAT3,6NJS,native,ligand KQV,"[13.028, 55.637, 0.25]",24.0
+HDAC1,5ICN,metal,catalytic Zn,"[-46.316, 16.594, -8.744]",24.0
+HDAC2_surrogate,4LXZ,native,ligand SHH,"[25.71, -15.817, 1.122]",24.0

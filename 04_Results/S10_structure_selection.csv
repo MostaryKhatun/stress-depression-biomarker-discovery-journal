@@ -1,0 +1,12 @@
+gene,pdb,site_mode,native,note,role,reason
+JAK2,7F7W,native,36H,co-crystal inhibitor,docking target,
+JAK1,5KHW,native,ADP,ATP-site cofactor,docking target,
+IGF1R,3NW7,native,LGV,"pyrrolotriazine inhibitor, 2.11 A",docking target,
+MDM2,4HG7,native,NUT,"nutlin-3a, 1.60 A",docking target,
+ERBB2,3RCD,native,03P,"TAK-285, 3.21 A",docking target,
+STAT3,6NJS,native,KQV,"peptidomimetic SH2 ligand, 2.70 A",docking target,
+HDAC1,5ICN,metal,,no small-molecule co-crystal; site defined by catalytic Zn,docking target,
+HDAC2_surrogate,4LXZ,native,SHH,"HDAC2 + vorinostat, protocol check for HDAC1",validation surrogate,
+STAT2,7ZN7,,,,excluded,no co-crystallised ligand; no defined pocket
+PML,8J25,,,,excluded,no co-crystallised ligand; no defined pocket
+HGF,1NK1,,,,excluded,no co-crystallised ligand; no defined pocket
