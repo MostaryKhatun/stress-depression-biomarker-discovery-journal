@@ -1,0 +1,7 @@
+Fisher Score Feature Selection Report
+=====================================
+Dataset Name: GSE98793_matrix_Transpose_labeled
+Selected Option: Top 800 features
+Number of Selected Features: 800
+Output CSV File: ./Processed_Datasets/Selection/GSE98793_matrix_Transpose_labeled_Selected_Top_800_Features.csv
+Fisher Scores CSV File: ./Processed_Datasets/Score/GSE98793_matrix_Transpose_labeled_Fisher_Scores.csv
