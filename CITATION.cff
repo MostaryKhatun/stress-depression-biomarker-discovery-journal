@@ -42,6 +42,7 @@ date-released: "2026-12-11"
 license: MIT
 license-url: "https://github.com/MostaryKhatun/stress-depression-biomarker-discovery-journal/blob/main/LICENSE"
 repository-code: "https://github.com/MostaryKhatun/stress-depression-biomarker-discovery-journal"
+DOI: https://doi.org/10.5281/zenodo.25070969
 keywords:
   - post-traumatic stress disorder
   - major depressive disorder
