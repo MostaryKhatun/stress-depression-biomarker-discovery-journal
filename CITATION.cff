@@ -39,9 +39,7 @@ contact:
     email: farukictmbstu@gmail.com
 version: "1.0.0"
 date-released: "2026-12-11"
-license:
-  - MIT
-  - CC-BY-4.0
+license: MIT
 license-url: "https://github.com/MostaryKhatun/stress-depression-biomarker-discovery-journal/blob/main/LICENSE"
 repository-code: "https://github.com/MostaryKhatun/stress-depression-biomarker-discovery-journal"
 doi: "10.5281/zenodo.XXXXXXX"
