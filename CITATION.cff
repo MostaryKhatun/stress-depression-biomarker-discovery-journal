@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite both the article and this archived record."
+title: "Identification of Shared Candidate Biomarkers for Post-Traumatic Stress Disorder and Depression Using Fisher Score-Based Feature Selection, Network Analysis, and Molecular Docking"
+abstract: "Analysis scripts, processed data, result tables and figures for a study combining transcriptomic analysis, machine learning-based feature selection, network biology and molecular docking to identify genes shared between post-traumatic stress disorder and major depressive disorder."
+type: software
+authors:
+  - family-names: Khatun
+    given-names: Mostary
+    affiliation: "Mawlana Bhashani Science and Technology University, Tangail, Bangladesh"
+  - family-names: Basar
+    given-names: "Md. Abul"
+    affiliation: "Mawlana Bhashani Science and Technology University, Tangail, Bangladesh"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/MostaryKhatun/stress-depression-biomarker-discovery-journal"
+doi: "10.5281/zenodo.XXXXXXX"
+keywords:
+  - post-traumatic stress disorder
+  - major depressive disorder
+  - biomarker discovery
+  - Fisher score
+  - feature selection
+  - WGCNA
+  - protein-protein interaction network
+  - molecular docking
