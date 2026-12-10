@@ -242,9 +242,8 @@ Software versions are listed in `requirements.txt`, and R session details in
 ## Citation
 
 If you use this repository, please cite the associated article and this archived
-record (DOI: 10.5281/zenodo.XXXXXXX).
+record (DOI: (https://doi.org/10.5281/zenodo.25070969)).
 
 ## License
 
-Analysis code in this repository is released under the MIT License (see
-`LICENSE`). The archived data record on Zenodo is released under CC BY 4.0.
+Analysis code in this repository is released under the MIT License 
