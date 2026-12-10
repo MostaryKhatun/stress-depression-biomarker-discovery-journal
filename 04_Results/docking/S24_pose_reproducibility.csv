@@ -1,0 +1,15 @@
+gene,ligand,n_seeds,pairwise_rmsd_mean,pairwise_rmsd_max,reproducible
+JAK2,curcumin,3,0.4,0.54,True
+JAK2,resveratrol,3,0.09,0.09,True
+JAK1,curcumin,3,0.91,1.21,True
+JAK1,resveratrol,3,0.15,0.2,True
+IGF1R,curcumin,3,0.97,1.28,True
+IGF1R,resveratrol,3,0.05,0.06,True
+MDM2,curcumin,3,0.67,0.92,True
+MDM2,resveratrol,3,0.21,0.29,True
+ERBB2,curcumin,3,0.17,0.22,True
+ERBB2,resveratrol,3,0.29,0.42,True
+STAT3,curcumin,3,0.83,1.18,True
+STAT3,resveratrol,3,0.09,0.12,True
+HDAC1,curcumin,3,0.95,1.37,True
+HDAC1,resveratrol,3,0.07,0.1,True
