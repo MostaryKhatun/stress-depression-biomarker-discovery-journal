@@ -1,0 +1,68 @@
+R environment for the WGCNA analysis
+====================================
+
+Platform:          Google Colab (Ubuntu, x86_64-pc-linux-gnu)
+R version:         4.6.1 (2026-06-24)
+Bioconductor:      3.23 (BiocManager 1.30.27)
+
+Packages installed for this analysis, with the versions resolved at
+installation time (taken from the installation log of
+02_Analysis-Scripts/WGCNA_Analysis_code.ipynb):
+
+  AnnotationDbi      1.74.0
+  Biobase            2.72.0
+  BiocGenerics       0.58.1
+  BiocManager        1.30.27
+  BiocVersion        3.23.1
+  Biostrings         2.80.2
+  checkmate          2.3.4
+  colorspace         2.1-3
+  doParallel         1.0.17
+  dynamicTreeCut     1.63-1
+  fastcluster        1.3.0
+  foreach            1.5.2
+  formatR            1.14
+  Formula            1.2-6
+  futile.logger      1.4.9
+  futile.options     1.0.1
+  GO.db              3.23.1
+  gridExtra          2.3.1
+  Hmisc              5.3-0
+  htmlTable          2.5.0
+  impute             1.86.0
+  IRanges            2.46.0
+  iterators          1.0.14
+  KEGGREST           1.52.2
+  lambda.r           1.2.4
+  matrixStats        1.5.0
+  patchwork          1.3.2
+  png                0.1-9
+  preprocessCore     1.74.0
+  RSQLite            3.53.3
+  S4Vectors          0.50.3
+  Seqinfo            1.2.0
+  VennDiagram        1.8.2
+  WGCNA              1.74
+  XVector            0.52.0
+
+Also used, from the Colab R base image (versions not captured):
+  data.table, ggplot2, grid, scales, stats, utils
+
+Analysis parameters
+-------------------
+  Reference network:     GSE98793 (MDD), 192 samples
+  Test network:          GSE63878 (PTSD), 96 samples
+  Genes measured in both platforms: 16,911
+  Genes used:            5,017 (top 5,000 by reference variance,
+                         plus 17 forced hub and shared genes)
+  Soft-thresholding power: 12 (signed scale-free fit R^2 = 0.862,
+                         mean connectivity 150.7)
+  minModuleSize:         30
+  deepSplit:             2
+  mergeCutHeight:        0.25
+  Module preservation:   200 permutations
+  Random seed:           12345
+
+This record was reconstructed from the notebook's own installation log rather
+than captured with sessionInfo() at run time. To regenerate it directly, run
+the packages above through sessionInfo() in an equivalent Colab R runtime.
