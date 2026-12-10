@@ -1,4 +1,4 @@
-cff-version: 1.2.0
+cff-version: 1.0.1
 message: "If you use this repository, please cite both the article and this archived record."
 title: "Identification of Shared Candidate Biomarkers for Post-Traumatic Stress Disorder and Depression Using Fisher Score-Based Feature Selection, Network Analysis, and Molecular Docking"
 abstract: "Analysis scripts, processed data, result tables and figures for a study combining transcriptomic analysis, machine learning-based feature selection, network biology and molecular docking to identify genes shared between post-traumatic stress disorder and major depressive disorder."
@@ -42,7 +42,6 @@ date-released: "2026-12-11"
 license: MIT
 license-url: "https://github.com/MostaryKhatun/stress-depression-biomarker-discovery-journal/blob/main/LICENSE"
 repository-code: "https://github.com/MostaryKhatun/stress-depression-biomarker-discovery-journal"
-doi: "10.5281/zenodo.XXXXXXX"
 keywords:
   - post-traumatic stress disorder
   - major depressive disorder
