@@ -5,11 +5,38 @@ abstract: "Analysis scripts, processed data, result tables and figures for a stu
 type: software
 authors:
   - family-names: Khatun
-    given-names: Mostary
-    affiliation: "Mawlana Bhashani Science and Technology University, Tangail, Bangladesh"
+    given-names: "Mst. Mostary"
+    affiliation: "Department of Information and Communication Technology (ICT), Mawlana Bhashani Science and Technology University (MBSTU), Santosh, Tangail 1902, Bangladesh"
   - family-names: Basar
     given-names: "Md. Abul"
-    affiliation: "Mawlana Bhashani Science and Technology University, Tangail, Bangladesh"
+    email: basar.ict.mbstu26@gmail.com
+    affiliation: "Department of Computer Science and Engineering, National Institute of Textile Engineering and Research (NITER), Constituent Institute of the University of Dhaka, Savar, Dhaka 1350, Bangladesh; Department of Computer Science and Engineering, Uttara University, Beribadh Road, Dhaka, Bangladesh"
+  - family-names: Shadhin
+    given-names: "Khairul Alam"
+    affiliation: "Department of Software Engineering (SWE), Daffodil International University (DIU), Ashulia, Dhaka, Bangladesh"
+  - family-names: Biswas
+    given-names: "Shemanta Kumar"
+    affiliation: "Department of Computer Science and Engineering, National Institute of Textile Engineering and Research (NITER), Constituent Institute of the University of Dhaka, Savar, Dhaka 1350, Bangladesh"
+  - family-names: Rahman
+    given-names: "Md. Torikur"
+    affiliation: "Department of Computer Science and Engineering, Uttara University, Beribadh Road, Dhaka, Bangladesh"
+  - family-names: Alauddin
+    given-names: Mohammad
+    affiliation: "Department of Computer Science and Engineering, Uttara University, Beribadh Road, Dhaka, Bangladesh"
+  - family-names: Hosen
+    given-names: "Md. Faruk"
+    email: farukictmbstu@gmail.com
+    affiliation: "Department of Computer Science and Engineering, Begum Rokeya University, Rangpur, Bangladesh; Department of Computing and Information System (CIS), Daffodil International University (DIU), Ashulia, Dhaka, Bangladesh"
+  - family-names: Morshed
+    given-names: Monir
+    affiliation: "Department of Information and Communication Technology (ICT), Mawlana Bhashani Science and Technology University (MBSTU), Santosh, Tangail 1902, Bangladesh"
+contact:
+  - family-names: Basar
+    given-names: "Md. Abul"
+    email: basar.ict.mbstu26@gmail.com
+  - family-names: Hosen
+    given-names: "Md. Faruk"
+    email: farukictmbstu@gmail.com
 version: "1.0.0"
 date-released: "2026-12-11"
 license: MIT
