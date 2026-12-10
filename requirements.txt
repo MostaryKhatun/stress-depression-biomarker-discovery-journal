@@ -1,45 +1,88 @@
 # Software and Computational Requirements
 
 ## Programming environments
-- R (version [ ]) – transcriptomic processing, differential expression, WGCNA, [DeLong/meta-analysis if done in R]
-- Python (version [ ]) – Fisher-score ranking (custom implementation), classification and validation analyses, bootstrap and permutation tests
+- R 4.6.1 (2026-06-24), Bioconductor 3.23 — Google Colab runtime
+  Differential expression, co-expression network analysis and module preservation
+- Python 3.12 — Google Colab runtime
+  Fisher-score ranking, classification and external validation, bootstrap and
+  permutation tests, enrichment testing, molecular docking pipeline
 
 ## R packages
-- limma ([ ]) – differential expression analysis
-- GEOquery ([ ]) – retrieval of GEO datasets
-- sva ([ ]) – ComBat batch-effect visualization [or the Python package used]
-- WGCNA ([ ]) – co-expression network and module preservation analysis
-- [pROC / metafor, if used]
+- WGCNA 1.74                 co-expression network and module preservation
+- dynamicTreeCut 1.63-1      module detection
+- fastcluster 1.3.0          hierarchical clustering
+- impute 1.86.0              missing-value imputation
+- preprocessCore 1.74.0      quantile normalisation
+- GO.db 3.23.1               gene ontology annotation
+- AnnotationDbi 1.74.0       annotation interface
+- matrixStats 1.5.0          matrix summary statistics
+- foreach 1.5.2, doParallel 1.0.17, iterators 1.0.14   parallel execution
+- Hmisc 5.3-0, Formula 1.2-6, checkmate 2.3.4          supporting utilities
+- VennDiagram 1.8.2, patchwork 1.3.2, png 0.1-9, gridExtra 2.3.1   figures
+- BiocManager 1.30.27        package installation
+- data.table, ggplot2, scales, grid   from the Colab R base image
 
 ## Python packages
-- scikit-learn ([ ]) – logistic regression, cross-validation, ROC analysis
-- pandas ([ ]), NumPy ([ ]), SciPy ([ ]) – data handling and statistics
-- Matplotlib ([ ]) – figures
+- pandas 3.0.3               data handling
+- numpy 2.4.6                numerical computation
+- scanpy 1.12.2              expression matrix handling
+- anndata 0.13.2             annotated data structures
+- scipy                      hypergeometric, Wilcoxon, Pearson, permutation tests
+- scikit-learn               logistic regression, cross-validation, ROC analysis
+- matplotlib, seaborn        figures
+- adjustText                 figure label placement
+- umap-learn                 dimensionality reduction for quality control
+- GEOparse                   retrieval of GEO series matrices
+- rdkit                      ligand conformer generation
+- meeko                      ligand torsion assignment
+- gemmi                      structure parsing and cleaning
+- pymol                      structure preparation and visualisation
 
-## Network analysis and visualization
-- NetworkAnalyst 3.0 – PPI, TF–gene, TF–miRNA and gene–miRNA networks
-- STRING database ([version]) – protein interactions
-- Cytoscape 3.10.3 with the CytoHubba and NetworkAnalyzer plugins – visualization and topology
+Versions not listed above were resolved by pip at run time in Google Colab and
+were not pinned; the notebooks install them in their first cell.
+
+## Differential expression
+- GEO2R (limma, applied to the submitter-processed series matrices)
+
+## Network analysis and visualisation
+- NetworkAnalyst 3.2 (accessed August 2025) — PPI, TF–gene, TF–miRNA and
+  gene–miRNA networks; STRING interactome, confidence score 900 with
+  experimental evidence required, first-order expansion
+- Cytoscape 3.10.3 with CytoHubba and NetworkAnalyzer — topology and visualisation
 
 ## Functional enrichment
-- Enrichr libraries: GO Biological Process 2025, GO Molecular Function 2025, GO Cellular Component 2025, KEGG 2021 Human, WikiPathways 2024 Human; supplementary: Reactome Pathways 2024, BioCarta 2016, BioPlanet 2019, DSigDB
-- Over-representation analysis (one-sided hypergeometric test, Benjamini–Hochberg FDR); tool used: [Enrichr web / gseapy ([ ]) / custom script]
+- Enrichr gene-set libraries, downloaded and tested in-house:
+  GO Biological Process 2025, GO Molecular Function 2025, GO Cellular Component 2025,
+  KEGG 2021 Human, WikiPathways 2024 Human
+  Supplementary: Reactome Pathways 2024, BioCarta 2016, BioPlanet 2019, DSigDB
+- One-sided hypergeometric test with Benjamini–Hochberg correction, applied
+  within each library and gene list
 
 ## Regulatory networks
-- JASPAR – TF–gene interactions
-- RegNetwork – TF–miRNA co-regulatory interactions
-- miRTarBase (v9.0) – experimentally validated miRNA–gene interactions
+- JASPAR 2024          TF–gene interactions
+- RegNetwork 2025      TF–miRNA co-regulatory interactions
+- miRTarBase 2025      experimentally validated miRNA–gene interactions
 
 ## Molecular docking
-- AutoDockTools (1.5.7) – receptor and ligand preparation, grid definition
-- AutoDock Vina ([ ]) – docking
-- PyMOL ([ ]) – structure preparation and visualization
+- AutoDock Vina 1.2.5        docking and re-docking
+- Open Babel                 PDBQT conversion, protonation at pH 7.4
+- gemmi                      receptor cleaning, metal and chain handling
+- RDKit, Meeko               ligand preparation
+- PyMOL 3.1.3.1              pose inspection and figures
+- DUD-E property-matching scheme   decoy generation
 
 ## Data sources
-- NCBI GEO – discovery cohorts GSE98793 (GPL570) and GSE63878 (GPL6244); validation cohorts GSE32280 (GPL570), GSE39653 (GPL10558), GSE54566 (GPL570) and GSE67663 (GPL6884)
-- RCSB Protein Data Bank – target structures (ERBB2 3N85, HDAC1 6Z2K, HGF 1NK1, IGF1R 7XLC, JAK1 5KHW, JAK2 7F7W, MDM2 6Y4Q, PML 8J25, STAT2 7ZN7, STAT3 6TLC)
-- PubChem – candidate compound structures
+- NCBI GEO
+    Discovery:  GSE98793 (GPL570), GSE63878 (GPL6244)
+    Validation: GSE32280 (GPL570), GSE39653 (GPL10558),
+                GSE54566 (GPL570), GSE67663 (GPL6884)
+- RCSB Protein Data Bank — docking targets
+    JAK2 7F7W, JAK1 5KHW, IGF1R 3NW7, MDM2 4HG7, ERBB2 3RCD,
+    STAT3 6NJS, HDAC1 5ICN, HDAC2 4LXZ (validation surrogate for HDAC1)
+- PubChem — compound structures
 
 ## Reproducibility
-- Random seed 42 for cross-validation and bootstrap analyses
-- Execution environment: [local Windows / Google Colab]
+- Random seed 42       cross-validation, bootstrap resampling, permutation tests
+- Random seed 12345    WGCNA module detection and preservation
+- Random seeds 42, 1337, 20261203   docking replicates
+- R session details in sessionInfo.txt
