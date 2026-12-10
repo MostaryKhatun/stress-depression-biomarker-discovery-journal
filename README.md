@@ -1,12 +1,12 @@
 # Identification of Shared Candidate Biomarkers for Post-Traumatic Stress Disorder and Depression Using Fisher Score-Based Feature Selection, Network Analysis, and Molecular Docking
 
-Analysis scripts, processed data and supplementary resources for the study of the
+Analysis scripts, processed data, result tables and figures for the study of the
 same name (PLOS ONE, PONE-D-25-64744).
 
 The study combines transcriptomic analysis, machine learning–based feature
 selection, network biology and molecular docking to identify genes shared
 between post-traumatic stress disorder (PTSD) and major depressive disorder
-(MDD), and to assess how well these genes transfer to independent cohorts.
+(MDD), and to assess how far these genes transfer to independent cohorts.
 
 ---
 
@@ -16,15 +16,15 @@ Gene expression datasets were obtained from the NCBI Gene Expression Omnibus.
 
 **Discovery cohorts**
 
-- GSE98793 (GPL570) – MDD cases and healthy controls (128 / 64)
-- GSE63878 (GPL6244) – PTSD cases and controls in trauma-exposed U.S. Marines (48 / 48)
+- GSE98793 (GPL570) — MDD cases and healthy controls (128 / 64)
+- GSE63878 (GPL6244) — PTSD cases and controls in trauma-exposed U.S. Marines (48 / 48)
 
-**Independent validation cohorts**
+**External validation cohorts**
 
-- GSE32280 (GPL570) – MDD, peripheral blood lymphocytes; subsyndromal samples excluded
-- GSE39653 (GPL10558) – MDD, PBMCs; bipolar disorder samples excluded
-- GSE54566 (GPL570) – MDD, postmortem brain; exploratory cross-tissue analysis
-- GSE67663 (GPL6884) – comorbid PTSD and depression, brain tissue
+- GSE32280 (GPL570) — MDD, peripheral blood lymphocytes; subsyndromal samples excluded
+- GSE39653 (GPL10558) — MDD, PBMCs; bipolar disorder samples excluded
+- GSE54566 (GPL570) — MDD, postmortem brain; exploratory cross-tissue analysis
+- GSE67663 (GPL6884) — comorbid PTSD and depression, brain tissue
 
 Protein structures were obtained from the RCSB Protein Data Bank and compound
 structures from PubChem.
@@ -34,58 +34,97 @@ structures from PubChem.
 ## Repository Structure
 
 ```
-Analysis scripts/        R and Python analysis scripts
-Molecular-Docking/       docking notebook, receptors, ligands, poses and results
-Processed data/          processed matrices, DEG tables and feature rankings
-Result_Analysis/
-  Result_Figure/         manuscript and supplementary figures
-supplementary file/      supplementary tables and documents
+01_Data/
+    raw/                    GEO series matrices as downloaded
+    processed/              normalised matrices, Fisher scores, top-feature lists
+    validation/             labelled matrices for all six cohorts
+02_Analysis-Scripts/        notebooks and R script
+03_Molecular-Docking/
+    structures_raw/         PDB entries as downloaded (mmCIF)
+    receptors/              cleaned receptors
+    receptors_trimmed/      trimmed to box + 12 A margin, used for docking
+    Natives/                co-crystallised reference ligands
+    ligands/                all docked compounds (PDBQT)
+    pool/                   decoy source pools for DUD-E property matching
+    redocking/              protocol validation runs, with Vina logs
+    poses/                  docking output, one folder per target and seed
+    box_sensitivity/        receptor-centred box run (Fig S18)
+04_Results/
+    docking/                16 result tables of the docking analysis
+    statistics/             expression, selection, enrichment, WGCNA, validation
+05_Figures/
+    main/                   manuscript figures
+    supplementary/          supplementary figures
+    pymol_inputs/           structure files and renders used to build the figures
+06_Supplementary/           supplementary tables document
 README.md
-Requirements.txt
 LICENSE
+CITATION.cff
+requirements.txt
+sessionInfo.txt
 ```
 
 ---
 
 ## Script to Output Mapping
 
-| Script | Produces |
+| Script in `02_Analysis-Scripts/` | Produces |
 | --- | --- |
-| `GSE_DataPreprocess.ipynb` | Processed matrices for the independent validation cohorts (GSE32280, GSE39653, GSE54566) |
-| `DataPreprocess_DEG_Analysis_Combat_Correction_Code.ipynb` | Discovery-cohort preprocessing and differential expression; PCA, UMAP and ComBat visualisation panels |
+| `GSE_DataPreprocess.ipynb` | Processed matrices for the external validation cohorts |
+| `DataPreprocess_DEG_Analysis_Combat_Correction_Code.ipynb` | Discovery-cohort preprocessing and differential expression; PCA, UMAP and ComBat panels |
 | `FisharScore_Comparison_Code.ipynb` | Fisher-score ranking across datasets and the ranking comparison figure |
 | `UsingFisharScore_AnalysisCode.ipynb` | Top-feature selection per dataset (500, 800 and 1,000-gene lists) |
-| `Threshold_and_Fishar_Score_Analysis_Code.ipynb` | Shared gene identification; threshold and cut-off sensitivity; bootstrap stability; overlap-versus-chance test. Fig S3, Fig S4, Fig S6 and the shared-gene supplementary tables |
-| `EnricherGo_Analysis_code.ipynb` | Over-representation analysis across all gene-set libraries; enrichment summary tables |
-| `GoAnalysis.R` | GO bar, dot, cnet and emap plots (Fig 5 and the supplementary enrichment panels) |
-| `WGCNA_Analysis_code.ipynb` | Co-expression analysis, module preservation, module–trait association and robustness checks. Fig 4 and the WGCNA supplementary tables |
-| `External_validation_Analysis_code.ipynb` | Frozen-model external validation, leave-one-cohort-out analysis and meta-analysis. Fig 7, Fig S5 and the validation supplementary tables |
-| `Molecular-Docking/docking_controls.ipynb` | Receptor and ligand preparation, binding-site definition, docking, re-docking validation and controls. Table 7 and Tables S13–S22 |
+| `Threshold_and_Fishar_Score_Analysis_Code.ipynb` | Shared gene identification; threshold and cut-off sensitivity; bootstrap stability; overlap-versus-chance test |
+| `EnricherGo_Analysis_code.ipynb` | Over-representation analysis across all gene-set libraries |
+| `GoAnalysis.R` | GO bar, dot, cnet and emap plots |
+| `WGCNA_Analysis_code.ipynb` | Co-expression analysis, module preservation, module–trait association, robustness checks |
+| `External_validation_Analysis_code.ipynb` | Frozen-model external validation, leave-one-cohort-out analysis, meta-analysis |
+| `Molecular_Docking_Stress_Depression.ipynb` | Receptor and ligand preparation, binding-site definition, docking, re-docking validation, decoy and positive controls |
 
-The networks shown in `ppi.png`, `HubGenePNG.png`, `TF.png`, `TF-miRNA.png` and
-`Gene_miRNA.png` were produced interactively in NetworkAnalyst and Cytoscape and
-are not generated by a script; the parameters are given in the Methods.
+The networks in `ppi.png`, `HubGenePNG.png`, `TF.png`, `TF-miRNA.png` and
+`subnetwork1.sif_1.png` were produced interactively in NetworkAnalyst and
+Cytoscape and are not generated by a script; the parameters are given in the
+Methods.
 
 ---
 
-## Supplementary Table to File Mapping
+## Manuscript Table to File Mapping
 
-| Manuscript table | Repository file |
+### Main tables
+
+| Table | File |
 | --- | --- |
-| Tables S1–S12 | `supplementary file/supplementary file.pdf` |
-| Table S13 | `Molecular-Docking/results/S10_structure_selection.csv` |
-| Table S14 | `Molecular-Docking/results/S11_receptor_preparation.csv` |
-| Table S15 | `Molecular-Docking/results/S11b_peptide_chain_removal.csv` |
-| Table S16 | `Molecular-Docking/results/S12_binding_site_definition.csv` |
-| Table S17 | `Molecular-Docking/results/S13_redock_runs.csv`, `S13_redock_summary.csv` |
-| Table S18 | `Molecular-Docking/results/S14_ligand_properties.csv` |
-| Table S19 | `Molecular-Docking/results/S15_docking_summary.csv` |
-| Table S20 | `Molecular-Docking/results/S16_active_vs_decoy.csv` |
-| Table S21 | `Molecular-Docking/results/S17_positive_controls.csv` |
-| Table S22 | `Molecular-Docking/results/S18_size_control.csv` |
+| Table 3 | `04_Results/statistics/Table3_module_preservation_final.csv` |
+| Table 5 | `04_Results/statistics/Table5_external_validation.csv` |
+| Table 7 | `04_Results/docking/S13_redock_summary.csv` |
+| Table 8 | `04_Results/docking/S24_pose_reproducibility.csv`, `S25_pose_site_occupancy.csv` |
 
-File names inside `Molecular-Docking/results/` follow the numbering used by the
-docking notebook, which is independent of the manuscript's table numbering.
+### Supplementary tables of the docking analysis
+
+| Table | File in `04_Results/docking/` |
+| --- | --- |
+| S11(A) | `S10_structure_selection.csv` |
+| S11(B) | `S11_receptor_preparation.csv`, `S11b_peptide_chain_removal.csv` |
+| S11(C) | `S12_binding_site_definition.csv` |
+| S11(D) | `S13_redock_runs.csv` |
+| S12(A) | `S14_ligand_properties.csv` |
+| S12(B) | `S15_docking_summary.csv` |
+| S13(A) | `S16_active_vs_decoy.csv` |
+| S13(B) | `S16_enrichment_metrics.csv` |
+| S13(C) | `S16b_pooled_zscores.csv` |
+| S13(D) | `S17_positive_controls.csv` |
+| S13(E) | `S18_size_control.csv` |
+| S13(F) | `S21_per_target_validity.csv` |
+| S14(A) | `S24_pose_reproducibility.csv` |
+| S14(B) | `S25_pose_site_occupancy.csv` |
+
+File names inside `04_Results/docking/` follow the numbering used by the docking
+notebook, which is independent of the manuscript's table numbering; the mapping
+above is the authoritative link.
+
+Supplementary Tables S1–S10, including S2(E), are in
+`06_Supplementary/supplementary_file.docx`, with the underlying data in
+`04_Results/statistics/`.
 
 ---
 
@@ -93,50 +132,74 @@ docking notebook, which is independent of the manuscript's table numbering.
 
 1. **Data preprocessing** — each dataset processed on its own platform; ComBat
    used only for exploratory visualisation of platform effects.
-2. **Differential expression** — limma, applied separately to each dataset.
+2. **Differential expression** — GEO2R (limma) applied separately to each dataset
+   at a nominal p < 0.08, with p < 0.05 examined as a sensitivity analysis.
 3. **Feature selection** — Fisher-score ranking within each dataset, top 800
    genes retained, with cut-off stability and bootstrap analyses.
 4. **Shared gene identification** — intersection of the two ranked lists
-   (19 genes), with log2 fold change, p-value, rank and direction reported.
-5. **Protein–protein interaction network** — NetworkAnalyst with STRING,
-   expanded by one interaction step from the seed genes; visualised in Cytoscape.
-6. **Hub gene identification** — degree ranking with CytoHubba; seed genes
-   (IGF1R, STAT2, HGF, PML) distinguished from STRING-derived interactors.
+   (19 genes), tested against chance by hypergeometric test and label permutation.
+5. **Protein–protein interaction network** — NetworkAnalyst with the STRING
+   interactome, confidence score 900 with experimental evidence required,
+   first-order expansion; visualised in Cytoscape.
+6. **Hub gene identification** — degree centrality in CytoHubba; the four seed
+   genes (IGF1R, STAT2, HGF, PML) are distinguished from the six interactors
+   contributed by network expansion.
 7. **Functional enrichment** — over-representation analysis with
-   Benjamini–Hochberg correction; universe of 16,911 genes measured on both
-   platforms.
+   Benjamini–Hochberg correction within each library, against a universe of
+   16,911 genes measured on both platforms.
 8. **Co-expression analysis** — WGCNA with GSE98793 as reference and GSE63878 as
    test network; module preservation over 200 permutations.
 9. **External validation** — logistic-regression models trained in the discovery
    cohorts, frozen, and applied unchanged to the independent cohorts.
 10. **Regulatory networks** — TF–gene (JASPAR), miRNA–gene (miRTarBase) and
     TF–miRNA (RegNetwork) interactions.
-11. **Molecular docking** — docking into binding sites defined by co-crystallised
-    ligands or the catalytic metal, with re-docking validation, property-matched
-    decoys, positive controls and ligand-efficiency correction.
+11. **Molecular docking** — site-directed docking with re-docking validation,
+    property-matched decoys, positive controls and size-matched controls.
 
 ---
 
 ## Molecular Docking
 
-Structures were selected for docking suitability, preferring an inhibitor-bound
-catalytic or kinase domain where one exists: JAK1 (5KHW), JAK2 (7F7W), IGF1R
-(3NW7), MDM2 (4HG7), ERBB2 (3RCD), STAT3 (6NJS) and HDAC1 (5ICN). PML, HGF and
-STAT2 have no co-crystallised ligand and no established small-molecule binding
-pocket, and were excluded from the docking analysis.
+Seven hub proteins were carried forward, with the Protein Data Bank entry used for each given in parentheses: ERBB2 (3RCD), HDAC1 (5ICN), IGF1R
+(3NW7), JAK1 (5KHW), JAK2 (7F7W), MDM2 (4HG7) and STAT3 (6NJS). Selection
+required a human crystal structure containing a co-crystallised drug-like ligand
+at a characterised site, since that ligand provides the reference pose against
+which the protocol can be tested. The available structures for PML (8J25), HGF
+(1NK1) and STAT2 (7ZN7) contain no co-crystallised ligand and no defined pocket,
+and were set aside. HDAC1 has no structure with a co-crystallised active-site
+inhibitor, so its site was defined by the catalytic zinc, and the HDAC2
+catalytic domain (4LXZ) served as the validation surrogate.
 
 Receptors were stripped of co-crystallised ligands, glycans, buffer components,
 cryoprotectants, waters and peptide inhibitor chains, retaining catalytic metals
-and modified residues. Search boxes of 24 Å were centred on the co-crystallised
-ligand, or on the catalytic zinc for HDAC1. All runs used fixed random seeds and
-three replicates.
+and modified residues. Search boxes of 24 A were centred on the co-crystallised
+reference ligand, or on the catalytic zinc for HDAC1. All runs used three
+replicate seeds.
 
-The protocol was validated by re-docking each co-crystallised reference ligand
-and comparing the top-ranked pose with the crystallographic pose. Six of the
-seven reference ligands were reproduced below 2 Å in all three replicates. HDAC1
-has no small-molecule co-crystal structure and was validated against HDAC2 in
-complex with vorinostat (4LXZ), the catalytic domains being approximately 86%
-identical. Full results are in `Molecular-Docking/results/`.
+**Protocol validation.** Each reference ligand was re-docked into its own
+receptor. Six of the seven reproduced the crystallographic pose at rank one
+within 2 A (0.38–1.83 A). STAT3 reached 2.82 A at rank one, with the
+crystallographic binding mode appearing among its top five poses at 0.69–0.72 A.
+
+**Controls.** Each target was screened against known actives, ten
+property-matched decoys per active, positive controls of established activity at
+the target class, and size-matched controls. Actives were not separated from
+decoys in the pooled analysis, and neither were the positive controls. Because
+agents of established activity are themselves not separated, this marks a limit
+of the scoring function at these targets rather than inactivity of the compounds
+tested. Docking score instead tracks molecular size.
+
+**Candidate compound.** Because affinity ranking is uninformative at these
+targets, no compound is ordered or selected by docking score anywhere in the
+analysis. The candidate compound was drawn from the drug–gene enrichment
+analysis of the hub gene set, which nominates curcumin. Docking is used to
+establish that curcumin occupies the orthosteric sites of the validated targets,
+not to claim a binding affinity.
+
+**Box sensitivity.** `03_Molecular-Docking/box_sensitivity/` holds a run with the
+search box centred on the geometric centre of the receptor rather than on the
+reference ligand, kept so that the dependence of pose placement on box definition
+can be reproduced.
 
 ---
 
@@ -147,35 +210,41 @@ identical. Full results are in `Molecular-Docking/results/`.
   the significance threshold and did not exceed chance expectation.
 - **10 hub genes** by degree centrality: IGF1R, STAT2, PML, HGF, HDAC1, JAK2,
   JAK1, MDM2, ERBB2, STAT3. Four were seed genes with direct expression-level
-  support; the other six entered through STRING network expansion.
+  support; the other six entered through network expansion.
 - **Functional enrichment** of the shared genes was limited. Hub-gene enrichment
   in cytokine and JAK–STAT pathways partly reflects how the network was built.
 - **WGCNA** showed partly preserved co-expression structure between the two
   cohorts, but no module was associated with either disorder.
 - **Frozen-model validation** showed limited transferability of the hub-gene
-  signature to independent cohorts (pooled AUC ≈ 0.55).
-- **Molecular docking** was an exploratory screen of natural compounds against
-  the hub proteins. None is an approved drug, and the scores are a relative
-  ranking rather than predicted affinities.
+  signature to independent cohorts (pooled AUC 0.55, 95% CI 0.48–0.62).
+- **Molecular docking** reproduced the crystallographic pose at six of seven
+  targets, and the control analyses show that docking score does not rank
+  compounds informatively at these targets. Curcumin, nominated by drug–gene
+  enrichment, occupies the orthosteric site of the validated targets with
+  reproducible poses.
 
 ---
 
 ## Reproducibility
 
-Run the notebooks in `Analysis scripts/` in the order given in the mapping table
-above, then `Molecular-Docking/docking_controls.ipynb`. A fixed random seed (42)
-was used for cross-validation and bootstrap analyses, and seeds 42, 1337 and
-20261203 for the docking replicates. Software versions are listed in
-`Requirements.txt` and R session information in `sessionInfo.txt`.
+Run the notebooks in `02_Analysis-Scripts/` in the order given in the mapping
+table above, then `Molecular_Docking_Stress_Depression.ipynb`.
+
+Random seeds: 42 for cross-validation, bootstrap resampling and permutation
+tests; 12345 for WGCNA module detection and preservation; 42, 1337 and 20261203
+for the docking replicates.
+
+Software versions are listed in `requirements.txt`, and R session details in
+`sessionInfo.txt`.
 
 ---
 
 ## Citation
 
-If you use this repository, please cite the associated article and this archive
-(DOI: 10.5281/zenodo.XXXXXXX).
+If you use this repository, please cite the associated article and this archived
+record (DOI: 10.5281/zenodo.XXXXXXX).
 
 ## License
 
 Analysis code in this repository is released under the MIT License (see
-`LICENSE`). The archived data record on Zenodo is released under CC-BY 4.0.
+`LICENSE`). The archived data record on Zenodo is released under CC BY 4.0.
