@@ -1,0 +1,14 @@
+receptor = protein.pdbqt
+ligand = ligand.pdbqt
+
+center_x = 8.445
+center_y = -22.689
+center_z = 20.535
+
+size_x = 40
+size_y = 40
+size_z = 40
+
+energy_range = 4
+
+exhaustiveness = 8
